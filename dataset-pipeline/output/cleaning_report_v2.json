@@ -1,0 +1,359 @@
+{
+  "original_documents": 33,
+  "unique_cleaned_documents": 32,
+  "duplicate_documents_merged": 1,
+  "unique_document_ids": 32,
+  "duplicate_ids": [],
+  "category_counts": {
+    "architecture": 5,
+    "astronomy": 5,
+    "ayurveda": 10,
+    "governance": 4,
+    "metallurgy": 4,
+    "vedic_math": 5
+  },
+  "cleaned_documents": 0,
+  "review_required_documents": 32,
+  "original_word_count": 107371,
+  "cleaned_word_count": 103152,
+  "word_retention_ratio": 0.9607,
+  "removed_items_by_reason": {
+    "source_url_moved_to_metadata": 33,
+    "page_number_lines": 92,
+    "publication_metadata_lines": 164,
+    "affiliation_metadata_lines": 27,
+    "reference_headings_detected_for_review": 14,
+    "duplicate_paragraphs": 14,
+    "table_or_infobox_lines": 217
+  },
+  "review_items": [
+    {
+      "id": "architecture_source_001",
+      "category": "architecture",
+      "source_file": "architecture/source_001.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 5238,
+      "cleaned_word_count": 5144
+    },
+    {
+      "id": "architecture_source_002",
+      "category": "architecture",
+      "source_file": "architecture/source_002.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 286,
+      "cleaned_word_count": 285
+    },
+    {
+      "id": "architecture_source_005",
+      "category": "architecture",
+      "source_file": "architecture/source_005.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 3329,
+      "cleaned_word_count": 3214
+    },
+    {
+      "id": "architecture_source_006",
+      "category": "architecture",
+      "source_file": "architecture/source_006.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 3419,
+      "cleaned_word_count": 3368
+    },
+    {
+      "id": "architecture_source_008",
+      "category": "architecture",
+      "source_file": "architecture/source_008.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 1407,
+      "cleaned_word_count": 1407
+    },
+    {
+      "id": "astronomy_source_001",
+      "category": "astronomy",
+      "source_file": "astronomy/source_001.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 4915,
+      "cleaned_word_count": 4731
+    },
+    {
+      "id": "astronomy_source_002",
+      "category": "astronomy",
+      "source_file": "astronomy/source_002.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 5299,
+      "cleaned_word_count": 4806
+    },
+    {
+      "id": "astronomy_source_004",
+      "category": "astronomy",
+      "source_file": "astronomy/source_004.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 3182,
+      "cleaned_word_count": 3004
+    },
+    {
+      "id": "astronomy_source_005",
+      "category": "astronomy",
+      "source_file": "astronomy/source_005.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 4103,
+      "cleaned_word_count": 4103
+    },
+    {
+      "id": "astronomy_source_006",
+      "category": "astronomy",
+      "source_file": "astronomy/source_006.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 772,
+      "cleaned_word_count": 772
+    },
+    {
+      "id": "ayurveda_source_001",
+      "category": "ayurveda",
+      "source_file": "ayurveda/source_001.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 288,
+      "cleaned_word_count": 279
+    },
+    {
+      "id": "ayurveda_source_002",
+      "category": "ayurveda",
+      "source_file": "ayurveda/source_002.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 5397,
+      "cleaned_word_count": 5245
+    },
+    {
+      "id": "ayurveda_source_003",
+      "category": "ayurveda",
+      "source_file": "ayurveda/source_003.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 6501,
+      "cleaned_word_count": 4920
+    },
+    {
+      "id": "ayurveda_source_004",
+      "category": "ayurveda",
+      "source_file": "ayurveda/source_004.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 357,
+      "cleaned_word_count": 351
+    },
+    {
+      "id": "ayurveda_source_005",
+      "category": "ayurveda",
+      "source_file": "ayurveda/source_005.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 677,
+      "cleaned_word_count": 677
+    },
+    {
+      "id": "ayurveda_source_006",
+      "category": "ayurveda",
+      "source_file": "ayurveda/source_006.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 1366,
+      "cleaned_word_count": 1366
+    },
+    {
+      "id": "ayurveda_source_007",
+      "category": "ayurveda",
+      "source_file": "ayurveda/source_007.txt",
+      "reasons": [
+        "fewer_than_50_words",
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 7,
+      "cleaned_word_count": 7
+    },
+    {
+      "id": "ayurveda_source_008",
+      "category": "ayurveda",
+      "source_file": "ayurveda/source_008.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 149,
+      "cleaned_word_count": 149
+    },
+    {
+      "id": "ayurveda_source_009",
+      "category": "ayurveda",
+      "source_file": "ayurveda/source_009.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 9709,
+      "cleaned_word_count": 9669
+    },
+    {
+      "id": "ayurveda_source_010",
+      "category": "ayurveda",
+      "source_file": "ayurveda/source_010.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 674,
+      "cleaned_word_count": 674
+    },
+    {
+      "id": "governance_source_001",
+      "category": "governance",
+      "source_file": "governance/source_001.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 2348,
+      "cleaned_word_count": 2348
+    },
+    {
+      "id": "governance_source_003",
+      "category": "governance",
+      "source_file": "governance/source_003.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 2578,
+      "cleaned_word_count": 2574
+    },
+    {
+      "id": "governance_source_004",
+      "category": "governance",
+      "source_file": "governance/source_004.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 5109,
+      "cleaned_word_count": 5005
+    },
+    {
+      "id": "governance_source_006",
+      "category": "governance",
+      "source_file": "governance/source_006.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 3308,
+      "cleaned_word_count": 3308
+    },
+    {
+      "id": "metallurgy_source_001",
+      "category": "metallurgy",
+      "source_file": "metallurgy/source_001.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 6293,
+      "cleaned_word_count": 5629
+    },
+    {
+      "id": "metallurgy_source_003",
+      "category": "metallurgy",
+      "source_file": "metallurgy/source_003.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 2934,
+      "cleaned_word_count": 2934
+    },
+    {
+      "id": "metallurgy_source_005",
+      "category": "metallurgy",
+      "source_file": "metallurgy/source_005.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 5359,
+      "cleaned_word_count": 5282
+    },
+    {
+      "id": "metallurgy_source_006",
+      "category": "metallurgy",
+      "source_file": "metallurgy/source_006.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 832,
+      "cleaned_word_count": 832
+    },
+    {
+      "id": "vedic_math_source_001",
+      "category": "vedic_math",
+      "source_file": "vedic_math/source_001.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 5918,
+      "cleaned_word_count": 5880
+    },
+    {
+      "id": "vedic_math_source_003",
+      "category": "vedic_math",
+      "source_file": "vedic_math/source_003.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 2016,
+      "cleaned_word_count": 1956
+    },
+    {
+      "id": "vedic_math_source_004",
+      "category": "vedic_math",
+      "source_file": "vedic_math/source_004.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 182,
+      "cleaned_word_count": 182
+    },
+    {
+      "id": "vedic_math_source_005",
+      "category": "vedic_math",
+      "source_file": "vedic_math/source_005.txt",
+      "reasons": [
+        "generic_or_missing_title"
+      ],
+      "original_word_count": 8504,
+      "cleaned_word_count": 8320
+    }
+  ],
+  "notes": [
+    "Original dataset and existing outputs were not modified.",
+    "Exact duplicate bodies are merged and category associations retained.",
+    "Bibliography removal requires an explicit recognized heading.",
+    "Metadata filtering is conservative and line-based.",
+    "Review the output before creating new chunks or embeddings."
+  ]
+}

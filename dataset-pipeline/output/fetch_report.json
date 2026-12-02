@@ -1,0 +1,296 @@
+[
+    {
+        "category": "ayurveda",
+        "filename": "source_001.txt",
+        "url": "https://samhita.ayurvedbharati.org/",
+        "status": "failed",
+        "error": "HTTPSConnectionPool(host='samhita.ayurvedbharati.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)')))"
+    },
+    {
+        "category": "ayurveda",
+        "filename": "source_002.txt",
+        "url": "https://en.wikipedia.org/wiki/Charaka_Samhita",
+        "characters": 34936,
+        "status": "success"
+    },
+    {
+        "category": "ayurveda",
+        "filename": "source_003.txt",
+        "url": "https://en.wikipedia.org/wiki/Sushruta_Samhita",
+        "characters": 45196,
+        "status": "success"
+    },
+    {
+        "category": "ayurveda",
+        "filename": "source_004.txt",
+        "url": "https://en.wikipedia.org/wiki/Kashyapa_Samhita",
+        "characters": 2409,
+        "status": "success"
+    },
+    {
+        "category": "ayurveda",
+        "filename": "source_005.txt",
+        "url": "https://artofvedas.com/pages/classical-ayurvedic-texts-introduction",
+        "characters": 5093,
+        "status": "success"
+    },
+    {
+        "category": "ayurveda",
+        "filename": "source_006.txt",
+        "url": "https://ayurveda.com/blog/the-ancient-ayurvedic-writings/",
+        "characters": 8546,
+        "status": "success"
+    },
+    {
+        "category": "ayurveda",
+        "filename": "source_007.txt",
+        "url": "https://sdlindia.com/ancient-ayurvedic-texts/",
+        "status": "failed",
+        "error": "Insufficient article content: 66 characters"
+    },
+    {
+        "category": "ayurveda",
+        "filename": "source_008.txt",
+        "url": "https://ayurvedaassociationbc.ca/resources-classical-texts.html",
+        "characters": 1057,
+        "status": "success"
+    },
+    {
+        "category": "ayurveda",
+        "filename": "source_009.txt",
+        "url": "https://www.iafaforallergy.com/dravya-herbs-part-a/lavanga-syzygium-aromaticum-caryophyllus-aromaticus/",
+        "characters": 59199,
+        "status": "success"
+    },
+    {
+        "category": "ayurveda",
+        "filename": "source_010.txt",
+        "url": "https://www.sdach.ac.in/about-dravyaguna-vigyan/dravyaguna-vigyan-blogs/lavanga/",
+        "characters": 4992,
+        "status": "success"
+    },
+    {
+        "category": "architecture",
+        "filename": "source_001.txt",
+        "url": "https://www.historyjournal.net/article/489/7-8-14-212.pdf",
+        "characters": 39629,
+        "status": "success"
+    },
+    {
+        "category": "architecture",
+        "filename": "source_002.txt",
+        "url": "https://academicresearchlibrary.com/storage/pdf/59wfGHOA0Py0muUhSb53wJythJ3kdkxjlXMPP8sh.pdf",
+        "characters": 2194,
+        "status": "success"
+    },
+    {
+        "category": "architecture",
+        "filename": "source_003.txt",
+        "url": "https://www.researchgate.net/publication/378930528_Construction_Legacy_of_Hindu_Temples_in_Ancient_India_through_a_Civil_Engineering_perspectiveReview_DRAFT",
+        "status": "failed",
+        "error": "403 Client Error: Forbidden for url: https://www.researchgate.net/publication/378930528_Construction_Legacy_of_Hindu_Temples_in_Ancient_India_through_a_Civil_Engineering_perspectiveReview_DRAFT"
+    },
+    {
+        "category": "architecture",
+        "filename": "source_004.txt",
+        "url": "https://www.academia.edu/45680159/ANCIENT_INDIAN_TEMPLES_CONSTRUCTION_ELEMENTS_AND_GEOMETRICAL_DESIGN_PHILOSOPHY",
+        "status": "failed",
+        "error": "403 Client Error: Forbidden for url: https://www.academia.edu/45680159/ANCIENT_INDIAN_TEMPLES_CONSTRUCTION_ELEMENTS_AND_GEOMETRICAL_DESIGN_PHILOSOPHY"
+    },
+    {
+        "category": "architecture",
+        "filename": "source_005.txt",
+        "url": "https://www.ijresm.com/Vol_1_2018/Vol1_Iss10_October18/IJRESM_V1_I10_111.pdf",
+        "characters": 20821,
+        "status": "success"
+    },
+    {
+        "category": "architecture",
+        "filename": "source_006.txt",
+        "url": "https://www.vaia.com/en-us/explanations/architecture/architectural-history/temple-architecture/",
+        "characters": 24374,
+        "status": "success"
+    },
+    {
+        "category": "architecture",
+        "filename": "source_007.txt",
+        "url": "https://www.academia.edu/40853920/Building_science_of_Indian_temple_architecture",
+        "status": "failed",
+        "error": "403 Client Error: Forbidden for url: https://www.academia.edu/40853920/Building_science_of_Indian_temple_architecture"
+    },
+    {
+        "category": "architecture",
+        "filename": "source_008.txt",
+        "url": "https://hinduvigyan.com/ancient-temple-construction-techniques/",
+        "characters": 10785,
+        "status": "success"
+    },
+    {
+        "category": "vedic_math",
+        "filename": "source_001.txt",
+        "url": "https://www.ias.ac.in/public/Volumes/reso/007/04/0004-0019.pdf",
+        "characters": 38211,
+        "status": "success"
+    },
+    {
+        "category": "vedic_math",
+        "filename": "source_002.txt",
+        "url": "https://en.wikipedia.org/wiki/Aryabhata",
+        "characters": 31740,
+        "status": "success"
+    },
+    {
+        "category": "vedic_math",
+        "filename": "source_003.txt",
+        "url": "https://www.jetir.org/papers/JETIR2405G60.pdf",
+        "characters": 15519,
+        "status": "success"
+    },
+    {
+        "category": "vedic_math",
+        "filename": "source_004.txt",
+        "url": "https://www.ijsr.net/getabstract.php?paperid=SR25711155339",
+        "characters": 1286,
+        "status": "success"
+    },
+    {
+        "category": "vedic_math",
+        "filename": "source_005.txt",
+        "url": "https://www.mathsjournal.com/pdf/2024/vol9issue2/PartB/9-2-9-505.pdf",
+        "characters": 53465,
+        "status": "success"
+    },
+    {
+        "category": "vedic_math",
+        "filename": "source_006.txt",
+        "url": "https://www.eduvibes.in/2026/07/ancient-indian-mathematics.html",
+        "status": "failed",
+        "error": "HTTPSConnectionPool(host='www.eduvibes.in', port=443): Max retries exceeded with url: /2026/07/ancient-indian-mathematics.html (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)')))"
+    },
+    {
+        "category": "metallurgy",
+        "filename": "source_001.txt",
+        "url": "https://link.springer.com/article/10.1007/s12520-026-02446-0",
+        "status": "failed",
+        "error": "Insufficient article content: 209 characters"
+    },
+    {
+        "category": "metallurgy",
+        "filename": "source_002.txt",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2666523923000909",
+        "status": "failed",
+        "error": "403 Client Error: Forbidden for url: https://www.sciencedirect.com/science/article/pii/S2666523923000909"
+    },
+    {
+        "category": "metallurgy",
+        "filename": "source_003.txt",
+        "url": "https://www.ispatguru.com/iron-and-steel-industry-in-ancient-india/",
+        "characters": 17377,
+        "status": "success"
+    },
+    {
+        "category": "metallurgy",
+        "filename": "source_004.txt",
+        "url": "https://www.academia.edu/8214398/Indian_iron_and_steel_with_special_reference_to_southern_India_",
+        "status": "failed",
+        "error": "403 Client Error: Forbidden for url: https://www.academia.edu/8214398/Indian_iron_and_steel_with_special_reference_to_southern_India_"
+    },
+    {
+        "category": "metallurgy",
+        "filename": "source_005.txt",
+        "url": "https://os.pennds.org/archaeobib_filestore/pdf_articles/bookchapters/2015_Balasubramaniametal.pdf",
+        "characters": 35856,
+        "status": "success"
+    },
+    {
+        "category": "metallurgy",
+        "filename": "source_006.txt",
+        "url": "https://curriculture.in/blogs-metallurgy-in-ancient-india/",
+        "characters": 5181,
+        "status": "success"
+    },
+    {
+        "category": "astronomy",
+        "filename": "source_001.txt",
+        "url": "https://en.wikipedia.org/wiki/Aryabhata",
+        "characters": 31740,
+        "status": "success"
+    },
+    {
+        "category": "astronomy",
+        "filename": "source_002.txt",
+        "url": "https://en.wikipedia.org/wiki/Surya_Siddhanta",
+        "characters": 33906,
+        "status": "success"
+    },
+    {
+        "category": "astronomy",
+        "filename": "source_003.txt",
+        "url": "https://www.researchgate.net/publication/382635466_Aryabhata's_Enduring_Contributions_to_Astronomy_in_Ancient_India_Unveiling_the_Cosmic_Secrets",
+        "status": "failed",
+        "error": "403 Client Error: Forbidden for url: https://www.researchgate.net/publication/382635466_Aryabhata's_Enduring_Contributions_to_Astronomy_in_Ancient_India_Unveiling_the_Cosmic_Secrets"
+    },
+    {
+        "category": "astronomy",
+        "filename": "source_004.txt",
+        "url": "https://www.ijfmr.com/papers/2024/3/24020.pdf",
+        "characters": 21497,
+        "status": "success"
+    },
+    {
+        "category": "astronomy",
+        "filename": "source_005.txt",
+        "url": "https://edisla.in/blogs/guide/astronomy-in-ancient-india-aryabhata-varahamihira-brahmagupta-and-the-origins-of-indian-sky-observation",
+        "characters": 26802,
+        "status": "success"
+    },
+    {
+        "category": "astronomy",
+        "filename": "source_006.txt",
+        "url": "https://www.hamiltonrasc.ca/ancient-astronomy-india/",
+        "characters": 5444,
+        "status": "success"
+    },
+    {
+        "category": "governance",
+        "filename": "source_001.txt",
+        "url": "https://pubadmin.institute/administrative-thinkers/arthashastra-ancient-india-governance-economics",
+        "characters": 16022,
+        "status": "success"
+    },
+    {
+        "category": "governance",
+        "filename": "source_002.txt",
+        "url": "https://www.researchgate.net/publication/399742719_Kautilyas_Arthashastra_Ancient_Indian_Economic_Thought_and_Relevance_to_Modern_Political_System",
+        "status": "failed",
+        "error": "403 Client Error: Forbidden for url: https://www.researchgate.net/publication/399742719_Kautilyas_Arthashastra_Ancient_Indian_Economic_Thought_and_Relevance_to_Modern_Political_System"
+    },
+    {
+        "category": "governance",
+        "filename": "source_003.txt",
+        "url": "https://www.shodhpatra.org/kautilyas-contributions-to-political-philosophy-economics-and-governance-of-ancient-indian-knowledge-system/",
+        "status": "failed",
+        "error": "404 Client Error: Not Found for url: https://www.shodhpatra.org/kautilyas-contributions-to-political-philosophy-economics-and-governance-of-ancient-indian-knowledge-system/"
+    },
+    {
+        "category": "governance",
+        "filename": "source_004.txt",
+        "url": "https://www.ijcrt.org/papers/IJCRT2509704.pdf",
+        "characters": 36147,
+        "status": "success"
+    },
+    {
+        "category": "governance",
+        "filename": "source_005.txt",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6438038",
+        "status": "failed",
+        "error": "403 Client Error: Forbidden for url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6438038"
+    },
+    {
+        "category": "governance",
+        "filename": "source_006.txt",
+        "url": "https://itihaas.ai/en/creativeWorks/arthashastra",
+        "characters": 24681,
+        "status": "success"
+    }
+]

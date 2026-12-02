@@ -1,0 +1,238 @@
+{
+  "input_file": "/Users/saloniganvir/Desktop/ancient-knowledge-extension/dataset-pipeline/output/cleaned_dataset_v2.json",
+  "output_file": "/Users/saloniganvir/Desktop/ancient-knowledge-extension/dataset-pipeline/output/structured_dataset_v1.json",
+  "documents_processed": 32,
+  "unique_ids": 32,
+  "verified_titles": 1,
+  "original_titles_preserved": 0,
+  "unresolved_titles": 31,
+  "abstracts_found": 7,
+  "reference_sections_found": 11,
+  "review_required": 31,
+  "review_items": [
+    {
+      "id": "architecture_source_001",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "architecture_source_002",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "architecture_source_005",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "architecture_source_006",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "architecture_source_008",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "astronomy_source_001",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "astronomy_source_002",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "astronomy_source_004",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "astronomy_source_005",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "astronomy_source_006",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "ayurveda_source_001",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "ayurveda_source_002",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "ayurveda_source_003",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "ayurveda_source_004",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "ayurveda_source_005",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "ayurveda_source_006",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "ayurveda_source_007",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "ayurveda_source_008",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "ayurveda_source_009",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "ayurveda_source_010",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "governance_source_001",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "governance_source_003",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "governance_source_004",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "governance_source_006",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "metallurgy_source_001",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "metallurgy_source_003",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "metallurgy_source_005",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "metallurgy_source_006",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "vedic_math_source_001",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "vedic_math_source_003",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    },
+    {
+      "id": "vedic_math_source_004",
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_not_verified"
+      ]
+    }
+  ],
+  "notes": [
+    "Original source files were not modified.",
+    "References are stored separately from retrieval content.",
+    "Only explicitly verified metadata is automatically assigned.",
+    "Uncertain titles and metadata are left unresolved.",
+    "No Qdrant collections were modified."
+  ]
+}

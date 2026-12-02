@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ancient Indian Knowledge Overlay</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-icon">🏛</span>
+        <div>
+          <h1 class="brand-title">Ancient Knowledge Overlay</h1>
+          <p class="brand-subtitle">Local-First Indian Sciences & Heritage Retrieval</p>
+        </div>
+      </div>
+      <div id="backend-status-pill" class="status-pill status-checking" title="Checking local backend...">
+        <span class="status-dot"></span>
+        <span id="backend-status-text">Checking</span>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <div class="search-section">
+        <div class="controls-row">
+          <label for="category-select" class="visually-hidden">Category Filter</label>
+          <select id="category-select" class="category-dropdown">
+            <option value="">All Categories</option>
+            <option value="architecture">Architecture & Vastu</option>
+            <option value="astronomy">Astronomy & Jyotisha</option>
+            <option value="ayurveda">Ayurveda & Medicine</option>
+            <option value="governance">Governance & Arthashastra</option>
+            <option value="metallurgy">Metallurgy & Materials</option>
+            <option value="vedic_math">Vedic Mathematics</option>
+          </select>
+        </div>
+
+        <div class="input-row">
+          <textarea
+            id="query-input"
+            class="query-textarea"
+            placeholder="Ask a question or enter a topic (e.g., 'Aryabhata astronomy', 'Delhi Iron Pillar corrosion', 'Sulba Sutras geometry')..."
+            rows="2"
+          ></textarea>
+        </div>
+
+        <div class="action-row">
+          <div class="quick-topics">
+            <span class="quick-label">Topics:</span>
+            <button class="topic-chip" data-topic="Aryabhata contributions to astronomy" data-cat="astronomy">Aryabhata</button>
+            <button class="topic-chip" data-topic="Delhi Iron Pillar corrosion resistance" data-cat="metallurgy">Iron Pillar</button>
+            <button class="topic-chip" data-topic="Charaka Samhita principles" data-cat="ayurveda">Ayurveda</button>
+            <button class="topic-chip" data-topic="Kautilya Arthashastra governance" data-cat="governance">Arthashastra</button>
+          </div>
+          <button id="search-btn" class="search-button">
+            <span>Explore</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="error-container" class="error-container" style="display: none;"></div>
+
+      <div id="loading-container" class="loading-container" style="display: none;">
+        <div class="spinner"></div>
+        <div class="loading-text">Retrieving grounded knowledge from local Qdrant...</div>
+      </div>
+
+      <div id="result-container" class="result-container" style="display: none;">
+        <div class="result-meta">
+          <span id="grounding-badge" class="badge"></span>
+          <span id="category-badge" class="badge badge-category"></span>
+          <span id="relevance-score" class="relevance-text"></span>
+        </div>
+
+        <div class="answer-card">
+          <div class="card-label">Synthesized Grounded Answer</div>
+          <div id="answer-text" class="answer-content"></div>
+        </div>
+
+        <div class="sources-card">
+          <div class="card-label">
+            <span>Verified Sources & Citations</span>
+            <span id="sources-count" class="badge-count">0</span>
+          </div>
+          <div id="sources-list" class="sources-list"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <span>Local execution • sentence-transformers/all-MiniLM-L6-v2 • Qdrant</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+SOURCE_URL: https://en.wikipedia.org/wiki/Charaka_Samhita
+
+| Charaka Samhita | |
+|---|---|
+| Information | |
+| Religion | Hinduism |
+| Author | Charaka |
+| Language | Sanskrit |
+| Period | 1st-millennium BCE |
+| Chapters | 120 (in 8 books) |
+| Sutras | Ayurveda |
+| Part of a series on |
+| Hindu scriptures and texts |
+|---|
+| Related Hindu texts |
+The Charaka Samhita (Sanskrit: चरक संहिता, romanized: Caraka-Saṃhitā, lit. 'Compendium of Charaka') is a Sanskrit text on Ayurveda (Indian traditional medicine), attributed to Charaka (c. 1st–2nd century CE) and later revised by Dṛḍhabala.[1][2][3] It presents theories of physiology, diagnosis, anatomy, and tridosha (three humors of the body), and is considered one of the most authoritative texts on Indian medicine.[3] Along with the Sushruta Samhita, it is one of the two foundational texts of this field that have survived from ancient India.[4][5][6] It is one of the three works that constitute the Brhat Trayi.
+The text is based on the Agnivesha Samhitā, an older encyclopedic medical compendium by Agniveśa. It was revised by Charaka between 100 BCE and 200 CE and renamed Charaka Samhitā. The pre-2nd century CE text consists of 8 books and 120 chapters.[7][8] It describes ancient theories on the human body, etiology, symptomology and therapeutics for a wide range of diseases.[9] The Charaka Samhita also includes sections on the importance of diet, hygiene, prevention, medical education, and the teamwork of a physician, nurse and patient necessary for recovery to health.[10][11][12]
+The ideal medical student
+He should be of a mild disposition, noble by nature, never mean in his acts, free from pride, strong memory, liberal mind, devoted to truth, likes solitude, of thoughtful disposition, free from anger, of excellent character, compassionate, one fond of study, devoted to both theory and practice, who seeks the good of all creatures.
+The Charaka Samhita states that the content of the book was first taught by Atreya, and then subsequently codified by Agniveśa into the Agnivesha Samhita, which was later revised by Charaka into the Charaka Samhita and furthermore edited by Dṛḍhabala.[15] The manuscripts of the Charaka Samhita that survive into the modern era are based on one completed by Dṛḍhabala.[16] Dṛḍhabala stated in the Charaka Samhita that he had to write one-third of the book himself because this portion had been lost, and that he also re-wrote the last part of the book.[17]
+Based on textual analysis, and the literal meaning of the Sanskrit word charaka, Chattopadhyay speculated that charaka does not refer to one person but a lineage or sect of people.[18] Vishwakarma and Goswami state that the text exists in many versions and entire chapters are missing in some versions.[19]
+Dates of composition of the Charaka Samhita are uncertain. Meulenbeld's History of Indian Medical Literature dates it to be between the 4th century BCE to the 2nd century CE,[8] with Charaka's compilation likely between 100 BCE and 200 CE.[20] The Dṛḍhabala revision and completion, the source of current texts, is dated to the 6th century CE.[21]
+In Sanskrit, charaka is a term for a wanderer, sannyasi (ascetic), and sometimes used in the context of the ancient tradition of wandering physicians who transmitted medical knowledge along with ritual and therapeutic practices rooted in Vedic traditions from village to village.[22][23]
+Surendranath Dasgupta states that the medical tradition of wandering physicians is traceable to the Atharvaveda, particularly the Caranavaidya shakha – one of the nine known shakha of Atharvaveda-based Vedic schools.[22] The name of this school literally means "wandering physicians".[22] Their texts have not survived into the modern era, but manuscripts from two competing schools – Paippalada and Saunakiya, have.[22]
+The Atharvaveda contains chapters relating to medicine, surgery and ritualistic-therapeutic practices.[24] This Atharvaveda layer of text was likely compiled contemporaneously with Samaveda and Yajurveda, in about 1200–1000 BCE.[25][26] Dasgupta and other scholars state that the Atreya-Charaka school and its texts may have emerged from this older tradition, and he cites a series of Atharvaveda hymns to show that almost all organs and nomenclature found in Charaka Samhita are also found in the Vedic hymns.[27][28]
+The aim of life science
+Life is of four kinds: Sukha (happy), Duhkha (unhappy), Hita (good) and Ahita (bad).
+Sukham-Ayuh is a life unaffected by bodily or psychic diseases is endowed with vigor, capabilities, energy, vitality, activity, knowledge, successes and enjoyment. The opposite of this is the Asukham-Ayuh.
+Hitam-Ayuh is the life of a person who is always willing to do good to all living beings, truthful, non-stealing, calm, self-restrained, taking steps after examining the situation, virtuous, achieve Dharma-Artha-Kama, without conflict with others, worshipping whatever is worthy, devoted to knowledge-understanding-serenity of mind, and to charity and peace. The opposite of this is the Ahitam-Ayuh.
+The aim of Ayurveda is to teach what is conducive to these four kinds of life.
+The extant text has eight sthāna (books), totalling 120 chapters. The text includes a table of contents embedded in its verses, stating the names and describing the nature of the eight books, followed by a listing of the 120 chapters.[31] These eight books are[7]
+- Sutra Sthana (General principles) – 30 chapters deal with general principles, philosophy, definitions, prevention through healthy living, and the goals of the text.[32] It is divided into quadruplets of 7, making it 28 with 2 concluding chapters.
+- Nidana Sthana (Pathology) – 8 chapters on causes of diseases.[33]
+- Vimana Sthana (Specific determination) 8 chapters contain training of a physician, ethics of medical practice, pathology, diet and nourishment, taste of medicines.[34]
+- Śarira Sthana (Anatomy) – 8 chapters describe embryology & anatomy of a human body (with a section on other living beings).[35]
+- Indriya Sthana (Sensory organ based prognosis) – 12 chapters elaborate on diagnosis & prognosis, mostly based on sensory response of the patient.[33]
+- Cikitsa Sthana (Therapeutics) – 30 chapters deal with medicines and treatment of diseases.[36]
+- Kalpa Sthana (Pharmaceutics and toxicology) – 12 chapters describe pharmacy, the preparation and dosage of medicine, signs of their abuse, and dealing with poisons.[33]
+- Siddhi Sthana (Success in treatment) – 12 chapters describe signs of cure, hygiene and healthier living.[33]
+Seventeen chapters of Cikitsā sthāna and complete Kalpa sthāna and Siddhi sthāna were added later by Dṛḍhabala.[37] The text starts with Sūtra sthāna which deals with fundamentals and basic principles of Ayurveda practice. Unique scientific contributions credited to the Caraka Saṃhitā include:
+- a rational approach to the causation and cure of disease
+- introduction of objective methods of clinical examination
+The text asserts that there are four important parts to medical practice – the patient, the physician, the nurse and the medicines.[11] All four are essential to recovery and return to health, states the text. The physician provides knowledge and coordinates the treatment. He is who can "explore the dark interior of the body with the lamp of knowledge", according to the text and Valiathan's translation.[11][38] The physician must express joy and cheer towards those who can respond to treatment, masterfully avoid and save time in cases where the patient suffers from an incurable disease, while compassionate towards all.[11] The nurse must be knowledgeable, skilled at preparing formulations and dosage, sympathetic towards everyone and clean.[10] The patient is responsible for being positive, have the ability to describe how he or she feels, remember and respectfully follow the physician instructions.[10][11]
+The Charaka Samhita, states Curtin, was among the earliest texts that set a code of ethics on physicians and nurses, attributing "moral as well as scientific authority to the healer".[39][40] The text, in chapters 8 and 9 of the Vimana Sthana dedicates numerous verses to discussing the code. It mandates that the physician must seek consent before entering a patient's quarters, must be accompanied by a male member of the family if he is attending a woman or minor, must inform and gain consent from the patient or the guardians if the patient is a minor, must never resort to extortion for his service, never involve himself in any other activities with the patient or patient's family (such as negotiating loans, arranging marriage, buying or selling property), speak with soft words and never use cruel words, only do "what is calculated to do good to the patient", and maintain the patient's privacy.[41]
+There is no end in the knowledge of medical science, claims verse 3.8.12 of the Charaka Samhita, and the physician must constantly learn and devote himself to it.[42] The text asserts that a physician should discuss his findings and questions with other physicians because "when one discusses with another that is possessed of a knowledge of the same science, such discussion leads to increase of knowledge and happiness".[43] The verses that follow an outline that discussions can be hostile or peaceful, the former are unproductive, the latter useful; even if one faces hostile criticism, one must persuade with gentle words and manner, asserts the text.[44]
+The Charaka Samhita, like other ancient Hindu literature, the text presents its knowledge within a traditional framework in which divine figures such as Indra are described as sources of medical wisdom, reflecting the integration of spiritual and medical knowledge in early Indian thought.[9] The Charaka Samhita mentions Bharadvaja learning from god Indra, after pleading that "poor health was disrupting the ability of human beings from pursuing their spiritual journey", and then Indra provides both the method and specifics of medical knowledge.[9][45] The method, asserts the text, revolves around three principles: etiology, symptomology and therapeutics.[9] Thus, states Glucklich, the text presumes proper goals to include both spiritual and physical health.[9]
+The Charaka Samhita, in addition to initial recitations, uses the foundational assumptions and values embedded in various layers of the Vedas. These assumptions include the Vedic doctrine that a human being is a microcosmic replica of the universe,[9] and the ancient Hindu theory of six elements (five Prakriti and one Brahman),[9] three humors (Vata, Pitta, Kapha),[46] three Guṇas (Sattva, Rajas and Tamas) as constituent forces innate in a human body,[47] and others.[48] The text in Charak Samhita is based on philosophical concepts found in Hindu thought, including the idea of Atman(self), it is immutable and views health as a balance between bodily, mental, and existential factors, and hence thereafter the text defines physical and mental diseases as caused by a lack of correlation and imbalance in body, or mind, or both, because of external factors (Prakriti, objects of senses), age or a want of correlation (appropriate harmony, equilibrium) between the three humors or the three Gunas.[49]
+The Sushruta Samhita and Charaka Samhita have religious ideas throughout, states Steven Engler, who then concludes, "Vedic concepts play a central role in shaping the theoretical foundations of the text.".[50][51][52] The text integrates empirical observations with philosophical and spiritual concepts, reflecting a holistic approach in which physical, mental, and spiritual aspects of health are interconnected.[50]
+There is a close relationship between the philosophic presuppositions and the approach to medicine in Caraka Samhita. The Charaka Samhita is notable for its systematic approach to medicine, including detailed discussions on diagnosis, preventive care, ethics, and the importance of individualized treatment.[53][54][55]
+Diet and health
+Innumerable diseases, bodily and mental, have for their root Tamas (stupefaction, darkness). Through fault of the understanding, one indulges in the five injurious objects, suppresses the urgings of nature and accomplishes acts that are highly rash. The man of Ignorance then becomes united with conditions for disease. The man of Knowledge, however, purified by knowledge avoids those conditions. One should never take any food, acting only from a desire for it or guided by ignorance. Only food that is beneficial should be eaten, after proper examination. Verily, the body is the result of food.
+Charaka Samhita dedicates Chapters 5, 6, 25, 26 and 27 to "Aharatattva" (dietetics), stating that a wholesome diet is essential for good health and to prevent diseases, while unwholesome food is an important cause of diseases.[59]
+The tastes are six. They are sweet, sour, saline, pungent, bitter and astringent.
+Properly used, they nourish the body.
+Improperly used (excess or deficient), they verily lead to the provocation of the Dosha.
+The Dosha are three: Vata, Pitta and Kapha.
+When they are in their normal state, they are beneficial to the body.
+When, however, they become disorganized, verily they afflict the body with diseases of diverse kinds.
+The text suggests that foods are source of heat, nutritive value as well as physiological substances that act like drugs inside human body. Charaka identifies the three humors in the human body: Vata (linked with motion), Pitta (linked with metabolism), and Kapha (linked to structure). Imbalances or displacements of these three is the root of all diseases and malfunctions of the human body.[15] Furthermore, along with medicine, Charaka Samhita in Chapters 26 and 27, states that proper nutrition is essential for expedient recovery from sickness or surgery.[59]
+The Charaka Samhita suggests a regimen of Mamsa Rasa (meat soup) during pregnancy from the 6th month onwards.[62]
+Freshly cut meat is also recommended by the text for treatment of poison: the cut meat is pressed against the affected part or spot of insect or reptile bite to absorb the poison.[63]
+Ray et al. list medicinal substances from over 150 animal origins that are described in Charaka Samhita, and the chapters these are found in.[64] These range from meat of wild animals such as fox and crocodile, to that of freshly cut fish, fish oil, eggs of birds, bee's wax.[64] Additionally, the text describes hundreds of formulations (gruel) it asserts to be of medicinal value from a mixture of animal products and herb or plant products,[65][66] as well as inert minerals such as various salts, soots and alkalis.[67][68]
+Numerous chapters in the Charaka Samhita are dedicated to identifying and classifying seeds, roots, flowers, fruits, stems, aromatic leaves, barks of different trees, plants juices, mountain herbs, animal products ranging from their milk to their excretory waste after the animals eat certain diet or grasses, different types of honey, stones, salts and others.[69] The text also describes numerous recipes, detailing how a particular formulation should be prepared. A typical recipe appears in the Chikitsa Sthana book of the Charaka Samhita as follows:[69]
+Anu Taila recipe
+Take a measure of sesame seeds.
+Macerate them in goat's milk.
+Then pound them in goat's milk.
+Place the pounded product on a piece of clean cloth.
+Place the product and cloth over a vessel filled with goat's milk.
+Apply mild heat to the vessel. Let vapors from heated milk slightly boil the sesame paste.
+Mix the boiled paste with pulverized liquorice, adding an equal measure of goat's milk.
+Press the oil out of the mixed product.
+Add this oil to the (standard) decoction of ten roots in the ratio of one to four.
+To this oil mix, add paste of Rasna, Madhuka and Saindhava salt in the ratio of four to one.
+Boil all these together. Filter. Extract and collect the oil.
+Repeat the root-paste-salt-oil combining and boiling process ten times.
+The resulting oil is called Anu-taila.
+The text, thereafter, asserts that this Anu-taila is to be used as a rubbing oil and as a nasal drop for a certain class of ailments.[72] Glucklich mentions other medical texts from ancient India which include the use of Anu-taila in skin therapy.[73]
+The Charaka Samhita discusses sexual diseases as well as its theory of treatment of sexual dysfunctions and virility (Vajikarana). The text emphasizes methods of body cleansing, sexual health-promoting conduct, behavior and diet. Certain herb and mineral combinations are part of its regimen.[74] The text asserts that obesity and a lifestyle lacking exercise is linked to sexual dysfunctions (Kṛcchra Vyavāya), dedicating many verses to this.[74][75]
+The text, states Arnold, contains many verses relating to women's sexual health, suggesting "great antiquity of certain methods and therapeutic agents used in the treatment of gynecological cases", for example, the cautery, pessaries, and astringent washes.[76]
+Chapter VIII of the Charaka Samhita's Vimana Sthana book includes a section for the student aiming to become a physician.[14][77] The text asserts that any intelligent man who knows the challenge and patience necessary to become a physician must first decide on his guru (teacher) and the books he must study.[78] The Charaka Samhita claims, according to Kaviratna and Sharma translation, that "diverse treatises on medicine are in circulation", and the student must select one by a reputed scholar known for his wisdom, is free from tautology, ascribed to a Rishi, well compiled and has bhasya (commentaries), which treats nothing but the professed subject, is devoid of slang and unfamiliar words, explain its inferences, is non-contradictory, and is well illustrated.[14][78]
+The teacher for apprenticeship should be one who knows the field, has experience gained from successfully treating diseases, who is compassionate towards who approach him, who lives a life of inner and outer Shaucha, is well equipped, who knows the characteristics of health and disease, one who is without malice towards anyone, is free of anger, who respects privacy and pain of his patients, is willing to teach, and is a good communicator.[14][42] When one finds such a teacher, asserts the Caraka Samhita, the student must revere the teacher like a deity or one's own father, because it is by his grace that one becomes educated.[14][42]
+When the teacher accepts a student as his apprentice, asserts the Charaka Samhita, he should in the presence of fire initiate the student with the following mandates during the period of apprenticeship – "thou shalt be a brahmacharin, wear beard and mustache, thou shalt be always truthful, abstain from meat and unclean diet, never harbor envy, never bear weapons, thou shalt do anything I say except if that may lead to another person's death or to great harm or to a sin, thou shalt behave like my son, never be impatient, always be attentive, behave with humility, act after reflection, and always seek whether sitting or standing the good of all living creatures".[14][79]
+The most celebrated commentary on this text is the Carakatātparyaṭīkā "Commentary on the Meaning of the Caraka" or the Ayurveda Dīpikā, "The Lamp to Ayurveda" written by Chakrapani Datta (1066). Other notable commentaries are Bhattaraka Harichandra's Carakanyāsa (c. 4th–6th century), Jejjaṭas Nirantarapadavyākhyā (c. 875), Shivadasa Sena's Carakatattvapradīpikā (c. 1460). Among the more recent commentaries are Narasiṃha Kavirāja's Carakatattvaprakāśa, Gaṅgādhara Kaviratna's Jalpakalpatāru (1879) and Yogindra Nath Sen's Charakopaskara (1920).[80]
+The earliest scholarly bhasya (review, commentary) in Sanskrit may be of Bhattar Harichandra's Carakanyasa on the redaction by Dṛḍhabala.[81] Two manuscripts of this bhasya have survived into the modern era, and currently stored as number 9290 in Asiatic Society of Kolkata and number 13092 manuscript at the Government East Library, Chennai.[81]
+The Charaka Samhita is among the most important ancient medical treatises. It is one of the foundational texts of the medical tradition in India, alongside the Susruta Saṃhitā, the Bheḷa-Saṃhitā, and the medical portions of the Bower Manuscript.[82][83][84]
+The Charaka Samhita is the oldest known Hindu text on Ayurveda (life sciences), followed by the Sushruta Samhita and Ashtanga Hrdaya. Except for some topics and their emphasis, they discuss many similar subjects such as General Principles, Pathology, Diagnosis, Anatomy, Sensorial Prognosis, Therapeutics, Pharmaceutics and Toxicology.[82][85][86] The Sushruta and Caraka texts differ in one major aspect, with Sushruta Samhita providing the foundation of surgery, while Caraka Samhita being primarily a foundation of medicine.[85]
+The text is not only an interesting source of ancient medical practices, it also may be a source of valuable information on ecological, social, and economic conditions in ancient India.[16] The text describes physical geography with words such as Jangala, Aanoopa, and Sadharana, then lists the trees, vegetables, lakes and rivers, bird life and animals found in each of these regions.[16] Many of the drugs mentioned, they state, are linked to region of their origin (e.g. Maghadi from Maghada and Kashmarya from Kashmir).[16] Ray et al. list the numerous mammals, reptiles, insects, fishes, amphibians, arthropods and birds and the respective chapters of Caraka Samhita these are mentioned in.[87]
+The text also states that the food habits of ancient Indians varied by region.[16] Mamsa (meat) was popular with people who lived in Bahlika, Pahlava, Cheena, Shoolika, Yavana and Shaka. People of Prachya preferred Matsya (fish), according to Bhavana and Shreevathsa translation.[16] Those living in Sindhu Desha (now Gujarat and south Pakistan) were habituated to milk, according to Caraka Samhita, while people of Ashmaka and Avantika consumed more oily and sour food.[16] The people of Dakshina Desha (South India) preferred Peya (thin gruel), whereas those of Uttara (North) and Pashchima (West) liked Mantha. Residents of Madhya Desha (Central India) preferred barley, wheat and milk products, according to the text.[16]
+- ↑ Meulenbeld 1999, vol. IA, pp. 7-180.
+- ↑ Valiathan, M. S. (2003) The Legacy of Caraka Orient Longman ISBN 81-250-2505-7 reviewed in Current Science, Vol.85 No.7 Oct 2003, Indian Academy of Sciences seen at June 1, 2006
+- 1 2 "Charaka-samhita | Ayurvedic Medicine, Ancient Texts, Sanskrit | Britannica". www.britannica.com. Retrieved 2025-09-06.
+- ↑ E. Schultheisz (1981), History of Physiology, Pergamon Press, ISBN 978-0080273426, page 60-61, Quote: "(...) the Caraka Samhita and the Susruta Samhita, both being recensions of two ancient traditions of the Hindu medicine".
+- ↑ Wendy Doniger (2014), On Hinduism, Oxford University Press, ISBN 978-0199360079, page 79, Quote: A basic assumption of Hindu medical texts like the Caraka Samhita (composed sometime between 100 BCE and 100 CE) is the doctrine of the three (...);
+Sarah Boslaugh (2007), Encyclopedia of Epidemiology, Volume 1, SAGE Publications, ISBN 978-1412928168, page 547, Quote: "The Hindu text known as Sushruta Samhita (600 AD) is possibly the earliest effort to classify diseases and injuries"
+- ↑ Thomas Banchoff (2009), Religious pluralism, globalization, and world politics, Oxford University Press, ISBN 978-0195323412, page 284, Quote: An early Hindu text, the Caraka Samhita, vividly describes the beginning of life (...)
+- 1 2 Balodhi JP (1987). "Constituting the outlines of a philosophy of ayurveda: mainly on mental health import". Indian J Psychiatry. 29 (2): 127–31. PMC 3172459. PMID 21927226.
+- 1 2 Meulenbeld 1999, IA, part 1, chapter 10 Caraka, his identity and date
+- 1 2 3 4 5 6 7 Ariel Glucklich (2008). The Strides of Vishnu: Hindu Culture in Historical Perspective. Oxford University Press, USA. pp. 141–142. ISBN 978-0-19-531405-2.
+- 1 2 3 Robert Svoboda (1992). Ayurveda: Life, Health and Longevity. Penguin Books. pp. 189–190. ISBN 978-0140193220.
+- 1 2 3 4 5 MS Valiathan (2009), An Ayurvedic view of life, Current Science, Volume 96, Issue 9, pages 1186-1192
+- ↑ F.A. Hassler, Caraka Samhita, Science, Vol. 22, No. 545, pages 17-18
+- ↑ Kaviratna & Sharma 1913, pp. 549–550 (Volume 2 of 5).
+- 1 2 3 4 5 6 Sanskrit: Vimana Sthana, Chapter 8 Archived 2013-10-29 at the Wayback Machine, pages 323-326 (Note this manuscript archive numbers the verses differently than numbering found in other manuscripts)
+- 1 2 Wujastyk, Dominik (April 29, 2003). The Roots of Ayurveda. Penguin Publishing Group. ISBN 9780140448245.
+- 1 2 3 4 5 6 7 8 Bhavana KR and Shreevathsa (2014). "Medical geography in Charaka Samhita". AYU. 35 (4): 371–377. doi:10.4103/0974-8520.158984. PMC 4492020. PMID 26195898.
+- ↑ Debiprasad Chatopadhyaya (1978). Science and Society in Ancient India. pp. 29–32.
+- ↑ Debiprasad Chatopadhyaya (1978). Science and Society in Ancient India. pp. 29–30.
+- ↑ Vishwakarma R, Goswami PK (2013). "A review through Charaka Uttara-Tantra". AYU. 34 (1): 17–20. doi:10.4103/0974-8520.115438. PMC 3764873. PMID 24049400.
+- ↑ Meulenbeld 1999, p. 114.
+- ↑ Philipp Maas (2010), "On What Became of the Carakasaṃhitā after Dṛḍhabala's Revision", eJournal of Indian Medicine, Vol. 3, No. 1, pages 1–22
+- 1 2 3 4 Surendranath Dasgupta (1922). A History of Indian philosophy, Vol 1. Cambridge University Press. pp. 283–284.
+- ↑ Monier-Williams, Monier (1899). "Sanskrit-English Dictionary". Cologne Dictionaries. OUP. Retrieved 2016-01-29.
+- ↑ Kenneth Zysk (2012), Understanding Mantras (Editor: Harvey Alper), Motilal Banarsidass, ISBN 978-8120807464, pages 123-129
+- ↑ Michael Witzel (2003), "Vedas and Upaniṣads", in The Blackwell Companion to Hinduism (Editor: Gavin Flood), Blackwell, ISBN 0-631215352, page 68
+- ↑ M. S. Valiathan. The Legacy of Caraka. Orient Blackswan. p. 22.
+- ↑ Surendranath Dasgupta (1922). A History of Indian philosophy, Vol 1. Cambridge University Press. pp. 284–289 with footnotes.
+- ↑ Thakar VJ (2010). "Historical development of basic concepts of Ayurveda from Veda up to Samhita". AYU. 31 (4): 400–402. doi:10.4103/0974-8520.82024. PMC 3202268. PMID 22048529.
+- ↑ Surendranath Dasgupta (1922). A History of Indian philosophy, Vol 1. Cambridge University Press. pp. 277–278.
+- ↑ S. Cromwell Crawford (2003), Hindu Bioethics for the Twenty-first Century, State University of New York Press, ISBN 978-0791457795, pages 41-42
+- ↑ Ray, Gupta & Roy 1980, pp. 424–438.
+- ↑ Ray, Gupta & Roy 1980, pp. 4–5, 16–20, 23.
+- 1 2 3 4 Ray, Gupta & Roy 1980, pp. 4–5.
+- ↑ Ray, Gupta & Roy 1980, pp. 4–5, 20–22.
+- ↑ Ray, Gupta & Roy 1980, pp. 4–5, 26.
+- ↑ Ray, Gupta & Roy 1980, pp. 4–5, 23–25.
+- ↑ Anthony Cerulli (2011). Somatic Lessons: Narrating Patienthood and Illness in Indian Medical Literature. SUNY Press. p. 37.
+- ↑ Ray, Gupta & Roy 1980, pp. 21–22.
+- ↑ Curtin, Leah (2001). "Guest Editorial". International Nursing Review. 48 (1): 1–2. doi:10.1046/j.1466-7657.2001.00067.x. PMID 11316272.
+- ↑ Rao, M. S. (2012). "The history of medicine in India and Burma". Medical History. 12 (1): 52–61. doi:10.1017/S002572730001276X. PMC 1033772. PMID 4230364.
+- ↑ Kaviratna & Sharma 1913, pp. 553-558 (Volume 2 of 5).
+- 1 2 3 Kaviratna & Sharma 1913, pp. 547-548 (Volume 2 of 5).
+- ↑ Kaviratna & Sharma 1913, p. 557 (Volume 2 of 5).
+- ↑ Kaviratna & Sharma 1913, p. 558-559 (Volume 2 of 5).
+- ↑ Kaviratna & Sharma 1913, pp. 1-4 (Volume 1 of 5).
+- ↑ Surendranath Dasgupta (1922). A History of Indian philosophy, Vol 1. Cambridge University Press. pp. 325–339 with footnotes.
+- ↑ Wendy Doniger (2014), On Hinduism, Oxford University Press, ISBN 978-0199360079, page 79
+- ↑ Ariel Glucklich (1993). The Sense of Adharma. Oxford University Press. pp. 97–98. ISBN 978-0198024484.
+- ↑ Kaviratna & Sharma 1913, pp. 4-8 (Volume 1 of 5).
+- 1 2 Engler 2003, pp. 416–463.
+- ↑ Ray, Gupta & Roy 1980, pp. 5–7.
+- ↑ Kaviratna & Sharma 1913, pp. 400-402 with footnotes (Volume 1 of 5), Sashira Sthanam Chapter 1 verses 1-92, pages 651-676 (of Kaviratna Vol 2 of 5), etc..
+- ↑ Samantha K. Hastings (2014). Annual Review of Cultural Heritage Informatics: 2012-2013. Rowman & Littlefield Publishers. pp. 48–49. ISBN 978-0759123342.
+- ↑ Pramod Thakar (1995), Philosophical Foundations in Ancient Indian Medicine: Science, Philosophy, and Ethics in Caraka-samhita, PhD Thesis awarded by Boston College, OCLC 42271152
+- ↑ Baragi, Umapati C.; Ganer, Jyoti M. (2025-06-12). "Charaka Samhita: The Timeless Gem of Ayurveda". Journal of Ayurveda and Integrated Medical Sciences. 10 (5): 1–3. doi:10.21760/jaims.10.5.1. ISSN 2456-3110.
+- ↑ Kaviratna & Sharma 1913, pp. 400-401 (Volume 1 of 5).
+- ↑ Thakkar J, Chaudhari S, Sarkar PK (2011). "Ritucharya: Answer to the lifestyle disorders". AYU. 32 (4): 466–471. doi:10.4103/0974-8520.96117. PMC 3361919. PMID 22661838.
+- ↑ Sanskrit: Sutra Sthana, Chapter 28 Archived 2013-10-29 at the Wayback Machine, pages 225-226
+- 1 2 Ray, Gupta & Roy 1980, pp. 18–19.
+- ↑ Kaviratna & Sharma 1913, pp. 446 (Volume 2 of 5).
+- ↑ Sanskrit: Vimana Sthana, Chapter 28 Archived 2013-10-29 at the Wayback Machine, pages 225-226, verse 4-5 (Note this archive numbers the verses differently than numbering found in other manuscripts)
+- ↑ Dwivedi M (1995). "Ayurvedic concept of food in pregnancy". Anc Sci Life. 14 (4): 245–7. PMC 3331247. PMID 22556705.
+- ↑ Ray, Gupta & Roy 1980, pp. 24–25.
+- 1 2 Ray, Gupta & Roy 1980, pp. 38–51.
+- ↑ Ray, Gupta & Roy 1980, pp. 52–77.
+- ↑ Kaviratna & Sharma 1913, pp. 13-18 (Volume 1 of 5).
+- ↑ Ray, Gupta & Roy 1980, pp. 78–85.
+- ↑ Kaviratna & Sharma 1913, p. 17 (Volume 1 of 5), see discussion of yavakshara in footnote "j".
+- 1 2 Kaviratna & Sharma 1913, pp. Volumes 2, 3 and 4.
+- ↑ Kaviratna & Sharma 1913, pp. 1746-1747 (Volume 4).
+- ↑ Sanskrit: Chikitsa Sthana, Chapter 26 Archived 2013-10-29 at the Wayback Machine, pages 902-903 (Note this archive numbers the verses differently than numbering found in other manuscripts)
+- ↑ Kaviratna & Sharma 1913, pp. 1746-1749 (Volume 4).
+- ↑ Ariel Glucklich (1993). The Sense of Adharma. Oxford University Press. pp. 96–97. ISBN 978-0198024484.
+- 1 2 Dalal PK, Tripathi A, Gupta SK (2013). "Vajikarana: Treatment of sexual dysfunctions based on Indian concepts". Indian J Psychiatry. 55 (Suppl 2): S273–6. doi:10.4103/0019-5545.105550. PMC 3705695. PMID 23858267.
+- ↑ Geetha P, Aravind BS, Pallavi G, Rajendra V, Rao R, Akhtar N (2012). "Sexual dysfunction (Kṛcchra Vyavāya) in obesity (Sthaulya): Validation by an observational study". Anc Sci Life. 32 (2): 76–81. doi:10.4103/0257-7941.118535. PMC 3807961. PMID 24167331.
+- ↑ Arnold CH (1936). "Historical Gynecology". Cal West Med. 44 (1): 40–3. PMC 1760219. PMID 18743509.
+- ↑ Kaviratna & Sharma 1913, pp. 546 (Volume 2 of 5).
+- 1 2 Kaviratna & Sharma 1913, pp. 546-547 (Volume 2 of 5).
+- ↑ Kaviratna & Sharma 1913, pp. 552-553 (Volume 2 of 5).
+- ↑ "COMPARATIVE STUDY OF THREE - COMMENTARIES OF CHARAK-SAMHITA" (PDF).
+- 1 2 Gaur BL (2012). "Bhattar Harichandra: The first commentator of Caraka Samhita". AYU. 33 (3): 328–31. doi:10.4103/0974-8520.108815. PMC 3665101. PMID 23723636.
+- 1 2 Meulenbeld 1999, pp. 203–389 (Volume IA).
+- ↑ Ray, Gupta & Roy 1980, pp. 203–389.
+- ↑ Wujastyk, Dominik (2003). The Roots of Ayurveda. London etc.: Penguin. pp. 149–160. ISBN 978-0140448245.
+- 1 2 Menon IA, Haberman HF (1969). "Dermatological writings of ancient India". Med Hist. 13 (4): 387–392. doi:10.1017/s0025727300014824. PMC 1033984. PMID 4899819.
+- ↑ Ray, Gupta & Roy 1980.
+- ↑ Ray, Gupta & Roy 1980, pp. 30–37.
+- Ācārya, Yādava Trivikrama (ed.) Maharṣiṇā Punarvasunopadiṣṭā, tacchiṣyeṇĀgniveśena praṇītā, CarakaDṛḍhabalābhyāṃ pratisaṃskṛtā Carakasaṃhitā, śrīCakrapāṇidattaviracitayā Āyurvedadīpikāvyākhyayā saṃvalitā Nirnaya Sagara Press, 1941. The best current edition of the Sanskrit text. Often reprinted. Online machine-readable transcription available at SARIT.info
+- Engler, Steven (2003). "Numen. 50 (4): 416–463. doi:10.1163/156852703322446679. hdl:11205/105.
+- Kaviratna, Avinash C.; Sharma, P. (1913). The Charaka Samhita 5 Vols. Sri Satguru Publications. ISBN 978-81-7030-471-5. {{cite book}}: ISBN / Date incompatibility (help)
+- Menon, I A and H F Haberman, Dermatological writings of ancient India Medical History. 1969 October; 13(4): 387–392. seen at The Wellcome Trust Centre for the History of Medicine at University College London [link removed] June 1, 2006
+- Meulenbeld, G. J. A History of Indian Medical Literature (Groningen, 1999–2002), vol. IA, pp. 7–180, gives a detailed survey of the contents of the Carakasaṃhitā and a comprehensive discussion of all historical matters related to the text, its commentators, and its later history in the Islamic world and in Tibet.
+- Meulenbeld, Gerrit Jan (1999). A History of Indian Medical Literature: Text. Forsten. ISBN 978-90-6980-124-7.
+- Sharma, P. V. Caraka-Saṃhitā: Agniveśa's Treatise Refined and annotated by Caraka and Redacted by Dṛḍhabala (text with English translation) Chaukhambha Prakashan, 1981–1994. The best modern English translation of the whole text. Volume 4 gives summaries of the commentary of Chakrapani Datta.
+- Ray, Priyadaranjan; Gupta, Hirendra Nath; Roy, Mira (1980). Suśruta Saṃhita (a Scientific Synopsis). New Delhi: INSA.
+- Sharma, R. K. & Bhagwan Dash, V. Agniveśa's Caraka Saṃhitā (Text with English Translation & Critical Exposition Based on Cakrapāṇi Datta's Āyurveda Dīpikā) Chowkhamba Sanskrit Series Office, 1976–2002. Another good English translation of the whole text, with paraphrases of the commentary of Chakrapani Datta.
+- Wujastyk, Dominik, The Roots of Ayurveda (Penguin Classics, 3rd edition, 2003), pp. 1–50 gives an introduction to the Carakasaṃhitā and a modern translation of selected passages.
+- Charaka Samhita English Translation All 7 volumes of Charaka Samhita in pdf for free.
+- The Charaka Samhita, Full English translation by Shree Gulabkunverba Ayurvedic Society, 1949 (includes glossary)
+- Charak Samhita New Edition Charak Samhita Research, Training and Skill Development Centre, India
+- Charak Samhita New Edition Archived 2020-03-02 at the Wayback Machine,
+- English translation of Charaka Samhita, HathiTrust Archives, 5 Volumes
+- Charaka Samhita – a scientific synopsis archived version Ray and Gupta, National Institute of Sciences, India
+- Charak Samhita Original Sanskrit Text with commentary
+- Carakasaṃhitā (Sanskrit, IAST-Translit), SARIT Initiative, The British Association for South Asian Studies and The British Academy
+- Philosophy and Medicine in Early Classical India III, Department of South Asian, Tibetan and Buddhist Studies, University of Vienna
+- Devendranath Sen Gupta; Upendranath Sen Gupta, eds. (1897). The Charaka-Samhita by Mahamuni Agnibesha, Revised by Maharshi Charaka (in Sanskrit). Dhanvantari Machine Press, Calcutta.
+- Kenneth G. Zysk; Tsutomu Yamashita (2018). "Jajjaṭa's Nirantarapadavyākhyā and Other Commentaries on the Carakasaṃhitā". eJournal of Indian Medicine. 10: 1–113. doi:10.21827/5c3f01174756c.

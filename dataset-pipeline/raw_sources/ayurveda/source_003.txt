@@ -1,0 +1,345 @@
+SOURCE_URL: https://en.wikipedia.org/wiki/Sushruta_Samhita
+
+| Part of a series on |
+| Hindu scriptures and texts |
+|---|
+| Related Hindu texts |
+The Sushruta Samhita (Sanskrit: सुश्रुतसंहिता, lit. 'Suśruta's Compendium', IAST: Suśrutasaṃhitā) is an ancient Sanskrit text on medicine and one of the most important such treatises on this subject to survive from the ancient world. The Compendium of Suśruta is one of the foundational texts of Ayurveda, alongside the Charaka-Saṃhitā, the Bhela-Saṃhitā, and the medical portions of the Bower Manuscript.[1][2] It is one of two foundational Hindu texts on the medical profession that have survived from ancient India.[3]
+The Suśrutasaṃhitā is of great historical importance because it includes historically unique chapters describing surgical training, instruments and procedures.[2][4][page needed] The oldest surviving manuscript of the Suśrutasaṃhitā is MS Kathmandu KL 699, a palm-leaf manuscript preserved at the Kaiser Library, Nepal, dated to 878 AD.[5][6]
+Ancient qualifications of a Nurse
+That person alone is fit to nurse or to attend the bedside of a patient, who is cool-headed and pleasant in his demeanor, does not speak ill of any body, is strong and attentive to the requirements of the sick, and strictly and indefatigably follows the instructions of the physician.
+The most detailed and extensive consideration of the date of the Suśrutasaṃhitā is that published by Gerrit Jan Meulenbeld in his History of Indian Medical Literature (1999–2002). Meulenbeld states that the Suśrutasaṃhitā is likely a work that includes several historical layers, whose composition may have begun in the last centuries BCE and was completed by another author who redacted its first five sections and added the long, final section, the Uttaratantra.[1] It is likely that the Suśruta-saṃhitā was known to the scholar Dṛḍhabala (fl. 300–500 CE), which gives the latest date for the version of the work that has survived into the modern era.[1]
+In Suśrutasaṃhitā - A Scientific Synopsis, the authors noted the following view, which is broadly the same as Meulenbeld's:[8]
+"The Chronology Committee of the National Institute of Sciences of India (Proceedings, 1952),[9] was of the opinion that third to fourth centuries A. D. may be accepted as the date of the recension of the Suśruta Saṃhitā by Nāgārjuna, which formed the basis of Dallaṇa's commentary."
+The above view remains the consensus amongst university scholars of the history of Indian medicine and Sanskrit literature.
+Rudolf Hoernlé (1841–1918) proposed in 1907 that because the author of the Śatapathabrāhmaṇa, a Vedic text from the mid-first-millennium BCE, was aware of Sushruta's doctrines, Sushruta's work should be dated based on the composition date of Śatapathabrāhmaṇa.[10] The composition date of the Brahmana was itself unclear, added Hoernle, but he estimated it to be about the sixth century BCE.[10] However, Hoernle's view was based on the unexamined assumption that the ideas about the human skeleton in the Suśrutasaṃhitā preceded those of the Brāhmaṇa. He seems never to have questioned this assumption.
+Hoernle's date of 600 BCE for the Suśrutasaṃhitā was challenged by intervening scholarship over the last century. This scholarship was summarized by Meulenbeld in his History of Indian Medical Literature.[11]
+Central to the problem of chronology is the fact that the Suśrutasaṃhitā was the work of several hands. The internal tradition recorded in manuscript colophons and by medieval commentators makes clear that an old version of the Suśrutasaṃhitā consisted of sections 1-5, with the sixth part having been added by a later author. However, the oldest extant manuscripts include the sixth section, called "The Later Book" (Skt. Uttara-tantra). Manuscript colophons refer to the whole work as "The Suśrutasaṃhitā together with the Uttara-tantra," reinforcing the idea that they are a combined work. Thus, it does not make sense to speak of "the date of Suśruta." Like "Hippocrates," the name "Suśruta" refers to the work of many authors working over several centuries.
+As mentioned above, scores of scholars have proposed hypotheses on the formation and dating of the Suśrutasaṃhitā, ranging from 2000 BCE to the sixth century CE. These views have been gathered and described by the medical historian Jan Meulenbeld.[12]
+Sushruta or Suśruta (Sanskrit: सुश्रुत, IAST: Suśruta, lit. 'well heard',[13] an adjective meaning "renowned"[14]) is named in the text as the author, who is presented in later manuscripts and printed editions a narrating the teaching of his guru, Divodāsa.[15][16] Early Buddhist Jatakas mention a Divodāsa as a physician who lived and taught in ancient Kashi (Varanasi).[11] The earliest known mentions of the name Suśruta firmly associated with the tradition of the Suśrutasaṃhitā is in the Bower Manuscript (4th or 5th century CE), where Suśruta is listed as one of the ten sages residing in the Himalayas.[17]
+After a review of all past scholarship on the identity of Suśruta, Meulenbeld concluded that:
+As is obvious from the foregoing, it is rather generally assumed that we owe the main part of the Suśrutasaṃhitā or an earlier version of it to a historical person called Suśruta. This assumption, however, is not based on uncontrovertible evidence and may be illusory. The text of the Suśrutasaṃhitā does not warrant that the one who composed it was a Suśruta. The structure of the treatise shows without ambiguity that the author, who created a coherent whole out of earlier material, attributed the teachings incorporated in his work to Kāśirāja Divodāsa...[18]
+The text has been called a Hindu text by many scholars.[19][20][21] The text discusses surgery with the same terminology found in more ancient Hindu texts,[22][23] mentions Hindu gods such as Narayana, Hari, Brahma, Rudra, Indra and others in its chapters,[24][25] refers to the scriptures of Hinduism namely the Vedas,[26][27] and in some cases, recommends exercise, walking and "constant study of the Vedas" as part of the patient's treatment and recovery process.[28] The text also uses terminology of Vaiśeṣika, Samkhya and other schools of Hindu philosophy.[29][30][31]
+The Sushruta Samhita and Caraka Samhita have religious ideas throughout, states Steven Engler, who then concludes "Vedic elements are too central to be discounted as marginal".[31] These ideas include the use of terms and same metaphors that are variously pervasive in Buddhist and Hindu scriptures – the Vedas, and the inclusion of theory of Karma, self (Atman) and Brahman (metaphysical reality) along the lines of those found in ancient Hindu and Buddhist texts.[31] However, adds Engler, the text also includes another layer of ideas, where empirical rational ideas flourish in competition or cooperation with religious ideas.[31] Following Engler's study, contemporary scholars have abandoned the distinction "religious" vs. "empirico-rational" as no longer being a useful analytical distinction.
+The text may have Buddhist influences, since a redactor named Nagarjuna has raised many historical questions, although he cannot have been the person of Mahayana Buddhism fame.[32] Zysk produced evidence that the medications and therapies mentioned in the Pāli Canon bear strong resemblances and are sometimes identical to those of the Suśrutasaṃhitā and the Carakasaṃhitā.[33]
+In general, states Zysk, Buddhist medical texts are closer to Sushruta than to Caraka,[34] and in his study suggests that the Sushruta Samhita probably underwent a "Hinduization process" around the end of 1st millennium BCE and the early centuries of the common era after the Hindu orthodox identity had formed.[35] Clifford states that the influence was probably mutual, with Buddhist medical practice in its ancient tradition prohibited outside of the Buddhist monastic order by a precedent set by Buddha, and Buddhist text praise Buddha instead of Hindu gods in their prelude.[36] The mutual influence between the medical traditions between the various Indian religions, the history of the layers of the Suśruta-saṃhitā remains unclear, a large and difficult research problem.[32]
+Sushruta is reverentially held in Hindu tradition to be a descendant of Dhanvantari, the mythical god of medicine,[37] or as one who received the knowledge from a discourse from Dhanvantari in Varanasi.[15]
+The oldest known manuscript of the Sushruta Samhita is preserved at the Kaiser Library, Kathmandu, Nepal as manuscript MS Kathmandu Kaiser Library 699. A microfilm copy of the MS was created by Nepal-German Manuscript Preservation Project (NGMCP C 80/7) and is stored in the National Archives, Kathmandu.[6] The partially damaged manuscript consists of 152 folios, written on both sides, with 6 to 8 lines in transitional Gupta script. The manuscript has been verifiably dated to have been completed by the scribe on Sunday, April 13, 878 CE (Manadeva Samvat 301).[6]
+Much of the scholarship on the Suśruta-saṃhitā is based on editions of the text that were published during the nineteenth and early twentieth centuries. This includes the important edition by Vaidya Yādavaśarman Trivikramātmaja Ācārya that also includes the commentary of the scholar Dalhaṇa.[38]
+The printed editions are based on the small subset of surviving manuscripts that was available in the major publishing centers of Bombay, Calcutta and elsewhere when the editions were being prepared – sometimes as few as three or four manuscripts. But these do not adequately represent the large number of manuscript versions of the Suśruta-saṃhitā that have survived into the modern era. Taken together, all printed versions of the Suśrutasaṃhitā are based on no more than ten percent of the more than 230 manuscripts of the work that exist today.[39]
+Anatomy and empirical studies
+The different parts or members of the body as mentioned before including the skin, cannot be correctly described by one who is not well versed in anatomy. Hence, any one desirous of acquiring a thorough knowledge of anatomy should prepare a dead body and carefully, observe, by dissecting it, and examine its different parts.
+The Sushruta Samhita is among the most important ancient medical treatises.[1] It is one of the foundational texts of the medical tradition in India, alongside the Caraka-Saṃhitā, the Bheḷa-Saṃhitā, and the medical portions of the Bower Manuscript.[1][2]
+The relative chronology of the Sushruta Samhita and the Charaka Samhita remains an open research question (in 2025). Except for some topics and their emphasis, both discuss many similar subjects such as General Principles, Pathology, Diagnosis, Anatomy, Sensorial Prognosis, Therapeutics, Pharmaceutics and Toxicology.[41][42][1]
+The Sushruta and Charaka texts differ in one major aspect, with Sushruta Samhita providing more detailed descriptions of surgery, surgical instruments and surgical training. The Charaka Samhita mentions surgery, but only briefly.
+The Sushruta Samhita, in its extant form, is divided into 186 chapters and contains descriptions of 1,120 illnesses, 700 medicinal plants, 64 preparations from mineral sources and 57 preparations based on animal sources.[43]
+The Suśruta-Saṃhitā is divided into two parts: the first five books (Skt. Sthanas) are considered to be the oldest part of the text, and the "Later Section" (Skt. Uttaratantra) that was added perhaps by an author named Nagarjuna.[44] The Uttaratantra is itself divided into internal subsections: surgery (Śālakyatantra 1-26), children's medicine (Kumāratantra 27-38), therapy (Kāyacikitsā 39-59), supernatural beings (Bhūtavidyā 60-62), and generic supplement (Tantrabhūṣaṇa 63-66).
+The content of these 186 chapters is diverse, some topics are covered in multiple chapters in different books. A summary according to the Bhishagratna's translation is as follows:[45][46][47]
+| Sushruta Samhita | | | |
+|---|---|---|---|
+| Book | Chapter | Topics (incomplete)[note 1] | Translation Comments |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| 1. Sutra-sthana | | | |
+|---|---|---|---|
+| | 1.I | Origin of the Ayurveda: eight divisions, history, definition of Purusha (patient), what is a disease, stages of a disease, classifications | [50] |
+| | 1.II | Medical education: qualifications of a student, oath of care, promise of the student to the teacher, ethical prohibitions | [51] |
+| | 1.III | Classification of (Original) Samhita: Table of contents, synopsis of the text, skilful and unskilful physicians, how to study for medical practice, need for "constant practice to attain perfection" | [52] |
+| | 1.IV | Preface and explanations: Need for clear exposition, defects resulting from unclear statements, duties of a student | [53] |
+| | 1.V | Preliminary surgical measures: Types of surgical operations, collecting equipment and accessories, prophylactics, modes of incision, post surgical steps, dressing wounds, instructions to the patient after surgery, measures to remove pain | [54] |
+| | 1.VI | Seasons and their influence on health and medicine: effect of weather, change in weather, causes of epidemics, prophylactic measures, natural and unnatural seasons | [55] |
+| | 1.VII | Surgical appliances, their use and construction: names, dimensions, use and functions, excellence of each appliance, defect of each appliance, accessories | [56] |
+| | 1.VIII | Surgical instruments, their use and construction: handling instruments, sharpening, edging, tempering, maintenance, when should each be used and not used | [57] |
+| | 1.IX | Training for surgery: use of dummies and fruits to learn and pre-practice surgery | [58] |
+| | 1.X | Qualifications and certification of a physician: effect of weather, change in weather, causes of epidemics, prophylactic measures, natural and unnatural seasons | [59] |
+| | 1.XI | Preparing Alkalis, their uses: how to prepare the solutions, external and internal uses, cauterization, potencies, defects, dangers, reaction, preventing abuse | [60] |
+| | 1.XII | Cauterization: preparation and process for various injuries and diseases, various types of cauterization | [61] |
+| | 1.XIII | Leeching: suitable and unsuitable patients, mode of vitiating dhatu (blood), finding, collecting and keeping leeches, good leeches and bad leeches, post-treatment measures | [62] |
+| | 1.XIV | Lymph chyle: menstrual blood and its nature, swellings, venesection, causes of excessive bleeding, causes of scanty bleeding, measures to be adopted in either | [63] |
+| | 1.XV | Excretory disorders: nature, locations, theory of why they increase or decrease | [64] |
+| | 1.XVI | Ear piercing and bandages: proper piercing, accidents, treatments | [65] |
+| | 1.XVII | Swellings: types, suppurating and non-suppurating, causes, symptoms, treatments, dangers of misdiagnosis, anaesthesia, lancing, surgery | [66] |
+| | 1.XVIII | Ulcers: classification, preparing medicinal plasters, dressing, evils of not bandaging, benefits of bandaging, when not to bandage, lubricating bandage for faster healing | [67] |
+| | 1.XIX | Nursing and management: bed, chamber, prohibited articles, prophylaxis and mantras against monsters and demons, diet, conduct, care | [68] |
+| | 1.XX | Food and regimen for patient's recovery: Food and drinks, their role in patient's recovery, salutary regimen, non-salutary regimen | [69] |
+| | 1.XXI | Vayu, Pittam and Shleshma: the role and impact of diseases on Vayu, Pittam and Shleshma (body aeration, body fluids) | [70] |
+| | 1.XXII | Boils and ulcers, secretions: shapes, types, secretion, role of Vayu, pains and their kinds associated with different types of ulcers, colors of ulcers | [71] |
+| | 1.XXIII | Prognosis of ulcers: symptoms, identification of curable and incurable types, palliation, factors which reopen healed ulcer | [72] |
+| | 1.XXIV | Classification of diseases, deciding if medicine or surgery is needed: types of diseases, congenital, mental, physical, providential; causes of fever | [73] |
+| | 1.XXV | Eight forms of surgery: description, suitability in different cases, avoiding injuries to blood vessels and ligaments, action if accidentally injured | [74] |
+| | 1.XXVI | Injuries from splinters: Shalyam, accidental injuries, arrow injuries, necessity for removing arrow shafts | [75] |
+| | 1.XXVII | Injuries, extraction of splinters: fifteen methods of extraction, dangers of not extracting splinters completely from a wound | [76] |
+| | 1.XXVIII | Progress in treating ulcer: signs of improvement, signs of worsening, fatal symptoms | [77] |
+| | 1.XXIX | Disease prognosis, use of omens, augury: Dreams and their analysis for diagnosis | [78] |
+| | 1.XXX | Prognosis from sense organs: Testing sensory functions of a patient for symptoms and disease prognosis | [79] |
+| | 1.XXXI - 1.XLVI | Various topics | [80] |
+| 2. Nidana-sthana | | | |
+|---|---|---|---|
+| | 2.I | Nervous system diseases: causes, pathology, symptoms, prognosis. Epilepsy, Hemiplegia, Torticellis, Facial paralysis, Indistinct speech, etc. | [81] |
+| | 2.II | Haemorhoids: classification, causes, pathology, symptoms, prognosis. | [82] |
+| | 2.III | Urinary calculli: Aetiology, symptoms, indications, theory on how bladder stones are formed | [83] |
+| | 2.IV | Fistula: classification, pathology, symptoms, prognosis. | [84] |
+| | 2.V | Skin diseases: classification, aetiology, symptoms, treatment, contagious nature, avoiding its spread, prognosis. | [85] |
+| | 2.VI | Urinary diseases: pathology, symptoms, prognosis. | [86] |
+| | 2.VII | Dropsy: classification, causes, pathology, symptoms, prognosis. | [87] |
+| | 2.VIII | Birth, Difficult labor: causes, classification, symptoms, abortion, miscarriage, prognosis. | [88] |
+| | 2.IX | Abscess, Vidradhi: classification, curability, treatment | [89] |
+| | 2.X | Mammary glands diseases (women): classification, symptoms, healthy breast milk and its character, abnormal traits, baby care | [90] |
+| | 2.XI | Tumors and goitres: classification, symptoms, causes, prognosis | [91] |
+| | 2.XII | Andrology and gynecology: genital organ diseases, classification, symptoms, causes, prognosis | [92] |
+| | 2.XIII | Kshudra roga: minor diseases, classification, symptoms, causes, prognosis | [93] |
+| | 2.XIV | Shuka dosha: classification, symptoms, prognosis | [94] |
+| | 2.XV | Fracture and dislocation: causes, features, symptoms, classification, curable and incurable types, treatment, management | [95] |
+| | 2.XVI | Mouth, tongue, larynx and lip diseases: classification, causes, symptoms, classification, prognosis | [96] |
+| 3. Sarira-sthana | | | |
+|---|---|---|---|
+| | 3.I | Theory of Being: Tattvas, Purusha and Prakriti, Samkhya theories and its use in medical practice, human mind | [97] |
+| | 3.II | Reproductive health: classification of semen and menstrual fluid, disorders, treatment, sexual activity for conception, difficulty in conception, causes, description of fetus | [98] |
+| | 3.III | Pregnancy: Theory of Sarira (body, matter), Atman (soul), theory on gender formation, signs of pregnancy, care of pregnant woman, fetal development, cravings, twin, time of delivery, care during labor | [99] |
+| | 3.IV | Womb, baby development: theory on placenta, limbs, organ development during pregnancy | [100] |
+| | 3.V | Human anatomy: Enumeration of limbs, body organs, their numbers, vessels, bones, joints, Sandhis, ligaments, muscles, differences between organs of men and women, reproductive organs | [101] |
+| | 3.VI | Marmas, vital organs: classification, numbering and location of organs, different theories on which organs are vital, symptoms associated with specific organs when injured | [102] |
+| | 3.VII | Vascular system: classification, numbering and location of Siras (vascular system) | [103] |
+| | 3.VIII | Venesection: classification and definition, determining who is fit and who unfit for venesection | [104] |
+| | 3.IX | Arteries, Nerves and Ducts: classification, locations, theory on their roles, symptoms in cases of disorder | [105] |
+| | 3.X | Nursing, care of pregnant women: needs from conception to parturition, regimen during gestation, diet, natal rites, lactation, infantile diseases, miscarriage and its treatment, management of pregnancy | [106] |
+| 4. Cikitsa-sthana | | | |
+|---|---|---|---|
+| | 4.I | Ulcers: causes, symptoms, traumatic and idiopathic ulcers, dosha-originated ulcers, therapeutics, sixty treatments of different types of ulcers | [107] |
+| | 4.II - 4.XXIII | Various topics: Treatment of ulcers, wounds, sores, fractures, nervous disorders, urinary infections, skin infections, tumors, swellings, hernia, hydrocele, genital sores, urethra infections, mouth infections, other minor ailments | [108] |
+| | 4.XXIII - 4.XL | Various topics on Hygiene: tooth brushing, dental care, face care, hands and feet washing, bathing, exercise, healthy meal, rules on drinking water, benefits of Dahi (yoghurt), good sleep, effect of not taking care of body, improving strength, elixirs, rejuvenators, remedial agents, Soma, tonics, Sneha, Sveda, Emetics, Purgatives, effects of abusing or overdosing medicine and solutions, use of Dhuma (fumes) and Kavala (gargling) for relief from some symptoms. | [109] |
+| 5. Kalpa-sthana | | | |
+|---|---|---|---|
+| | 5.I | Preserving food and drink: theory on why food or drink poisons, how to detect poisoned food or drink, treatment of food poisoning | [110] |
+| | 5.II - 5.VIII | Various topics on Poisons: Classification, description and treatment of animal poisons, snake bite, rat poisoning, scorpions, spiders, other insect bites | [111] |
+| 6. Uttara-tantra | | | |
+|---|---|---|---|
+| | 6.I-6.XIX | Eye disorders, injuries and infections: eye diseases, appendages, causes of eye diseases, symptoms, eyelid infections and their treatment, classification of eye lens problems and prognosis, need and protocols for eye surgery, eye injuries and their treatment | [112] |
+| | 6.XX-6.XXI | Ear disorders, injuries and infections: ear diseases, causes and their treatment | [113] |
+| | 6.XXII-6.XXIII | Nose disorders, injuries and infections: classification of nose diseases, symptoms and their treatment | [114] |
+| | 6.XXV-6.XXVI | Head diseases: classification of head diseases, symptoms and their treatment | [115] |
+| | 6.XXVII-6.XXXVII | Malignant grahas: attack by grahas (superhuman influences), symptoms, procedures for sprinkling, fumigation and mantra recitals | [116] |
+| | 6.XXXIX-6.LIII | Fever, diarrhea, phthisis, gulma, heart disease, jaundice, hemorrhage, alcoholism, vomiting, asthma, cough: classification, symptoms, causes, prognosis, changes in diet as cure, use of drinks, milk and meat as medicine. | [117] |
+| | 6.LIV-6.LIX | Worms, problem urinating, other diseases: classification, symptoms, causes, prognosis | [118] |
+| | 6.LXII | Insanity: type, symptoms and treatment | [119] |
+| | 6.LXIV | Rules of health: indications and importance of health, knowledge of foods, varying food intake with seasons, effective ways to administer medicines, proper time for taking food and medicines | [120] |
+| | 6.LXV-6.LXVI | Glossary and short list: technical terms in the text, their definitions, list of diseases and drugs, various lists and their numbers | [121] |
+Sushruta, states Tipton, asserts that a physician should invest the effort to prevent diseases as much as curative remedial procedures.[122] An important means for prevention, states Sushruta, is physical exercise and hygienic practices.[122] The text adds that excessive strenuous exercise can be injurious and make one more susceptible to diseases, cautioning against such excess.[123] Regular moderate exercise, suggests Sushruta, improves resistance to disease and physical decay.[122] Sushruta has written Shlokas on the prevention of diseases.
+The Sushruta Samhita states, per Hoernle's translation, that "the professors of Ayurveda speak of three hundred and sixty bones, but books on Shalya-Shastra (surgical science) know of only three hundred".[124] The text then lists the total of 300 as follows: 120 in the extremities (e.g. hands, legs), 117 in the pelvic area, sides, back, abdomen and breast, and 63 in the neck and upwards.[124] The text then explains how these subtotals were empirically verified.[125] The discussion shows that the Indian tradition nurtured diversity of thought, with Sushruta school reaching its own conclusions and differing from the Atreya-Caraka tradition.[125]
+The osteological system of Sushruta, states Hoernle, follows the principle of homology, where the body and organs are viewed as self-mirroring and corresponding across various axes of symmetry.[126] The differences in the count of bones in the two schools is partly because Charaka Samhita includes thirty two teeth sockets in its count, and their difference of opinions on how and when to count a cartilage as bone (both count cartilages as bones, unlike current medical practice).[127][128]
+Training future surgeons
+Students are to practice surgical techniques on gourds and dead animals.
+The Sushruta Samhita is best known in non-specialist sources on medical history for its approach and discussions of surgery.[41] It is amongst the first medical treatises in history to suggest that a student of surgery should learn about human body and its organs by systematically examining a dead body.[129] A student should practice, states the text, on objects resembling the diseased or body part.[130] Incision studies, for example, are recommended on squash (Skt. puṣpaphala, Cucurbita maxima), gourd (Skt. alābu, Lagenaria vulgaris), cucumber (Skt. trapuṣa, Cucumis pubescens), leather bags filled with fluids and bladders of dead animals.[131]
+The ancient text, state Menon and Haberman, describes haemorrhoidectomy, amputations, plastic, rhinoplastic, ophthalmic, lithotomic and obstetrical procedures.[41]
+The Sushruta Samhita mentions various methods including sliding graft, rotation graft and pedicle graft.[132] Reconstruction of a nose (rhinoplasty) which has been cut off, using a flap of skin from the cheek is also described.[133][134] Labioplasty too has received attention in the samahita.[135]
+Rhinoplasty, surgery to repair the flesh of the nose, is performed to achieve two results:
+- To improve the breathing function of the nose
+- To improve the cosmetic appearance of the nose
+Sushruta's treatise provides the first written record of a cheek flap rhinoplasty, a technique still used today to reconstruct a nose.[136] The text mentions more than 15 methods to repair it. These include using a flap of skin from the cheek, which is akin to the most modern technique today.[137]
+The Sushruta Samhita, along with the religious text the Atharvaveda and the other medical encyclopedia Charak Samhita, describe more than 700 medicinal herbs.[138] The descriptions include the herbs' taste, appearance, digestive effects, recommended dosage, and purported benefits.[139]
+The text was translated to Arabic as Kitab Shah Shun al-Hindi' in Arabic, also known as Kitab i-Susurud, in Baghdad during the early 8th century at the instructions of a member of the Barmakid family of Baghdad.[140][141] Yahya ibn Barmak facilitated a major effort at collecting and translating Sanskrit texts such as Vagbhata's Astangahrdaya Samhita, Ravigupta's Siddhasara and Sushruta Samhita.[142] The Arabic translation reached Europe by the end of the medieval period.[143][144] There is disputed evidence that in Renaissance Italy, the Branca family of Sicily[143] and Gasparo Tagliacozzi (Bologna) were familiar with the rhinoplastic techniques mentioned in the Sushruta Samhita.[145][146][144]
+The text was known to the Khmer king Yaśovarman I (fl. 889-900) of Cambodia. Suśruta was also known as a medical authority in Tibetan literature.[140]
+The earliest surviving commentary on the whole text, known as Nibandha-samgraha, was written by Dalhana in ca. 1200 CE.
+Earlier commentaries existed but have only been transmitted to modern times in fragmentary form. These include lost or partially-lost commentaries by Jejjaṭa (ca. 700 CE),[147] Gayadāsa (ca. 1000 CE),[148] and Cakrapāṇidatta (ca. 1025 CE).[149]
+Commentaries continued to be written on the work into the nineteenth century, e.g., the Suśrutārthasandīpanī by Haranachandra written in the 19th century AD.
+A number of Sushruta's contributions have been discussed in modern literature. Some of these include Hritshoola (heart pain), circulation of vital body fluids (such as blood (rakta dhatu) and lymph (rasa dhatu), Diabetes (Madhumeha), obesity, and hypertension.[43] Kearns & Nash (2008) state that the first mention of leprosy is described in Sushruta Samhita.[150][151] The text discusses kidney stones and its surgical removal.[152] Columbia University’s Irving Medical Centre noted that in 600 BCE Indian physician Sushruta Samhita documented instructions for performing complex surgical procedures, including three types of skin grafts and reconstruction of the nose.[153]
+The first printed edition of the text was prepared by Madhusudan Gupta (2 vols, Calcutta 1835, 1836). A partial English translation by U. C. Datta appeared in 1883. The first complete English translation of the Sushruta Samhita was by Kaviraj Kunjalal Bhishagratna, who published it in three volumes between 1907 and 1916 (reprinted 1963, 2006).[154][note 1] Although Bhishagratna's translation is now obsolete, it is often still cited by non-specialists because it is out of copyright, has been reprinted often, and is also now easily available as online scans.
+An alternative English translation of both the Sushruta Samhita and Dalhana's commentary was published in three volumes by P. V. Sharma in 1999.[155]
+- Hindu texts, Indian religious literature
+- On Ancient Medicine, Greek medical text, written c. 450–400 B.C.
+- Sushruta
+- Ayurveda
+- History of embryology
+- 1 2 3 4 5 6 Meulenbeld 1999, pp. 203–389 (Volume IA).
+- 1 2 3 Rây 1980.
+- ↑ Wendy Doniger (2014), On Hinduism, Oxford University Press, ISBN 978-0199360079, page 79;
+Sarah Boslaugh (2007), Encyclopedia of Epidemiology, Volume 1, SAGE Publications, ISBN 978-1412928168, page 547, Quote: "The Hindu text known as Sushruta Samhita is possibly the earliest effort to classify diseases and injuries"
+- ↑ Valiathan 2007.
+- ↑ Wujastyk, Dominik; Birch, Jason; Klebanov, Andrey; Parameswaran, Madhu K.; Rimal, Madhusudan; Chakraborty, Deepro; Bhatt, Harshal; Lele, Vandana; Mehta, Paras (2023). On the Plastic Surgery of the Ears and Nose. Heidelberg Asian Studies Publishing. doi:10.11588/hasp.1203.
+- 1 2 3 Kengo Harimoto (2011). "In search of the Oldest Nepalese Manuscript". Rivista degli Studi Orientali. 84: 85–88.
+- ↑ Bhishagratna 1907, p. 307.
+- ↑ Ray, Priyadaranjan; Gupta, Hirendra Nath; Roy, Mira (1980). Suśruta saṃhitā: (a scientific synopsis). New Delhi: Indian National Science Academy. p. 4. OCLC 985517620.
+- ↑ India, National Institute of Sciences of (1952). Proceedings of the National Institute of Sciences of India. National Institute of Sciences of India.
+- 1 2 Hoernle 1907, p. 8.
+- 1 2 Meulenbeld, Gerrit Jan (2000). A history of Indian medical literature. Vol. IA. Groningen. pp. 361–363. ISBN 90-6980-124-8. OCLC 872371654.{{cite book}}: CS1 maint: location missing publisher (link)
+- ↑ Meulenbeld 1999, pp. 341–346.
+- ↑ Monier-Williams, Monier (1899). A Sanskrit-English Dictionary. Oxford: Clarendon Press. p. 1237.
+- ↑ Monier-Williams, A Sanskrit Dictionary (1899).
+- 1 2 Bhishagratna, Kunjalal (1907). An English Translation of the Sushruta Samhita, based on Original Sanskrit Text. Calcutta: self-published. p. 1.
+- ↑ "The Suśruta Project – The textual and cultural history of medicine in South Asia based on newly-discovered manuscript evidence". Retrieved 21 June 2021.
+- ↑ Kutumbian 2005, pp. XXXII–XXXIII.
+- ↑ Meulenbeld 1999, p. 342.
+- ↑ Boslaugh 2007, p. 547, Quote: "The Hindu text known as Sushruta Samhita (600 AD) is possibly the earliest effort to classify diseases and injuries"..
+- ↑ Schultheisz 1981, pp. 60–61, Quote: "(...) the Charaka Samhita and the Susruta Samhita, both being recensions of two ancient traditions of the Hindu medicine.".
+- ↑ Loukas 2010, p. 646, Quote: Susruta's Samhita emphasized surgical matters, including the use of specific instruments and types of operations. It is in his work that one finds significant anatomical considerations of the ancient Hindu.".
+- ↑ Hoernle 1907, pp. 8, 109–111.
+- ↑ Raveenthiran, Venkatachalam (2011). "Knowledge of ancient Hindu surgeons on Hirschsprung disease: evidence from Sushruta Samhita of circa 1200-600 bc". Journal of Pediatric Surgery. 46 (11): 2204–2208. doi:10.1016/j.jpedsurg.2011.07.007. PMID 22075360.
+- ↑ Bhishagratna 1911, p. 156 etc.
+- ↑ Bhishagratna 1907, pp. 6–7, 395 etc.
+- ↑ Bhishagratna 1911, pp. 157, 527, 531, 536 etc.
+- ↑ Bhishagratna 1907, pp. 181, 304–305, 366, lxiv-lxv etc.
+- ↑ Bhishagratna 1911, p. 377 etc.
+- ↑ Bhishagratna 1911, pp. 113-121 etc.
+- ↑ Bhishagratna 1916, pp. 285, 381, 407, 409, 415 etc.
+- 1 2 3 4 5 Engler 2003, pp. 416–463.
+- 1 2 Meulenbeld 1999, pp. 347–350 (Volume IA).
+- ↑ Zysk, Kenneth G. (1991). Asceticism and healing in ancient India: medicine in the Buddhist monastery. New York: Oxford University Press. ISBN 978-0-19-505956-4.
+- ↑ Zysk 2000, p. 100.
+- ↑ Zysk 2000, p. 4-6, 25-26.
+- ↑ Terry Clifford (2003), Tibetan Buddhist Medicine and Psychiatry: The Diamond Healing, Motilal Banarsidass, ISBN 978-8120817845, pages 35-39
+- ↑ Monier-Williams, A Sanskrit Dictionary, s.v. "suśruta"
+- ↑ Ācārya, Yādavaśarman Trivikrama (1938). Suśrutasaṃhitā, Suśrutena viracitā, Vaidyavaraśrīḍalhaṇācāryaviracitayā Nibandhasaṃgrahākhyavyākhyayā samullasitā, Ācāryopāhvena Trivikramātmajena Yādavaśarmaṇā saṃśodhitā. Mumbayyāṃ: Nirnaya Sagara Press.
+- ↑ Kumarapuram., Kunjunni Raja (1973). New catalogus catalogorum : an alphabet. register of Sanskrit and allied works and authors. OCLC 157800144.
+- ↑ Loukas 2010, pp. 646–650.
+- 1 2 3 Menon IA, Haberman HF (1969). "Dermatological writings of ancient India". Med Hist. 13 (4): 387–392. doi:10.1017/s0025727300014824. PMC 1033984. PMID 4899819.
+- ↑ Ray, Priyadaranjan; Gupta, Hirendra Nath; Roy, Mira (1980). Suśruta Saṃhita (a Scientific Synopsis). New Delhi: INSA.
+- 1 2 Dwivedi & Dwivedi (2007)[page needed]
+- ↑ Prof.P.V.Sharma, Ayurveda Ka Vaijnannika Itihas,7th ed., Ch. 2, Pg.87, Chaukhambha orientalia, Varanasi (2003)
+- ↑ Bhishagratna 1907.
+- ↑ Bhishagratna 1911.
+- ↑ Bhishagratna 1916.
+- ↑ Martha Ann Selby (2005), Asian Medicine and Globalization (Editor: Joseph S. Alter), University of Pennsylvania Press, ISBN 978-0812238662, page 124
+- ↑ RP Das (1991), Medical Literature from India, Sri Lanka, and Tibet (Editors: Gerrit Jan Meulenbeld, I. Julia Leslie), BRILL Academic, ISBN 978-9004095229, pages 25-26
+- ↑ Bhishagratna 1907, pp. 1–15.
+- ↑ Bhishagratna 1907, pp. 16–20.
+- ↑ Bhishagratna 1907, pp. 21–32.
+- ↑ Bhishagratna 1907, pp. 33–35.
+- ↑ Bhishagratna 1907, pp. 36–44.
+- ↑ Bhishagratna 1907, pp. 45–55.
+- ↑ Bhishagratna 1907, pp. 56–63.
+- ↑ Bhishagratna 1907, pp. 64–70.
+- ↑ Bhishagratna 1907, pp. 71–73.
+- ↑ Bhishagratna 1907, pp. 74–77.
+- ↑ Bhishagratna 1907, pp. 78–87.
+- ↑ Bhishagratna 1907, pp. 88–97.
+- ↑ Bhishagratna 1907, pp. 98–105.
+- ↑ Bhishagratna 1907, pp. 106–119.
+- ↑ Bhishagratna 1907, pp. 120–140.
+- ↑ Bhishagratna 1907, pp. 141–154.
+- ↑ Bhishagratna 1907, pp. 155–161.
+- ↑ Bhishagratna 1907, pp. 162–175.
+- ↑ Bhishagratna 1907, pp. 176–182.
+- ↑ Bhishagratna 1907, pp. 183–193.
+- ↑ Bhishagratna 1907, pp. 194–211.
+- ↑ Bhishagratna 1907, pp. 212–219.
+- ↑ Bhishagratna 1907, pp. 220–227.
+- ↑ Bhishagratna 1907, pp. 228–237.
+- ↑ Bhishagratna 1907, pp. 238–246.
+- ↑ Bhishagratna 1907, pp. 247–255.
+- ↑ Bhishagratna 1907, pp. 256–265.
+- ↑ Bhishagratna 1907, pp. 266–269.
+- ↑ Bhishagratna 1907, pp. 270–283.
+- ↑ Bhishagratna 1907, pp. 284–287.
+- ↑ Bhishagratna 1907, pp. 288–571.
+- ↑ Bhishagratna 1911, pp. 1–17.
+- ↑ Bhishagratna 1911, pp. 18–24.
+- ↑ Bhishagratna 1911, pp. 25–30.
+- ↑ Bhishagratna 1911, pp. 31–34.
+- ↑ Bhishagratna 1911, pp. 35–42.
+- ↑ Bhishagratna 1911, pp. 43–49.
+- ↑ Bhishagratna 1911, pp. 50–54.
+- ↑ Bhishagratna 1911, pp. 55–60.
+- ↑ Bhishagratna 1911, pp. 61–66.
+- ↑ Bhishagratna 1911, pp. 67–71.
+- ↑ Bhishagratna 1911, pp. 72–78.
+- ↑ Bhishagratna 1911, pp. 79–84.
+- ↑ Bhishagratna 1911, pp. 85–93.
+- ↑ Bhishagratna 1911, pp. 94–96.
+- ↑ Bhishagratna 1911, pp. 97–100.
+- ↑ Bhishagratna 1911, pp. 101–111.
+- ↑ Bhishagratna 1911, pp. 113–121.
+- ↑ Bhishagratna 1911, pp. 122–133.
+- ↑ Bhishagratna 1911, pp. 134–143.
+- ↑ Bhishagratna 1911, pp. 144–158.
+- ↑ Bhishagratna 1911, pp. 158–172.
+- ↑ Bhishagratna 1911, pp. 173–190.
+- ↑ Bhishagratna 1911, pp. 191–197.
+- ↑ Bhishagratna 1911, pp. 198–208.
+- ↑ Bhishagratna 1911, pp. 209–215.
+- ↑ Bhishagratna 1911, pp. 216–238.
+- ↑ Bhishagratna 1911, pp. 259–264.
+- ↑ Bhishagratna 1907, pp. 265–477.
+- ↑ Bhishagratna 1907, pp. 478–671.
+- ↑ Bhishagratna 1911, pp. 673–684.
+- ↑ Bhishagratna 1907, pp. 685–736.
+- ↑ Bhishagratna 1916, pp. 1–105.
+- ↑ Bhishagratna 1916, pp. 106–117.
+- ↑ Bhishagratna 1916, pp. 117–123.
+- ↑ Bhishagratna 1916, pp. 131–140.
+- ↑ Bhishagratna 1916, pp. 141–163.
+- ↑ Bhishagratna 1916, pp. 169–337.
+- ↑ Bhishagratna 1916, pp. 338–372.
+- ↑ Bhishagratna 1916, pp. 387–391.
+- ↑ Bhishagratna 1916, pp. 396–405.
+- ↑ Bhishagratna 1916, pp. 406–416.
+- 1 2 3 Tipton 2008, p. 1554.
+- ↑ Tipton 2008, pp. 1553–1556.
+- 1 2 Hoernle 1907, p. 70.
+- 1 2 Hoernle 1907, pp. 70–72.
+- ↑ Hoernle 1907, p. 72.
+- ↑ Hoernle 1907, pp. 73–74.
+- ↑ Bhishagratna 1907, p. xxiv-xxv.
+- ↑ Zysk, Kenneth G. (1986). "The Evolution of Anatomical Knowledge in Ancient India, with Special Reference to Cross-Cultural Influences". Journal of the American Oriental Society. 106 (4): 687–705. doi:10.2307/603532. JSTOR 603532. PMID 11617255.
+- ↑ Majno, Guido (February 1976). "The Healing Hand". Plastic and Reconstructive Surgery. 57 (2): 230. doi:10.1097/00006534-197602000-00022. ISSN 0032-1052. S2CID 10270499.
+- ↑ Bhishagratna 1907, p. xxi.
+- ↑ Lana Thompson. Plastic Surgery. ABC-CLIO. p. 8.
+- ↑ Wujastyk, Dominik; Birch, Jason; Klebanov, Andrey; Parameswaran, Madhu K.; Rimal, Madhusudan; Chakraborty, Deepro; Bhatt, Harshal; Lele, Vandana; Mehta, Paras (22 August 2023). On the Plastic Surgery of the Ears and Nose: The Nepalese Recension of the Suśrutasaṃhitā. Heidelberg Asian Studies Publishing. ISBN 978-3-948791-62-9.
+- ↑ Melvin A. Shiffman, Alberto Di Gi. Advanced Aesthetic Rhinoplasty: Art, Science, and New Clinical Techniques. Springer Science & Business Media. p. 132.
+- ↑ Sharma, Kumar. History BA (Programme) Semester II: Questions and Answers, University of Delhi. Pearson Education India. p. 147.
+- ↑ Wujastyk, Dominik; Birch, Jason; Klebanov, Andrey; Parameswaran, Madhu K.; Rimal, Madhusudan; Chakraborty, Deepro; Bhatt, Harshal; Lele, Vandana; Mehta, Paras (22 August 2023). On the Plastic Surgery of the Ears and Nose: The Nepalese Recension of the Suśrutasaṃhitā. Heidelberg Asian Studies Publishing. ISBN 978-3-948791-62-9.
+- ↑ "An English Translation of the Sushruta Samhita, Based on Original Sanskrit Text. Edited and Published by Kaviraj Kunja Lal Bhishagratna. With a Full ... Notes, Comperative Views, Index, Glossary An (Book)". www.worldhistory.org. Retrieved 15 May 2021.
+- ↑ Padma, T. V. (2005). "Ayurveda". Nature. 436 (7050): 486. Bibcode:2005Natur.436..486P. doi:10.1038/436486a. PMID 16049472.
+- ↑ Roy, Mira (1980). Suśruta Saṃhitā: A Scientific Synopsis (1 ed.). New Delhi: Indian National Science Academy. pp. 64–82.
+- 1 2 Meulenbeld 1999, p. 352 (Volume IA).
+- ↑ Ramachandra S.K. Rao, Encyclopaedia of Indian Medicine: historical perspective, Volume 1, 2005 Reprint (Original: 1985), pp 94-98, Popular Prakashan
+- ↑ Charles Burnett (2015), The Cambridge World History, Volume 5, Cambridge University Press, ISBN 978-0521190749, page 346
+- 1 2 Scuderi, Nicolò; Toth, Bryant A. (2016). International Textbook of Aesthetic Surgery. Springer. ISBN 9783662465998.
+- 1 2 Menick, Frederick J (11 October 2017). "Paramedian Forehead Flap Nasal Reconstruction: History of the Procedure, Problem, Presentation". Retrieved 30 July 2018.
+- ↑ Lock etc., page 607
+- ↑ New Scientist Jul 26, 1984, p. 43
+- ↑ "Jejjaṭa's commentary on the Suśrutasaṃhitā (Work) - Pandit". www.panditproject.org. Retrieved 23 August 2023.
+- ↑ "Nyāyacandrikā (Work) - Pandit". www.panditproject.org. Retrieved 23 August 2023.
+- ↑ "Bhānumatī (Work) - Pandit". www.panditproject.org. Retrieved 23 August 2023.
+- ↑ Kearns & Nash (2008)
+- ↑ Aufderheide, A. C.; Rodriguez-Martin, C. & Langsjoen, O. (page 148)
+- ↑ Lock etc., page 836
+- ↑ "History of Nose Jobs | Rhinoplasty | Columbia Plastic Surgery". columbiasurgery.org. Retrieved 23 September 2026.
+- ↑ Kenneth Zysk (2010), Medicine in the Veda: Religious Healing in the Veda, Motilal Banarsidass, ISBN 978-8120814004, page 272 with footnote 36
+- ↑ Sharma, Priya Vrata (2001). Suśruta-Saṃhitā, with English Translation of Text and Ḍalhaṇa's Commentary Along with Critical Notes. Haridas Ayurveda Series 9. Vol. 3 vols. Varanasi: Chowkhambha Visvabharati. OCLC 42717448.
+- Boslaugh, Sarah (2007). Encyclopedia of Epidemiology. Vol. 1. SAGE Publications. ISBN 978-1412928168.
+- Balodhi, J. P. (1987). "Constituting the outlines of a philosophy of Ayurveda: mainly on mental health import". Indian Journal of Psychiatry. 29 (2): 127–31. PMC 3172459. PMID 21927226.
+- Banerjee, Anirban D.; et al. (2011). "Susruta and Ancient Indian Neurosurgery". World Neurosurgery. 75 (2): 320–323. doi:10.1016/j.wneu.2010.09.007. PMID 21492737.
+- Bhishagratna, Kaviraj KL (1907). An English Translation of the Sushruta Samhita in Three Volumes, (Volume 1, Archived by University of Toronto). Calcutta. Archived from the original on 4 November 2008.Alt URL
+- Bhishagratna, Kaviraj KL (1911). An English Translation of the Sushruta Samhita in Three Volumes, (Volume 2, Archived by University of Toronto). Calcutta. Archived from the original on 31 August 2008.Alt URL
+- Bhishagratna, Kaviraj KL (1916). An English Translation of the Sushruta Samhita in Three Volumes, (Volume 3, Archived by University of Toronto). Calcutta. Archived from the original on 4 February 2010.Alt URL
+- Dwivedi, Girish; Dwivedi, Shridhar (2007). "History of Medicine: Sushruta – the Clinician – Teacher par Excellence" (PDF). Indian Journal of Chest Diseases and Allied Sciences. 49 (4).
+- Engler, Steven (2003). "Numen. 50 (4): 416–463. doi:10.1163/156852703322446679. hdl:11205/105.
+- Hoernle, A. F. Rudolf (1907). Studies in the Medicine of Ancient India: Osteology or the Bones of the Human Body. Oxford, UK: Clarendon Press.
+- Kutumbian, P. (2005). Ancient Indian Medicine. Orient Longman. ISBN 978-812501521-5.
+- Loukas, M; et al. (2010). "Anatomy in ancient India: A focus on the Susruta Samhita". Journal of Anatomy. 217 (6): 646–650. doi:10.1111/j.1469-7580.2010.01294.x. PMC 3039177. PMID 20887391.
+- Rana, R. E.; Arora, B. S. (2002). "History of plastic surgery in India". Journal of Postgraduate Medicine. 48 (1): 76–8. PMID 12082339.
+- Rây, Priyadaranjan; et al. (1980). Suśruta saṃhitā: a scientific synopsis. Indian National Science Academy. OCLC 7952879.
+- Meulenbeld, Gerrit Jan (1999). A History of Indian Medical Literature. Groningen: Brill (all volumes, 1999-2002). ISBN 978-9069801247.
+- Sharma, P. V. (1992). History of medicine in India, from antiquity to 1000 A.D. New Delhi: Indian National Science Academy. OCLC 26881970.
+- Schultheisz, E. (1981). History of Physiology. Pergamon Press. ISBN 978-0080273426.
+- Raveenthiran, Venkatachalam (2011). "Knowledge of ancient Hindu surgeons on Hirschsprung disease: evidence from Sushruta Samhita of circa 1200-600 bc". Journal of Pediatric Surgery. 46 (11): 2204–2208. doi:10.1016/j.jpedsurg.2011.07.007. PMID 22075360.
+- Tipton, Charles (2008). "Susruta of India, an unrecognized contributor to the history of exercise physiology". Journal of Applied Physiology. 104 (6): 1553–1556. doi:10.1152/japplphysiol.00925.2007. PMID 18356481. S2CID 22761582.
+- Valiathan, M. S (2007). The legacy of Suśruta. Orient Longman. ISBN 9788125031505. OCLC 137222991.
+- Walton, John (1994). The Oxford medical companion. Oxford New York: Oxford University Press. ISBN 978-0-19-262355-3.
+- Zysk, Kenneth (2000). Asceticism and Healing in Ancient India: Medicine in the Buddhist Monastery. Motilal Banarsidass. ISBN 978-8120815285.
+- Chari PS. 'Sushruta and our heritage', Indian Journal of Plastic Surgery.
+- Sushruta Samhita, Translated by Rudolf Hoernle
+- Sushruta Samhita Volume 1, in English, Translated by KK Lal Bhisaghratna
+- Sushruta Samhita Volume 2, in English, Translated by KK Lal Bhisaghratna
+- Sushruta Samhita Volume 3, in English, Translated by KK Lal Bhisaghratna
+- Sutrasthana, Translated by Kaviraj Kunja Lal Bhishagratna
+- Nidanasthana, Translated by Kaviraj Kunja Lal Bhishagratna
+- Sharirasthana, Translated by Kaviraj Kunja Lal Bhishagratna
+- Cikitsasthana, Translated by Kaviraj Kunja Lal Bhishagratna
+- Kalpasthana, Translated by Kaviraj Kunja Lal Bhishagratna
+- Uttaratantra, Translated by Kaviraj Kunja Lal Bhishagratna
+- The Sushruta Project: The textual and cultural history of medicine in South Asia based on newly-discovered manuscript evidence. An academic research project at the University of Alberta (2020-2024).

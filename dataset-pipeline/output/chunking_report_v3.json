@@ -1,0 +1,181 @@
+{
+  "input_documents": 32,
+  "documents_chunked": 31,
+  "documents_excluded": 1,
+  "total_chunks": 723,
+  "unique_chunk_ids": 723,
+  "minimum_chunk_words": 26,
+  "maximum_chunk_words": 220,
+  "average_chunk_words": 163.06,
+  "oversized_chunks": 0,
+  "missing_source_urls": 0,
+  "document_results": {
+    "architecture_source_001": {
+      "status": "chunked",
+      "word_count": 5159,
+      "chunk_count": 40
+    },
+    "architecture_source_002": {
+      "status": "chunked",
+      "word_count": 280,
+      "chunk_count": 2
+    },
+    "architecture_source_005": {
+      "status": "chunked",
+      "word_count": 3183,
+      "chunk_count": 24
+    },
+    "architecture_source_006": {
+      "status": "chunked",
+      "word_count": 3423,
+      "chunk_count": 26
+    },
+    "architecture_source_008": {
+      "status": "chunked",
+      "word_count": 1398,
+      "chunk_count": 10
+    },
+    "astronomy_source_001": {
+      "status": "chunked",
+      "word_count": 4773,
+      "chunk_count": 36
+    },
+    "astronomy_source_002": {
+      "status": "chunked",
+      "word_count": 4805,
+      "chunk_count": 35
+    },
+    "astronomy_source_004": {
+      "status": "chunked",
+      "word_count": 2952,
+      "chunk_count": 22
+    },
+    "astronomy_source_005": {
+      "status": "chunked",
+      "word_count": 4186,
+      "chunk_count": 31
+    },
+    "astronomy_source_006": {
+      "status": "chunked",
+      "word_count": 754,
+      "chunk_count": 6
+    },
+    "ayurveda_source_001": {
+      "status": "chunked",
+      "word_count": 267,
+      "chunk_count": 2
+    },
+    "ayurveda_source_002": {
+      "status": "chunked",
+      "word_count": 5355,
+      "chunk_count": 41
+    },
+    "ayurveda_source_003": {
+      "status": "chunked",
+      "word_count": 5071,
+      "chunk_count": 36
+    },
+    "ayurveda_source_004": {
+      "status": "chunked",
+      "word_count": 367,
+      "chunk_count": 3
+    },
+    "ayurveda_source_005": {
+      "status": "chunked",
+      "word_count": 693,
+      "chunk_count": 6
+    },
+    "ayurveda_source_006": {
+      "status": "chunked",
+      "word_count": 1349,
+      "chunk_count": 10
+    },
+    "ayurveda_source_007": {
+      "status": "excluded",
+      "reason": "document_below_minimum_word_count",
+      "word_count": 4
+    },
+    "ayurveda_source_008": {
+      "status": "chunked",
+      "word_count": 144,
+      "chunk_count": 1
+    },
+    "ayurveda_source_009": {
+      "status": "chunked",
+      "word_count": 8531,
+      "chunk_count": 62
+    },
+    "ayurveda_source_010": {
+      "status": "chunked",
+      "word_count": 687,
+      "chunk_count": 5
+    },
+    "governance_source_001": {
+      "status": "chunked",
+      "word_count": 2350,
+      "chunk_count": 17
+    },
+    "governance_source_003": {
+      "status": "chunked",
+      "word_count": 2539,
+      "chunk_count": 18
+    },
+    "governance_source_004": {
+      "status": "chunked",
+      "word_count": 4961,
+      "chunk_count": 37
+    },
+    "governance_source_006": {
+      "status": "chunked",
+      "word_count": 3294,
+      "chunk_count": 24
+    },
+    "metallurgy_source_001": {
+      "status": "chunked",
+      "word_count": 5538,
+      "chunk_count": 42
+    },
+    "metallurgy_source_003": {
+      "status": "chunked",
+      "word_count": 2921,
+      "chunk_count": 21
+    },
+    "metallurgy_source_005": {
+      "status": "chunked",
+      "word_count": 5250,
+      "chunk_count": 39
+    },
+    "metallurgy_source_006": {
+      "status": "chunked",
+      "word_count": 815,
+      "chunk_count": 6
+    },
+    "vedic_math_source_001": {
+      "status": "chunked",
+      "word_count": 5927,
+      "chunk_count": 46
+    },
+    "vedic_math_source_003": {
+      "status": "chunked",
+      "word_count": 1980,
+      "chunk_count": 15
+    },
+    "vedic_math_source_004": {
+      "status": "chunked",
+      "word_count": 160,
+      "chunk_count": 1
+    },
+    "vedic_math_source_005": {
+      "status": "chunked",
+      "word_count": 8232,
+      "chunk_count": 59
+    }
+  },
+  "output_file": "/Users/saloniganvir/Desktop/ancient-knowledge-extension/dataset-pipeline/output/dataset_chunks_v3.json",
+  "notes": [
+    "Chunks are generated from structured_dataset_v5 retrieval_content.",
+    "Documents below 50 words are excluded from indexing.",
+    "Source metadata is preserved in each chunk.",
+    "Existing chunk datasets and Qdrant collections are untouched."
+  ]
+}

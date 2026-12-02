@@ -1,0 +1,239 @@
+{
+  "input_documents": 32,
+  "processed_documents": 31,
+  "skipped_documents": [
+    {
+      "document_id": "ayurveda_source_007",
+      "original_words": 4,
+      "cleaned_words": 4,
+      "source_url": "https://sdlindia.com/ancient-ayurvedic-texts/",
+      "reason": "Below minimum document length (50 words)"
+    }
+  ],
+  "total_chunks": 640,
+  "unique_chunk_ids": 640,
+  "missing_source_urls": 0,
+  "minimum_chunk_words": 30,
+  "maximum_chunk_words": 220,
+  "average_chunk_words": 162.39,
+  "oversized_chunks": 0,
+  "document_stats": [
+    {
+      "document_id": "architecture_source_001",
+      "original_words": 5159,
+      "cleaned_words": 5041,
+      "retention_ratio": 0.9771,
+      "chunks": 40
+    },
+    {
+      "document_id": "architecture_source_002",
+      "original_words": 280,
+      "cleaned_words": 280,
+      "retention_ratio": 1.0,
+      "chunks": 2
+    },
+    {
+      "document_id": "architecture_source_005",
+      "original_words": 3183,
+      "cleaned_words": 3071,
+      "retention_ratio": 0.9648,
+      "chunks": 21
+    },
+    {
+      "document_id": "architecture_source_006",
+      "original_words": 3423,
+      "cleaned_words": 3423,
+      "retention_ratio": 1.0,
+      "chunks": 25
+    },
+    {
+      "document_id": "architecture_source_008",
+      "original_words": 1398,
+      "cleaned_words": 1398,
+      "retention_ratio": 1.0,
+      "chunks": 10
+    },
+    {
+      "document_id": "astronomy_source_001",
+      "original_words": 4773,
+      "cleaned_words": 3048,
+      "retention_ratio": 0.6386,
+      "chunks": 24
+    },
+    {
+      "document_id": "astronomy_source_002",
+      "original_words": 4805,
+      "cleaned_words": 4805,
+      "retention_ratio": 1.0,
+      "chunks": 38
+    },
+    {
+      "document_id": "astronomy_source_004",
+      "original_words": 2952,
+      "cleaned_words": 2653,
+      "retention_ratio": 0.8987,
+      "chunks": 19
+    },
+    {
+      "document_id": "astronomy_source_005",
+      "original_words": 4186,
+      "cleaned_words": 4186,
+      "retention_ratio": 1.0,
+      "chunks": 31
+    },
+    {
+      "document_id": "astronomy_source_006",
+      "original_words": 754,
+      "cleaned_words": 754,
+      "retention_ratio": 1.0,
+      "chunks": 5
+    },
+    {
+      "document_id": "ayurveda_source_001",
+      "original_words": 267,
+      "cleaned_words": 267,
+      "retention_ratio": 1.0,
+      "chunks": 2
+    },
+    {
+      "document_id": "ayurveda_source_002",
+      "original_words": 5355,
+      "cleaned_words": 5355,
+      "retention_ratio": 1.0,
+      "chunks": 45
+    },
+    {
+      "document_id": "ayurveda_source_003",
+      "original_words": 5071,
+      "cleaned_words": 5071,
+      "retention_ratio": 1.0,
+      "chunks": 36
+    },
+    {
+      "document_id": "ayurveda_source_004",
+      "original_words": 367,
+      "cleaned_words": 367,
+      "retention_ratio": 1.0,
+      "chunks": 3
+    },
+    {
+      "document_id": "ayurveda_source_005",
+      "original_words": 693,
+      "cleaned_words": 693,
+      "retention_ratio": 1.0,
+      "chunks": 5
+    },
+    {
+      "document_id": "ayurveda_source_006",
+      "original_words": 1349,
+      "cleaned_words": 1349,
+      "retention_ratio": 1.0,
+      "chunks": 10
+    },
+    {
+      "document_id": "ayurveda_source_008",
+      "original_words": 144,
+      "cleaned_words": 144,
+      "retention_ratio": 1.0,
+      "chunks": 1
+    },
+    {
+      "document_id": "ayurveda_source_009",
+      "original_words": 8531,
+      "cleaned_words": 8252,
+      "retention_ratio": 0.9673,
+      "chunks": 61
+    },
+    {
+      "document_id": "ayurveda_source_010",
+      "original_words": 687,
+      "cleaned_words": 687,
+      "retention_ratio": 1.0,
+      "chunks": 5
+    },
+    {
+      "document_id": "governance_source_001",
+      "original_words": 2350,
+      "cleaned_words": 2350,
+      "retention_ratio": 1.0,
+      "chunks": 17
+    },
+    {
+      "document_id": "governance_source_003",
+      "original_words": 2539,
+      "cleaned_words": 2290,
+      "retention_ratio": 0.9019,
+      "chunks": 16
+    },
+    {
+      "document_id": "governance_source_004",
+      "original_words": 4961,
+      "cleaned_words": 4682,
+      "retention_ratio": 0.9438,
+      "chunks": 34
+    },
+    {
+      "document_id": "governance_source_006",
+      "original_words": 3294,
+      "cleaned_words": 3294,
+      "retention_ratio": 1.0,
+      "chunks": 23
+    },
+    {
+      "document_id": "metallurgy_source_001",
+      "original_words": 5538,
+      "cleaned_words": 513,
+      "retention_ratio": 0.0926,
+      "chunks": 5
+    },
+    {
+      "document_id": "metallurgy_source_003",
+      "original_words": 2921,
+      "cleaned_words": 2921,
+      "retention_ratio": 1.0,
+      "chunks": 20
+    },
+    {
+      "document_id": "metallurgy_source_005",
+      "original_words": 5250,
+      "cleaned_words": 3240,
+      "retention_ratio": 0.6171,
+      "chunks": 23
+    },
+    {
+      "document_id": "metallurgy_source_006",
+      "original_words": 815,
+      "cleaned_words": 815,
+      "retention_ratio": 1.0,
+      "chunks": 6
+    },
+    {
+      "document_id": "vedic_math_source_001",
+      "original_words": 5927,
+      "cleaned_words": 5927,
+      "retention_ratio": 1.0,
+      "chunks": 45
+    },
+    {
+      "document_id": "vedic_math_source_003",
+      "original_words": 1980,
+      "cleaned_words": 1822,
+      "retention_ratio": 0.9202,
+      "chunks": 13
+    },
+    {
+      "document_id": "vedic_math_source_004",
+      "original_words": 160,
+      "cleaned_words": 160,
+      "retention_ratio": 1.0,
+      "chunks": 1
+    },
+    {
+      "document_id": "vedic_math_source_005",
+      "original_words": 8232,
+      "cleaned_words": 7745,
+      "retention_ratio": 0.9408,
+      "chunks": 54
+    }
+  ]
+}

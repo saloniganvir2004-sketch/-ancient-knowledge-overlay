@@ -1,0 +1,200 @@
+[
+    {
+        "id": "architecture_source_001",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "architecture_source_002",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "architecture_source_005",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "architecture_source_006",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "architecture_source_008",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "astronomy_source_001",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "astronomy_source_002",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "astronomy_source_004",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "astronomy_source_005",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "astronomy_source_006",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "ayurveda_source_001",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "ayurveda_source_002",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "ayurveda_source_003",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "ayurveda_source_004",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "ayurveda_source_005",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "ayurveda_source_006",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "ayurveda_source_007",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "ayurveda_source_008",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "ayurveda_source_009",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "ayurveda_source_010",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "governance_source_001",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "governance_source_003",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "governance_source_004",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "governance_source_006",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "metallurgy_source_001",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "metallurgy_source_003",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "metallurgy_source_005",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "metallurgy_source_006",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "vedic_math_source_001",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "vedic_math_source_002",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "vedic_math_source_003",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "vedic_math_source_004",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    },
+    {
+        "id": "vedic_math_source_005",
+        "valid": true,
+        "missing_fields": [],
+        "source_url_present": true
+    }
+]

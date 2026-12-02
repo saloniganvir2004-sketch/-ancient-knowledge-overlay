@@ -1,0 +1,55 @@
+# Virtual environment & python cache
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables & secrets
+.env
+
+# Editor & OS artifacts
+.DS_Store
+.vscode/
+.idea/
+
+# Large database backups and raw temporary files
+backend/backups/*.json
+dataset-pipeline/logs/*.log
+dataset-pipeline/cache/
+
+# Test & coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Qdrant database
+backend/vector_store/
+
+# Local runtime artifacts
+backend/__pycache__/
+*.sqlite
+*.db
+
+# Local model files
+*.safetensors
+*.onnx
+*.pt
+*.pth
+
+# Local backups
+backups/
+*.bak
+*.backup
+
+# Local secrets
+.env.*
+!.env.example
+
+# OCR and temporary artifacts
+*.log
+.DS_Store
+
+# Historical source backups
+*_backup.py
+*_backup*.py

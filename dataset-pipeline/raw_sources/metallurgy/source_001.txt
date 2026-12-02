@@ -1,0 +1,866 @@
+SOURCE_URL: https://link.springer.com/article/10.1007/s12520-026-02446-0
+
+Ancient Indian metallurgy: Scientific insights from classical texts and archaeological evidence | Archaeological and Anthropological Sciences | Springer Nature Link
+Skip to main content
+Advertisement
+Log in
+Menu
+Find a journal
+Publish with us
+Track your research
+Search
+Saved research
+Cart
+Home
+Archaeological and Anthropological Sciences
+Article
+Ancient Indian metallurgy: Scientific insights from classical texts and archaeological evidence
+Review
+Published:
+30 April 2026
+Volume 18
+, article number
+115
+(
+2026
+)
+Cite this article
+Save article
+View saved research
+Archaeological and Anthropological Sciences
+Aims and scope
+Submit manuscript
+Harendra Dudi
+ORCID:
+orcid.org/0009-0006-0801-1689
+1
+,
+2
+,
+Mohit Gour
+ORCID:
+orcid.org/0000-0002-8500-1285
+1
+,
+2
+,
+3
+na1
+,
+Pranjal Shukla
+ORCID:
+orcid.org/0009-0000-9500-5450
+1
+,
+4
+na1
+&
+…
+Govind Maurya
+1
+,
+5
+na1
+Show authors
+166
+Accesses
+Explore all metrics
+Abstract
+This study explores the evolution of India's metallurgical knowledge, which may open promising avenues. Beginning with the Indus Valley Civilisation, the archaeological evidence and classical Indian texts are explored and analysed in a modern purview. Indian artisans exhibited remarkable expertise in metallurgy and achieved significant advancements in metal extraction, purification, smelting, annealing, casting, alloying, etc. They established fundamental concepts that are still relevant in contemporary scientific and industrial frameworks. Notable metallurgical achievements—such as the production of copper idols, zinc alloys, Wootz steel, and corrosion-resistant iron—demonstrate the artisans' sophisticated command over materials and processes. The research highlights how these innovations were integrated into the broader technological and cultural development of India.
+This is a preview of subscription content,
+log in via an institution
+to check access.
+Access this article
+Log in via an institution
+Subscribe and save
+Springer+
+from €37.37 /Month
+Starting from 10 chapters or articles per month
+Access and download chapters and articles from more than 300k books and 2,500 journals
+Cancel anytime
+View plans
+Buy Now
+Buy article PDF 39,95 €
+Price includes VAT (India)
+Instant access to the full article PDF.
+Institutional subscriptions
+Fig. 1
+Fig. 2
+Fig. 3
+Fig. 4
+Fig. 5
+Fig. 6
+Fig. 7
+Fig. 8
+Fig. 9
+Similar content being viewed by others
+Comparative study of ancient and modern Indian metallurgical practices: evolution and continuity
+Article
+13 November 2025
+Uncovering the superior corrosion resistance of iron made via ancient Indian iron-making practice
+Article
+Open access
+19 February 2021
+A critical review on wootz steel of India
+Article
+12 February 2026
+Explore related subjects
+Discover the latest articles, books and news in related subjects, suggested using machine learning.
+Archaeology
+Hindu Cultural Studies
+History of South Asia
+History of Chemistry
+Indian Religions
+Metals and Alloys
+Archaeobotany and Agricultural Practices in South Asia
+Data availability
+The datasets generated and/or analysed during the current study are available from the corresponding author upon reasonable request.
+Abbreviations
+AV
+:
+Atharvaveda
+AS
+:
+Arthaśāstra
+BRP
+:
+Bhāratīya Rasapaddhati
+CS
+:
+Caraka Saṃhitā
+CSCS
+:
+Caraka Saṃhitā, Cikitsā Sthāna
+CSSS1
+:
+Caraka Saṃhitā, Siddhi Sthāna
+CSSS2
+:
+Caraka Saṃhitā, Sūtra-Sthāna
+MS
+:
+ManuSmṛti
+RRS
+:
+Rasa Ratna Samuccaya
+RTG
+:
+Rasatarangini
+RV
+:
+ṚGveda
+SS
+:
+Suśruta Saṃhitā
+SSCS
+:
+Suśruta Saṃhitā, Cikitsa Sthāna
+SSSS
+:
+Suśruta Saṃhitā, Sūtra-Sthāna
+TS
+:
+Taittirīya Saṁhitā
+YV
+:
+Yajurveda
+YS
+:
+Yājñavalkya Smṛti
+YA
+:
+Yantrādhikaraṇa
+References
+Agasti N, Pani B (2023) Chemistry of ancient materials of iron in India. Appl Surf Sci Adv 18.
+https://doi.org/10.1016/j.apsadv.2023.100456
+Agrawal DP (2001) Prehistoric copper technology in India: a review. In: Rao PR, Goswami NG (eds) Metallurgy in India: a retrospective. Jamshedpur: NML, pp 143–162. [Online]. Available:
+https://core.ac.uk/download/pdf/297714693.pdf
+. Accessed 25 Nov 2025
+Alam I (2020) The history of zinc and its use in pre-modern India. Stud People’s Hist 7(1):23–29.
+https://doi.org/10.1177/2348448920908237
+Article
+Google Scholar
+Archaeological Survey of India (1948) Ancient India: 1947–48. The General of Archaeology, pp 41–84. Available:
+https://archive.org/details/in.ernet.dli.2015.537387
+. Accessed 13 Nov 2025 [Online]
+Bag AK (1944) History of technology in India, vol 1. Indian National Science Academy. New Delhi, pp 48–79, 80–174. Available:
+https://archive.org/details/in.ernet.dli.2015.205662/page/48
+. Accessed 5 Nov 2025 [Online]
+Balasubramaniam R (2003) Corrosion resistance of the Dhar iron pillar. Corros Sci 45(10):2239–2251.
+https://doi.org/10.1016/S0010-938X(03)00074-X
+Article
+CAS
+Google Scholar
+Bardgett WE, Stanners JF (1963) The Delhi Pillar: a study of the corrosion aspects. Jamshedpur, India: National Metallurgical Laboratory (NML). Available:
+https://www.semanticscholar.org/paper/The-Delhi-Pillar-A-study-of-the-Corrosion-Aspects-Bardgett-Stanners/a69f138d6aa83823a2b9ce5daa1e5fbe3d4df73f
+. Accessed 5 Feb 2026 [Online]
+Barua BM (1930) The Sohgaura copper-plate inscription. Ann Bhandarkar Orient Res Inst 11(1):32–48. Available:
+http://www.jstor.org/stable/41688160
+. Accessed 25 Aug 2025 [Online]
+Bhishagratna KL (1907) An English translation of the Sushruta Samhita: Based on Original Sanskrit Text, vol. 1, Kaviraj Kunja Lal Bhishagratna, Calcutta. Available:
+https://www.rarebooksocietyofindia.org/book_archive/Sushruta%20Samhita%201.pdf
+. Accessed 5 Aug 2025 [Online]
+Biswas AK (1986) Rasa Ratna Samuccaya and mineral processing: State-of-the-art in 13th-century A.D. India. Indian J Hist Sci. Available:
+https://www.scribd.com/doc/54613818/Rasaratna-Samucchya-and-Mineral-Processing
+. Accessed 13 Sept 2025 [Online]
+Biswas AK (1993) The primacy of India in ancient brass and zinc metallurgy. Indian J Hist Sci 28(4):309–330. Available:
+https://www.scribd.com/doc/205805416/Primacy-of-India-in-Ancient-Brass-and-Zinc-Metallurgy-AK-Biswas
+. Accessed 3 Sept 2025 [Online]
+Biswas AK (2001) Minerals and their exploitation in ancient and pre-modern India. In: Rao PR, Goswami NG (eds) Metallurgy in India—A retrospective. NML, Jamshedpur, pp 1–24. Available:
+https://files01.core.ac.uk/download/pdf/297714687.pdf
+. Accessed 10 Nov 2025 [Online]
+Bose DM, Sen SN, Subbarayappa BV (eds) (1971) A concise history of science in India. Indian National Science Academy. Available:
+https://archive.org/details/in.ernet.dli.2015.502083/page/n355
+. Accessed 11 Aug 2025 [Online]
+Chakraborty P (2000) Science, nationalism, and colonial contestations: P.C. Ray and his Hindu Chemistry. Indian Econ Soc Hist Rev 37(2):185–213.
+https://doi.org/10.1177/001946460003700203
+Article
+Google Scholar
+Chattopadhyay PK (2017) Project report: history of high tin bronze and brass of Eastern India. Indian J Hist Sci 52(2):231–242.
+https://doi.org/10.16943/ijhs/2017/v52i2/49060
+Article
+Google Scholar
+Craddock PT (1978) The composition of the copper alloys used by the Greek, Etruscan and Roman civilizations: the origin and early use of brass. J Archaeol Sci 5:1–16.
+https://doi.org/10.1016/0305-4403(78)90015-8
+Article
+CAS
+Google Scholar
+Craddock PT (1994) Iron and steel in ancient China: origins and technical change. Antiquity 68(261):886–890.
+https://doi.org/10.1017/S0003598X00047657
+Article
+Google Scholar
+Craddock PT et al (2017) Early Indian metallurgy: the production of lead, silver and zinc through three millennia in North West India, London, U.K.: Archetype Publications, ch. 10.
+https://archetype.co.uk/our-titles/early-indian-metallurgy/?id=257
+.Accessed 5 Feb 2026
+Dube RK (2001) India’s contribution to the mining, extraction and refining of gold: Some observations related to the pre-Christian era. In: Ramachandra Rao P, Goswami NG (eds) Metallurgy in India: A Retrospective, New Delhi, India: India International Publisher, pp 163–181.
+https://d1wqtxts1xzle7.cloudfront.net/76456236/163-181-libre.pdf
+. Accessed 5 Oct 2025
+Gandhi SM (2014) Copper, zinc, and lead ores—their exploitation and metal extraction by the ancients in northwestern India. J Geol Soc India 84(3):253–266.
+https://doi.org/10.1007/s12594-014-0129-8
+Article
+CAS
+Google Scholar
+Gupta A (1946) Bhaaratiiya Rasapaddhati, Jaipur: Jaykrishnadas Haridas Gupta; Chaukhamba Sanskrit Series Office; Vidyavilas Press. Available:
+https://archive.org/details/dli.ernet.472898
+. Accessed 12 Sept 2025 [Online]
+Hegde KTM (1973) A model for understanding ancient Indian iron metallurgy. Curr Anthropol 14(4):401–412. Available:
+https://www.jstor.org/stable/2800318
+. Accessed 1 Oct 2025 [Online]
+Hegde KTM (1989) Zinc and brass production in ancient India. Interdiscip Sci Rev 14(1):86–96.
+https://doi.org/10.1179/isr.1989.14.1.86
+Article
+Google Scholar
+Henderson J (2000) The science and archaeology of materials. Endeavour 24(3):100–106.
+https://doi.org/10.4324/9780203630143
+Article
+Google Scholar
+Hridya08 (n.d.) The iron pillar of Delhi. Wikimedia Commons. [Online]. Available:
+https://commons.wikimedia.org/wiki/File:The_Iron_pillar_of_Delhi_01.jpg
+James TGH (1972) Gold technology in ancient Egypt. Gold Bull 5:38–42.
+https://doi.org/10.1007/BF03215160
+Article
+Google Scholar
+Kanth AP, Singh R, Mani BR (2022) Archaeometallurgical characterisation of ancient copper slags from the pre-Harappan site, Kunal, India. Anal Sci Adv 3(7–8):226–234.
+https://doi.org/10.1002/ansa.202100050
+Article
+Google Scholar
+Kanungo AK, Raviteja K, Roy O, Kharakwal JS (2020) Understanding ancient zinc technology: An experimental study. Man and Environment 45(2):87–94. Available:
+https://asc.iitgn.ac.in/assets/publications/research_papers/Zinc_Extraction_2020.pdf
+. Accessed 25 Sept 2025 [Online]
+Katiyar PK, Maurya R, Neetu (2025) Corrosion behavior of ancient Indian iron artifacts: A comparative study. Metallogr Microstruct Anal 14:525–569.
+https://doi.org/10.1007/s13632-025-01240-z
+Article
+CAS
+Google Scholar
+Kumari P, Yadav Y, Sharma KC (2022) Pittala (Brass) in traditional Indian knowledge system: a review. Int J Ayurveda Pharma Res 10(suppl. 2):70–78.
+https://doi.org/10.47070/ijapr.v10iSuppl2.2352
+Article
+Google Scholar
+Lahiri N (1993) Some ethnographic aspects of the ancient copper-bronze tradition in India. J R Asiat Soc 3(2):219–231.
+https://doi.org/10.1017/S1356186300004296
+Article
+Google Scholar
+Lahiri N (1995) Indian metal and metal-related artefacts as cultural signifiers: an ethnographic perspective. World Archaeol 27(1):116–132.
+https://doi.org/10.1080/00438243.1995.9980296
+Article
+Google Scholar
+Lahiri AK, Banerjee T, Nijhawan BR (1963) Some observations on corrosion resistance of ancient Delhi iron pillar and present-time Adivasi iron made by primitive methods. NML Techn J. [Online]. Available:
+https://www.researchgate.net/publication/313405130
+. Accessed 5 Feb 2026
+Lang J (2017) Roman iron and steel: a review. Mater Manuf Process 32(7–8):1079–1089.
+https://doi.org/10.1080/10426914.2017.1279326
+Article
+CAS
+Google Scholar
+Levey M, Burke JE (1959) A study of ancient Mesopotamian bronze. Chymia 5:37–50.
+https://doi.org/10.2307/27757175
+Article
+CAS
+Google Scholar
+Li R (1996) Trans., The great tang dynasty record of the Western Regions (BDK English Tripitaka Series). BDK America, Inc. [Online]. Available:
+https://archive.org/stream/dBET_T2087_GreatTangRecordofWesternRegions_1996_0
+Lucas A (1927) Copper in ancient Egypt. J Egypt Archaeol 13(1):162–170.
+https://doi.org/10.1177/030751332701300130
+Article
+Google Scholar
+Malsure M, Verma P, Rajdeo MS (2021) Metallurgical investigations of Indo-Sasanian copper-silver alloy coins of the Gurjara-Pratihara dynasty. Metall Mater Eng 27(2).
+https://doi.org/10.30544/524
+Marshall J (1951) Taxila: an illustrated account of archaeological excavations carried out at taxila between the years 1913 and 1934', vol. III, Cambridge University Press. Available:
+https://archive.org/details/in.gov.ignca.27261
+. Accessed 17 June 2025 [Online]
+Marshall J (1951)
+Taxila, vol. II
+, Cambridge, U.K.: Cambridge University Press. [Online]. Available: Archive.org, p 567.
+https://archive.org/details/in.gov.ignca.27257/page/567
+. Accessed 3 Feb 2026
+Mitra RL (1864) On the Buddhist remains of Sultanganj. J Asiatic Soc Bengal 33(4):360–372. Available:
+https://archive.org/details/dli.calcutta.00028
+. Accessed 17 Nov 2025 [Online]
+Moorey PRS (1982) The archaeological evidence for metallurgy and related technologies in Mesopotamia, c. 5500–2100 B.C. Iraq 44(1):13–38.
+https://doi.org/10.2307/4200150
+Article
+Google Scholar
+Mukherjee D (2022) An insight into an ancient technology (lost wax casting technique) through an ethnographic approach: A case study of Mannar, Kerala. Heritage 10:403–413. Available:
+https://www.heritageuniversityofkerala.com/JournalPDF/Volume10/26.pdf
+. Accessed 19 Aug 2025 [Online]
+Neogi P (1914) Iron in Ancient India. Indian Association for the Cultivation of Science. Available:
+https://archive.org/details/in.gov.ignca.9512
+. Accessed 17 Oct 2025 [Online]
+Neogi P (1918) Copper in ancient India. S. C. Roy, Calcutta. Available:
+https://ia601503.us.archive.org/31/items/in.ernet.dli.2015.119218/2015.119218.Copper-In-Ancient-India.pdf
+. Accessed 5 Sept 2025 [Online]
+Nichols A (2008) The complete fragments of Ctesias of Cnidus: translation and commentary with an introduction' (Doctoral dissertation), University of Florida. Available:
+https://www.attalus.org/info/Ctesias_translated_by_Nichols.pdf
+. Accessed 29 Nov 2025 [Online]
+Nickel L (2006) Imperfect symmetry: Re-thinking bronze casting technology in ancient China. Artibus Asiae 66(1):5–39. Available:
+https://www.jstor.org/stable/25261842
+. Accessed 5 Feb 2026 [Online]
+Olivelle P (2005) Trans., Manu’s code of law: a critical edition and translation of the Manava Dharmasastra, 1st ed., Oxford University Press. Available:
+https://archive.org/details/manus-code-of-law-a-critical-edition-and-translation-of-the-manava-dharmasastra-pdfdrive
+. Accessed 4 Aug 2025 [Online]
+Perttula J (2001) Reproduced wootz Damascus steel. Scandinavian J Metall 30(2):65–68.
+https://doi.org/10.1034/j.1600-0692.2001.300202.x
+Article
+CAS
+Google Scholar
+Pliny the Elder (1962) Natural History. Book 36, Chapter 66. Rackham H, Jones WHS, Eichholz DE (eds) Trans., Attalus. Available:
+https://www.attalus.org/pliny/hn36b.html
+. Accessed 14 Oct 2025 [Online]
+Pratt P (1946) Trans., Quintus Curtius Rufus: History of Alexander', Loeb Classical Library, vol 368–369, Harvard University Press. Available:
+https://archive.org/details/quintus-curtius-rufus-english-pratt
+. Accessed 11 Sept 2025 [Online]
+Raj B et al (2005) Nondestructive evaluation of the Delhi iron pillar. Curr Sci 88:1949–1956. Available:
+https://www.researchgate.net/publication/235791001_Nondestructive_evaluation_of_the_Delhiiron_pillar
+. Accessed 15 Nov 2025 [Online]
+Tulsī Rām, Yajurveda (2013) pp. 542, Chapter 18, Shloka 13. Available:
+https://archive.org/details/wg866/page/542
+. Accessed 25 Oct 2025 [Online]
+Ray PC (1948) Chemistry in ancient India. J Chem Educ 25(6):327.
+https://doi.org/10.1021/ed025p327
+Article
+CAS
+Google Scholar
+Ray A, Dhua SK, Prasad RR et al (1997) The ancient 11th century iron pillar at Dhar, India: a microstructural insight into material characteristics. J Mater Sci Lett 16:371–375.
+https://doi.org/10.1023/A:1018550529070
+Article
+CAS
+Google Scholar
+Ray PC (1956) History of chemistry in ancient and mediaeval India. Indian Chemical Society, Calcutta. Available:
+https://archive.org/details/cftri.7765historyofchemist0000pray
+. Accessed 25 July 2025[Online]
+Reddy DR (2014) The emergence and spread of coins in ancient India. In: Bernholz P, Vaubel R (eds) Explaining monetary and financial innovation. Cham, Switzerland: Springer International Publishing, ch. 4, pp 53–77.
+https://doi.org/10.1007/978-3-319-06109-2_4
+Ṛgveda 6.3.5. (n.d.). In 'Vedic Scriptures: Ṛgveda (English translation)'. Available:
+https://vedicscriptures.in/rigveda/6/3/5
+. Accessed 2 Nov 2025 [Online]
+Śarmā S (1979)
+Rasatarangini of Sadanand Sharma with Prasadani Explanation of Haridatt Shastri
+, H. Śāstrī, Ed. India: Chowkhamba Sanskrit Series Office, 11th ed., pp 37–40 [Online].
+https://archive.org/details/wWtL_ras-tarangini-of-sadanand-sharma-with-prasadani-explanation-of-haridatt-shastri-/page/n79
+Sastri S (1962) The Charaka Samhita of Agnivesha, Charaka, vol. 1, Hindi commentary Vidyotini, Chowkhamba Vidyabhavan. Available:
+https://archive.org/details/in.ernet.dli.2015.429875
+. Accessed 29 Aug 2025 [Online]
+Śāstrī IC, ed (1917) 'Yukti-kalpataru by King Bhoja', Siddheśvar Machine Press, Calcutta. Available:
+https://archive.org/details/in.ernet.dli.2015.513517/page/n209
+. Accessed 25 Aug 2025 [Online]
+Schoff WH (1912) Trans., The Periplus of the Erythraean Sea: travel and trade in the Indian Ocean by a merchant of the first century. Longmans, Green, and Co. Available:
+https://archive.org/details/schoff-1912-periplus-erythraean-sea
+. Accessed 29 Nov 2025 [Online]
+Shama Sastry R (1929) Arthasastra of Kautilya', The Government Branch Press. Available:
+https://archive.org/details/in.ernet.dli.2015.276669
+. Accessed 7 Oct 2025 [Online]
+Sharma GS (2015) Atharvaveda, New Delhi: Sanskrit Sahitya Prakashan, 5.28.9, pp. 265. Available:
+https://archive.org/details/20200426_20200426_0846/page/n265/mode/2up
+. Accessed 21 Mar 2026 [Online]
+Sharma GS (2015) ऋग्वेद (Hindi translation with commentary). New Delhi: Sanskrit Sahitya Prakashan 6(3):897. Available:
+https://archive.org/details/rigveda-hindi-dr-ganga-sahay-sharma/page/n897/mode/2up
+. Accessed 21 Mar 2026 [Online]
+Sharma PV (1983) Caraka Saṃhitā: English Translation', Chaukhambha Orientalia. Available:
+https://archive.org/details/CharakaSamhitaTextWithEnglishTanslationP.V.Sharma
+. Accessed 17 Oct 2025 [Online]
+Srinivasan S (2016) Metallurgy of zinc, high-tin bronze, and gold in Indian antiquity: methodological aspects. Indian J Hist Sci 51(1):22–32.
+http://eprints.nias.res.in/1082/1/2016-IJHS-SharadaSrinivasan.pdf
+. Accessed 17 Aug 2025
+Srinivasan S, Craddock PT, Hegde KTM, Gurjar LK, Willies L (2019) Early Indian Metallurgy: The Production of Lead, Silver and Zinc through Three Millennia in Northwest India. Indian J Hist Sci 54(3):376–378.
+http://eprints.nias.res.in/1853/1/2019-BKRev-IJHS-Sharada.pdf
+. Accessed 21 Mar 2026
+Srivastava N (2024) Bronze images of early-mediaeval North India: a metallurgical investigation. Heritage: J Multidiscip Stud Archaeol 11(2):365–385. Available:
+https://www.heritageuniversityofkerala.com/JournalPDF/Volume11.2/20.pdf
+. Accessed 15 Sept 2025 [Online]
+Subbarayappa BV (1982) Glimpses of science and technology in ancient and mediaeval India. Endeavour 6(4):177–182.
+https://doi.org/10.1016/0160-9327(82)90073-4
+Article
+Google Scholar
+Sushruta (1911) An English translation of the Suśruta Saṃhitā: Based on the original Sanskrit text, Trans. K. L. Bhishagratna, vol 2. Calcutta. Available:
+https://archive.org/details/englishtranslati00susruoft
+. Accessed 11 July 2025 [Online]
+Tewari R (2003) The origins of iron working in India: New evidence from the Central Ganga Plain and the Eastern Vindhyas. Antiquity 77(297).
+https://doi.org/10.1017/S0003598X00092590
+Upadhyay AK, Mishra H (2025) Historico-scientific-technology of punch-marked coins. Indian J Hist Sci.
+https://doi.org/10.1007/s43539-025-00159-2
+Article
+Google Scholar
+Upadhyay AK, Giri NK, Prakash R, Mishra H (2024a) Surface elemental and structural analysis of ancient Indian punch-marked coins (600 to 200 BCE): insights into metallurgy and economic practices. Sci Rep 14:30190.
+https://doi.org/10.1038/s41598-024-76356-3
+Article
+CAS
+Google Scholar
+Upadhyay AK, Giri NK, Prakash R, Mishra H (2024b) Surface elemental and structural analysis of ancient Indian punch-marked coins (600 to 200 BCE): insights into metallurgy and economic practices. Sci Rep 14(1):76356.
+https://doi.org/10.1038/s41598-024-76356-3
+Article
+CAS
+Google Scholar
+Vāgbhaṭṭācārya (n.d.) Rasa Ratna Samuccaya. Available:
+https://archive.org/details/in.ernet.dli.2015.486232
+. Accessed 21 Sept 2025 [Online]
+Varāhamihira (1946) Bṛhat Saṁhitā', Trans. V. Subrahmanya Sastri and M. Ramakrishna Bhat, V.B. Soobbiah & Sons. Available:
+https://archive.org/details/brihat-samhita
+. Accessed 19 July 2025 [Online]
+Vidyarnava SC (1918) Trans., Yajnavalkya Smriti: With the Commentary of Vijnanevara Called the Mitaksara and Notes from the Gloss of Balambhatta, Sudhindra Nath Vasu, Panini Office. Available:
+https://archive.org/details/yajnavalkyasmrit00yj
+. Accessed 19 Aug 2025 [Online]
+Wagner DB (n.d.) Technology as seen through the case of ferrous metallurgy in Han China. In: Chemla K, Bray F, Daiwie F, Yi-Long H, Métailié G (eds) Enciclopedia Italiana: Storia della scienza: Scienza in Cina. Istituto dell'Enciclopedia Italiana. Available:
+https://donwagner.dk/EncIt/EncIt.html
+. Accessed 18 Nov 2025 [Online]
+Welch S (n.d.) Iron pillar outside Lat Masjid, Vijay Mandir, Dhar, Madhya Pradesh. Wikimedia Commons.
+https://commons.wikimedia.org/wiki/File:0102721_Iron_pillar_outside_Lat_masjid,_Vijay_mandir,_Dhar_Madhya_Pradesh_112.jpg
+Wikimedia Commons contributors (n.d.) The Sultanganj Buddha. Wikimedia Commons. [Online].
+https://commons.wikimedia.org/wiki/File:The_Sultanganj_Buddha.jpg
+Wranglén G (1970) The “rustless” iron pillar at Delhi. Corros Sci 10(10):761–770.
+https://doi.org/10.1016/S0010-938X(70)80046-4
+Article
+Google Scholar
+Xuanzang (Hiuen Tsang) (1884) Si-Yu-Ki: Buddhist Records of the Western World. vol 2, S. Beal, Trans. London, U.K.: Trübner & Co., pp. 174. [Online].
+https://archive.org/details/siyukibuddhistre02hsuoft/page/174
+Download references
+Acknowledgements
+The authors acknowledge the JBM Group for its financial support toward this research. The authors also express their gratitude to Professor Gopal Dixit (Indian Institute of Technology Bombay) for his guidance throughout the study. The authors are grateful to Mr Jitendra Khanna, formerly Technical Officer (Science Communication), World Health Organization, Geneva, for his invaluable editorial input in the preparation of this paper. The authors would like to express their sincere gratitude to the VDRO Educational Association for providing the research environment, resources, and institutional support necessary for the successful completion of this work. The authors thank Mr Krutesh Patel, CA, for his financial guidance and consultancy in planning and related matters. Finally, the authors acknowledge Mr Deepak Singh for his support in graphic design.
+Funding
+The JBM Group, India, provided financial support for this study. The decision to publish, the preparation of the manuscript, the data collection and analysis, and the study design were all outside the funders' purview.
+Author information
+Author notes
+Mohit Gour, Pranjal Shukla and Govind Maurya contributed equally to this work.
+Authors and Affiliations
+Vigyan Darshan Research Organisation, VDRO Educational Association, Mumbai, Maharashtra, India
+Harendra Dudi, Mohit Gour, Pranjal Shukla & Govind Maurya
+Maharshi Dayananda Saraswati University, Ajmer, Rajasthan, India
+Harendra Dudi & Mohit Gour
+School of AI and Data Sciences, Indian Institue of Technology Jodhpur, Jodhpur, Rajasthan, India
+Mohit Gour
+Department of Chemistry, University of Mumbai, Mumbai, Maharashtra, India
+Pranjal Shukla
+CISTS, HSS, Indian Institute of Technology Bombay, Mumbai, Maharashtra, India
+Govind Maurya
+Authors
+Harendra Dudi
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Mohit Gour
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Pranjal Shukla
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Govind Maurya
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Contributions
+H. Dudi conducted the research, collected the data, and wrote the original draft. M. Gour supervised the study and contributed to the research ideation. P. Shukla assisted and contributed to the development of the study methodology. G. Maurya supervised the study and reviewed and edited the final manuscript.
+Corresponding author
+Correspondence to
+Govind Maurya
+.
+Ethics declarations
+Use of AI-assisted copy editing
+The “AI-assisted copy editing” has been used, which is defined as AI-assisted improvements to human-generated texts for readability and style, and to ensure that the texts are free of errors in grammar, spelling, punctuation, and tone. Scientific content and interpretations remain solely the responsibility of the authors.
+Competing interest
+The authors declare no competing interests.
+Additional information
+Publisher's Note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Appendices
+Appendix 1
+1. Atharvaveda
+AV-5.28.9
+divas tvā pātu haritaṁ madhyāt tvā pātv arjunam । bhūmyā ayasmayaṁ pātu prāgād devapurā ayam ।।
+The golden guard thee from the sky, the silvern guard thee from the air, and the iron guard thee from the earth! This man has reached the forts of the Gods.
+2. Caraka Saṃhitā
+Cikitsā Sthāna
+CSCS-7.70
+lelītaka-prayogo rasena jātyāḥ samākṣikaḥ paramaḥ । saptadaśa-kuṣṭha-ghātī mākṣika-dhātuś ca mūtreṇa ।। 70 ।।
+Lelitaka (sulphur), when administered with the juice of jāti (āmalaki) along with honey, is beneficial in 17 types of kushtha. Similarly, the use of makshika (copper pyrite) with cows’ urine is very beneficial.
+CSCS- 26.250
+sauvīram añjanaṁ tutthaṁ tāpyo dhātur manaḥśilā । cakṣuṣyā madhukaṁ loha-maṇayaḥ pauṣpa-mañjanam ।। 250 ।।
+Sauvīra Anjana (a variety of collyrium), Tuttha (purified copper sulphate), Tāpya dhātu (metallic preparation of brass or orpiment), Manaḥśilā (realgar/arsenic trisulfide), Cakṣuṣyā (eye-benefiting herbs like Madhuka or liquorice), Loha-maṇayaḥ (iron-based mineral gems), and Pauṣpa Anjana (a floral type of collyrium derived from herbs) are all considered superior ingredients in effective eye medications (añjana).
+Siddhi Sthana
+CSSS1-3.7
+suvarṇa–rūpya–trapu–tāmra–rītikāṁsya–asthi–śastra–druma–veṇu–dantaiḥ ।
+nalair viṣāṇair maṇibhiś ca taistair netrāṇi kāryāṇi sutri–karṇikāni ।। 7 ।।
+For preparing basti netra having three karnika (ridges), the following materials are used: gold, silver, copper, bronze, cow’s horn, bones of animals, and others.
+Sūtra-Sthāna
+CSSS2-1.132
+varam āśīviṣa-viṣaṃ kvathitaṃ tāmram eva vā । pītam atyagni-santaptāḥ bhakṣitāpy ayoguḍāḥ ॥ 132 ॥
+One may rather ingest snake poison or boiled copper than eat ayoguḍa—jaggery that has been overheated, as it becomes extremely harmful.
+CSSS2-5.74
+śasyante danta-pavane ye cāpy evaṁvidhā drumāḥ ।
+suvarṇa–rūpya–tāmrāṇi trapu–rīti–mayāni ca ।। 74 ।।
+Instruments made from specific woods (trees of suitable quality), which are favourable for dental cleansing (danta-pavana), as well as those made from appropriate metals such as gold (suvarṇa), silver (rūpya), copper (tāmra), tin (trapu), and brass (rīti)—all these are considered excellent.
+CSSS2-5.18–20
+yathā hi kanakādīnāṁ malināṁ vividhātmanām । dhautānāṁ nirmalā śuddhis taila–cela–kacādibhiḥ ।।
+evaṁ netreṣu martyānām añjanāś cīotanādibhiḥ । dṛṣṭir nirākulā bhāti nirmale nabhasīnduvat ।।
+Just as various kinds of tarnished gold ornaments get cleansed by washing with oil and cloth and hair, by the use of salves and aspersions in the eyes, the vision of a person shines brightly like the moon in the clear sky.
+3. Manu Smṛti
+MS-5.114
+tāmrāyasakāṃsyārthhyānāṃ trapuṇaḥ sīsakasya ca । śaucaṃ yathārhaṃ kartavyam kṣārāmlodakavāribhiḥ ।।
+The purification (śodhana or śauca) of metals such as copper (tāmra), iron (ayas), bronze (kāṁsya), lead (sīsa), tin (trapu), and related metals should be performed properly using appropriate media such as alkaline solutions (kṣāra), acidic substances (amla), and water (udaka/vāri), or a combination of them as required.
+4. Rasa Ratna Samuccaya
+RRS-2.16–17.
+sattvārthaṁ sevanārthaṁ ca yojayecchodhitaṁ rasam। anyathā tvaśuddhaṁ kṛtvā vikarotyeva niścitam ।।16।।
+prataptaṁ saptavārāṇi nikṣiptaṁ kāñjike' bhrakam । nirdoṣaṁ jāyate nūnaṁ prakṣiptaṁ vāpi go-jale ।।17।।
+RRS 2.16 – Importance of Rasa Śodhana (Mercury Detoxification)
+Rasa (mercury or its synonyms) must never be used in crude form. It must undergo Śodhana procedures to remove physical, chemical, and energetic toxins. Unpurified mercury is described as unstable and potentially toxic, causing vikāra (ailments).
+RRS 2.17 – Śodhana of Abhraka (Mica)
+Describes the classic Kāñjika Śodhana technique: Heating mica (usually in sheets) to red-hot. Quenching it immediately in sour fermented liquid (Kāñjika) or Gomūtra (cow’s urine). Repeat seven times (saptavāra).
+This removes external impurities, increases layer separation, and creates bioavailable, digestible material for further bhasma preparation.
+RRS-5.192–204
+rītikā kākatuṇḍī ca dvividhaṁ pittalaṁ bhavet । saṁtaptvā kāñjike kṣiptā tāmrābhā rītikā matā । evaṁ yā jāyate kṛṣṇā kākatuṇḍīti sā matā ।।192।।
+rītis tiktarasā rūkṣā jantu-ghnī sāstrapitta-nut । kṛmi-kuṣṭha-harā yogāt sā uṣṇavīryā ca śītalā ।। 193 ।।
+kākatuṇḍī gatasnehā tiktōṣṇā kaphapittanut । yakṛtplīhaharā śītavīryā ca parikīrtitā ।। 194 ।।
+gurvī mṛdvī ca pītābhā sārāṅgī tāḍanakṣamā । susnigdhā masṛṇāṅgī ca rītir etādṛśā śubhā ।।195।।
+pāṇḍupātī kharā rūkṣā barbarī tāḍanakṣamā । pūtigandhā tathā laghvī rītir neṣṭā rasādiṣu ।। 196 ।।
+taptvā kṣiptvā ca nirguṇḍī-rase śyāma-rajonvite । pañcavāreṇa sanśuddhiṁ rītir āyāti niścitam ।। 197 ।।
+nimbūrasa-śilāgandha-veṣṭitā puṭitāṣṭadhā । rītir āyāti bhasmatvaṁ tato yojyā yathāyatham । tāmravan māraṇaṁ tasyāḥ kṛtvā sarvatra yojayet ।।198।।
+mṛtārakūṭakaṁ kāntaṁ vyomasattvaṁ ca māritam ।।199।।
+trayaṁ samāṁśakaṁ tulyavyoṣajantu-ghnasaṁyutam। brahmabījājamodāgni-bhallāta-tila-saṁyutam ।।200।।
+sevitaṁ niṣkamātraṁ hi jantu-ghnaṁ kuṣṭha-nāśanam। viśeṣāc chveta-kuṣṭha-ghnaṁ dīpanaṁ pācanaṁ hitam ।।201।।
+suvarṇa-rītikā-cūrṇaṁ bhakṣitaṁ veṣṭitaṁ punaḥ । chāgena kṛṣṇavarṇena mattena taruṇena ca ।।202।।
+talliptaṁ kharpare dagdhaṁ drutiṁ muñcati śobhanām ।।203।।
+caturdaśa-lasadvarṇa-suvarṇasadṛśacchaviḥ । deha-loha-karī proktā yuktā rasa-rasāyane ।।204।।
+RRS-5.192. Classification of Pittala (brass)
+Reetika and Kākatuṇḍī represent two types of Pittala, identified by color after śodhana in kāñjika (sour rice water).
+RRS-5.193. Pharmacological Profile: Reetika
+Bitter, dry, antimicrobial, balances śastra-pitta, and treats worms & skin diseases. Has uṣṇa vīrya (hot potency) but a cooling post-effect.
+RRS-5.194. Pharmacological Profile:
+KākatuṇḍīNon-unctuous, bitter, hot, pacifies kapha-pitta, treats liver/spleen issues. Again, paradoxically, with cooling potency.
+RRS-5.195–196. Good vs. Bad, Reetika
+Describes ideal traits (soft, yellowish, smooth) vs. inferior traits (pale, rough, foul-smelling).
+RRS-5.197. Śodhana of Reetika
+Heated and dipped five times in Nirguṇḍi juice + Śyāma raja to detoxify. 198Bhasmīkaraṇa of Reetika Coated in nimbū rasa + śilāgandha and subjected to 8 puṭas, it undergoes tāmra-vat māraṇa and becomes usable as bhasma.
+RRS-5.199–201. Classical Compound Formulation
+Combines bhasma with Arakūṭa, Kānta, and Vyomasattva, along with trikaṭu, krimighna, brahmabīj, ajamodā, bhallātaka, and tila. Good for kuṣṭha, esp. śveta-kuṣṭha, krimi, and digestion.
+RRS-5.202–204. Rasāyana Procedure Involving Suvarṇa Rītikā
+Reetika fed it to a young black goat, then burnt it to extract gold-coloured druti (fluid). This Shuddha Deha-Loha-Karī is used in rasāyana formulations for vitality and transformation.
+RRS-5.205–211
+aṣṭabhāgena tāmreṇa dvibhāgena khurakeṇa ca । vidrutena bhavet kāṁsyaṁ tat saurāṣṭra-bhavat śubham।।205।।
+tīkṣṇa-śabdaṁ mṛdu snigdhaṁ māṣa-chāyaṁ śubhrakam। nirmalaṁ dāha-raktaṁ ca ṣoḍhaṁ kāṁsyaṁ praśasyate।।206।।
+tat pītaṁ dahane tāmraṁ kharaṁ rūkṣaṁ ghanāsaham। mardanād āgata-jyotiḥ saptadhā kāṁsyam utsṛjet।।(207) ।।
+kāṁsyaṁ laghu ca tiktōṣṇaṁ lekhanaṁ dṛk-prasādanam। krimi-kuṣṭha-haraṁ vāta-pitta-ghnaṁ dīpanaṁ hitam।।(208)।।
+ghṛtam ekaṁ vinā cānyat sarvaṁ kāṁsya-gataṁ nṛṇām। bhuktam ārogya-sukhadaṁ hitaṁ sātmya-karaṁ tathā।।209।।
+taptaṁ kāṁsyaṁ gavāṁ mūtre vāpitaṁ pariśudhyati। mriyate gandha-tālābhyāṁ nirutthaṁ pañcabhiḥ puṭaiḥ।।210।।
+tri-kṣāraṁ pañca-lavaṇaṁ saptadhā’mleṇa bhāvayet। kāṁsyā’rakūṭa-patrāṇi tena kalpena lepayet । ruddhā gaja-puṭe pakvaṁ śuddha-bhasmatvam āpnuyāt।।211।।
+RRS-5.205. Composition of Kāṁsya (Bronze)
+Kāṁsya (bronze) is made by melting a combination of eight parts of copper (tāmra) and two parts of tin (khuraka, possibly referring to vaṅga loha). The alloy prepared in this way, particularly in the region of Saurāṣṭra, is considered auspicious and of excellent quality.
+RRS-5.206. Ideal Physical Properties
+The ideal kāṁsya should produce a sharp ringing sound (tīkṣṇa-śabda) and be soft, smooth, and lustrous, with a bean-like (māṣa) coppery hue. It should be clear/blameless, and, after tolerating heating (ṣoḍha), it should remain strong and pure.
+RRS-5.207. Separation of Kāṁsya
+Upon heating, the bronze separates from copper, which appears as rough, hard, and residue-forming. The radiant essence refined through repetitions (seven times) with proper grinding is to be collected as authentic kāṁsya.
+RRS-5.208. Ayurvedic Properties of Kāṁsya
+Kāṁsya is described as light (laghu), tikta (bitter), and uṣṇa (hot).
+Lekhana – able to scrape out toxins and excess doshas.
+Dṛk-prasādana – beneficial for vision.
+Krimighna and Kuṣṭha-ghna – destroy worms and skin diseases.
+Vāta-pitta-hara – balances vāta and pitta.
+Dīpana and hita promote digestion and are good for health.
+RRS-5.209. Health Benefits
+When used in Cookware Except for ghee (ghṛta), all other substances cooked or served in kāṁsya are beneficial to health, promote digestive wellness, and are suitable and nourishing when consumed from bronze utensils.
+RRS-5.210. Purification Process
+Heated kāṁsya, when quenched in gomūtra (cow urine), becomes purified. Further detoxification is done by triturating with gandhaka (sulphur) and tālā (mercury or camphor), followed by five puṭas (calcinations) to ensure full purification (niruttha – inertness achieved).
+RRS-5.211. Bhasma (Ash) Preparation of Kāṁsya
+Kāṁsya is then processed with trikṣāra (three types of alkaline salts), pañca lavaṇa (five salts), and seven different types of sour agents (amla). The kāṁsya/ārakūṭa (metallic leaves or filings) are smeared with this paste, sealed, and subjected to gaja-puṭa (special large calcination). The result is śuddha kāṁsya-bhasma, which is safe and potent for internal use.
+Stage
+Description
+Alloy Making
+8 parts copper + 2 parts tin = Bronze (Kāṁsya)
+Quality Testing
+Physical tests: sharp sound, softness, luster, color
+Medicinal Use
+Bitter, scraping, vision-improving, detoxifying
+Purification (Śodhana)
+Heated and quenched in cow urine, triturated with sulfur & other agents
+Bhasma Preparation
+Bhāvana with salts and sour agents, sealed, and incinerated in gaja-puṭa
+RRS-8.54
+drute dravyāntarakṣepo lohādhye kriyate hi yaḥ । sa āvāpaḥ pratīvāpastadevācchādanaṁ matam ।।
+The act of adding another substance (dravyāntara) into a molten metal (druta loha) for the purpose of alchemical transformation is called Āvāpa. If done conversely or repeatedly (i.e., reciprocal or reverse addition process), it is termed Pratīvāpa. When the added substance serves as a coating or seal, it is known as Ācchādana (covering technique).
+RRS-5.67
+muṇḍaṁ tīkṣṇaṁ ca kāntaṁ ca triprakāramayaḥ smṛtam ।।
+Iron is said to be of three types: muṇḍa (soft iron), tīkṣṇa (sharp or steel), and kānta (magnetic iron). Magnetite iron is also called ayaskānta.
+5. Rasatarangini
+RTG-3.38
+Maha-puṭam
+vyāmāddhe nimne caturasra-rūpe hasta-dvayāyāme sitaṃ ca kuṇḍe |vanyotpalāpūrita-garbha-bhāge mūṣāṃ nidadhyāt puṭanīya-pūrṇām ||
+In a pit that is square in shape and dug to a depth of one vyāma, having a length and breadth of two hasta, a clean kuṇḍa (fire pit) should be prepared.
+The inner cavity is to be filled with forest fuel (such as wild cow-dung cakes or firewood), and in the central part of this fuel bed, the mūṣā (crucible) containing the material to be subjected to puṭa (calcination) should be placed.
+RTG-3.40
+Gaja-puṭam
+nṛpakara-caturasrotsedha-dairghyaṃ tu kuṇḍe chagaṇa-gaṇa-bhṛtārdhaṃ mūṣikāṃ sthāpayitvā |
+puṭanaṃ iha bhaved yacchāṇa-pūrṇe’rdha-bhāge gajapuṭaṃ iha tantre bhāṣitaṃ tad-rasajñaiḥ || 3.40 ||
+In a kuṇḍa (pit/furnace) that is square in shape, having its length and depth equal to a man’s cubit (nṛpa-kara/hasta), the mūṣikā (crucible) should be placed at the midpoint, surrounded and filled halfway with chagaṇa (cow-dung cakes). When the remaining half is filled with chāṇa (fuel), the heating operation performed therein is known as Gajapuṭa.
+RTG-3.41
+Vārāha-puṭam
+kuṇḍe tu ratni-mānena caturasre tathocchite | puṭaṃ yad dīyate tac ca vārāha-puṭam ucyate || 41 ||
+That puṭa which is prepared in a square pit (kuṇḍa), having its dimensions measured as one
+ratni (span) and raised to that height, is called Vārāha-puṭa.
+RTG-3.42
+Kukkuṭa-puṭam
+vitasti-dvaya-mānena nimne ca caturasrake |
+puṭaṃ yad dīyate tat tu mataṃ kukkuṭakaṃ budhaiḥ || 3.42 ||
+That puṭa which is prepared in a square pit, having a depth measured as two vitasti (vitasti- distance between the tips of the thumb and little finger when stretched), is regarded by the learned as the Kukkuṭa-puṭa.
+RTG-3.43
+Kapota-puṭam
+Vanyotpalair aṣṭa-saṅkhyaiḥ kṣitau yad dīyate puṭam | rasādīnān tu siddhyarthaṃ tat kapota-puṭaṃ smṛtam || 43 ||
+That puṭa which is prepared on the ground using eight units of forest fuel (
+vanya-utpala
+, e.g., wild cow-dung cakes) is known as
+Kapota-puṭa.
+It is employed for accomplishing the processing (
+siddhi
+) of rasa substances and similar materials.
+6. Ṛgveda
+RV-6.3.5
+sa id asteva prati dhād asiṣyañ chiśīta tejo 'yaso na dhārām । citradhrajatir aratir yo aktor ver na druṣadvā raghupatmajaṃhāḥ ।।
+That one, just like a hostile force, strikes repeatedly—let the heat (tejas) flow like the sharp stream of molten iron. With brilliant, blazing motion, untamed in nature—like the edge of a woven thread (warp of a loom), not of stone, but the slayer of Raghu's son’s path.
+7. Sushrut Samhita
+SSCS-1.96–97
+navaṁ kapālikā-cūrṇaṁ vaidulaṁ sarjanāṁ ca । kāsīsaṁ madhukaṁ caiva kṣaudra-yuktaṁ pralepayet ।। 96 kapittham uddhṛte māṁse mūtreṇa ajena pūrayet । kāsīsaṁ rocanāṁ tutthaṁ haritālaṁ manaḥśilām ।।97।।
+Freshly prepared kapālikā powder (burnt shell/lime), vaidura (possibly an astringent mineral or gem), and sarja resin (Shorea robusta) mixed with kāsīsa (green vitriol/iron sulphate), madhuka (Glycyrrhiza), and honey (kṣaudra) should be used as a medicated plaster (lepa) for external application.
+In cases where flesh has been removed (e.g., ulcers or evacuated ulcers), the wound cavity can be filled using goat's urine (ājena mūtreṇa) mixed with ingredients like kāsīsa (iron sulphate), rocanā (yellow pigment or calx), tuttha (copper sulphate), haritāla (orpiment – arsenic trisulfide), and manaḥśilā (red arsenic, realgar).
+8. Yajurveda (Taittirīya Saṁhitā)
+YVTS-18.13
+Ašmā ca me mṛttikā ca me girayaśca me parvatāśca me sikatāśca me vanaspatayaśca me hiranyam ca me' yaśca me śyāmam ca me loham ca me sisam ca me trapи ca тe yajñena kalpantām
+.
+Our stones and gems, and our clay and its varieties, and our clouds and crops, and our mountains and hills and valleys, and our sands and pebbles, and our herbs and trees, and our gold and minerals, and our iron and steel, and our sapphires and other gems, and our copper and bronze, and our lead and its varieties, and our zinc and brass, all these may develop by the yajna of scientific treatment and grow good and auspicious for all of us.
+Appendix 2
+Traditional units of measurement and their modern equivalents
+Unit
+Classical relation
+Approx. Modern length
+Angula
+Base unit
+~ 1.75–1.9 cm
+(≈0.7–0.75 in)
+Vitasti
+12 Angula
+~ 21–23 cm
+(≈8–9 in)
+Hasta
+24 Angula
+~ 42–45 cm
+(≈16.5–18 in)
+Aratni/Ratni
+= 1 Hasta (elbow to fingertip)
+~ 42–45 cm
+Gaja
+4 Hasta = 96 Angula
+~ 1.7–1.8 m
+(≈5.5–6 ft)
+Daṇḍa
+4 Hasta (= Gaja)
+~ 1.7–1.8 m
+Glossary
+Kañji
+Fermented rice water (acidic leaching/fermentation medium)
+Triphalā
+Herbal organic reagent (Emblica officinalis, Terminalia chebula, T. bellirica)
+Musali
+Organic reductant (
+Curculigo orchioides
+)
+Prākṛta / Sahaja
+Natural/ inherent
+Vaṅkija
+Accidental/ impurity-derived
+Puṭa / Tripuṭa / Gajapuṭa
+Controlled calcination cycles / high-temperature firing pit
+Saṃskāra
+Material processing/conditioning
+Rasashala
+Metallurgical or alchemical laboratory
+Mūṣa
+Crucible
+Koṣṭhi
+Furnace
+Avāpa
+Controlled low-temperature heating
+Pratīvāpa
+High-temperature heating
+Acchādana
+Protective covering / controlled-atmosphere heating
+Kṣāra
+Alkali
+Kiṇva
+Fermentation agent
+Ārakūṭa / Pītala / Rīti
+Brass
+Kaṃsa
+Bronze
+Vaidurya
+Lapis lazuli
+Suvarṇa / Rūpya / Tāmra / Trapu / Ayas (Loha)
+Gold/ Silver / Copper / Tin / Iron
+Mākṣika
+Chalcopyrite (CuFeS₂)
+Tuttha
+Copper sulphate
+Māraṇa
+Calcination/incineration
+Madhūcchiṣṭa Vidhānam
+Lost-wax casting
+Loha Bhasma / Mandūra
+Iron ash/iron oxide
+Satvapātana
+Metal extraction process (smelting + purification)
+Dhamana
+Smelting
+Bhāvana
+Wet grinding/maceration
+Oodhana
+Purification
+Muṇḍa / Tīkṣṇa / Kānta
+Soft iron / steel / magnetic iron
+Svarṇa Bhāṣma
+Calcined gold (gold ash)
+Ṣoḍaśavarṇakā
+16-carat gold system
+Jamak
+Waste gold-processing liquor
+Foonoor
+Oxidised lead–copper–zinc residue from silver refining
+Rights and permissions
+Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.
+Reprints and permissions
+About this article
+Cite this article
+Dudi, H., Gour, M., Shukla, P.
+et al.
+Ancient Indian metallurgy: Scientific insights from classical texts and archaeological evidence.
+Archaeol Anthropol Sci
+18
+, 115 (2026). https://doi.org/10.1007/s12520-026-02446-0
+Download citation
+Received
+:
+16 December 2025
+Accepted
+:
+21 February 2026
+Published
+:
+30 April 2026
+Version of record
+:
+30 April 2026
+DOI
+:
+https://doi.org/10.1007/s12520-026-02446-0
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable link
+Sorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+Provided by the Springer Nature SharedIt content-sharing initiative
+Keywords
+Metallurgy
+Extraction
+Smelting
+Purification
+Alloying
+Profiles
+Mohit Gour
+View author profile
+Govind Maurya
+View author profile
+Access this article
+Log in via an institution
+Subscribe and save
+Springer+
+from €37.37 /Month
+Starting from 10 chapters or articles per month
+Access and download chapters and articles from more than 300k books and 2,500 journals
+Cancel anytime
+View plans
+Buy Now
+Buy article PDF 39,95 €
+Price includes VAT (India)
+Instant access to the full article PDF.
+Institutional subscriptions
+Advertisement
+Search
+Search by keyword or author
+Search
+Navigation
+Find a journal
+Publish with us
+Track your research
+Footer Navigation
+Discover content
+Journals A-Z
+Books A-Z
+Subjects A-Z
+Publish with us
+Journal finder
+Publish your research
+Language editing
+Open access publishing
+Products and services
+Our products
+Librarians
+Societies
+Partners and advertisers
+Our brands
+Springer
+Nature Portfolio
+BMC
+Palgrave Macmillan
+Apress
+Discover
+Corporate Navigation
+Your privacy choices/Manage cookies
+Your US state privacy rights
+Accessibility statement
+Terms and conditions
+Privacy policy
+Help and support
+Legal notice
+Cancel contracts here
+103.70.202.12
+Not affiliated
+© 2026 Springer Nature

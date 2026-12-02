@@ -1,0 +1,662 @@
+{
+  "total_documents": 32,
+  "total_chunks": 640,
+  "unique_chunk_ids": 640,
+  "documents_with_chunks": 31,
+  "documents_skipped": 1,
+  "verified_academic_metadata_docs": 4,
+  "review_required_documents": 4,
+  "documents_audit": [
+    {
+      "document_id": "architecture_source_001",
+      "category": "architecture",
+      "source_url": "https://www.historyjournal.net/article/489/7-8-14-212.pdf",
+      "original_word_count": 5159,
+      "cleaned_word_count": 5041,
+      "retention_percentage": 97.71,
+      "chunk_count": 40,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "architecture_source_002",
+      "category": "architecture",
+      "source_url": "https://academicresearchlibrary.com/storage/pdf/59wfGHOA0Py0muUhSb53wJythJ3kdkxjlXMPP8sh.pdf",
+      "original_word_count": 280,
+      "cleaned_word_count": 280,
+      "retention_percentage": 100.0,
+      "chunk_count": 2,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "architecture_source_005",
+      "category": "architecture",
+      "source_url": "https://www.ijresm.com/Vol_1_2018/Vol1_Iss10_October18/IJRESM_V1_I10_111.pdf",
+      "original_word_count": 3183,
+      "cleaned_word_count": 3071,
+      "retention_percentage": 96.48,
+      "chunk_count": 21,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "architecture_source_006",
+      "category": "architecture",
+      "source_url": "https://www.vaia.com/en-us/explanations/architecture/architectural-history/temple-architecture/",
+      "original_word_count": 3423,
+      "cleaned_word_count": 3423,
+      "retention_percentage": 100.0,
+      "chunk_count": 25,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "architecture_source_008",
+      "category": "architecture",
+      "source_url": "https://hinduvigyan.com/ancient-temple-construction-techniques/",
+      "original_word_count": 1398,
+      "cleaned_word_count": 1398,
+      "retention_percentage": 100.0,
+      "chunk_count": 10,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "astronomy_source_001",
+      "category": "astronomy",
+      "source_url": "https://en.wikipedia.org/wiki/Aryabhata",
+      "original_word_count": 4773,
+      "cleaned_word_count": 3048,
+      "retention_percentage": 63.86,
+      "chunk_count": 24,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "review_required",
+      "review_reasons": [
+        "significant_content_truncation (retention: 63.86%)"
+      ]
+    },
+    {
+      "document_id": "astronomy_source_002",
+      "category": "astronomy",
+      "source_url": "https://en.wikipedia.org/wiki/Surya_Siddhanta",
+      "original_word_count": 4805,
+      "cleaned_word_count": 4805,
+      "retention_percentage": 100.0,
+      "chunk_count": 38,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "astronomy_source_004",
+      "category": "astronomy",
+      "source_url": "https://www.ijfmr.com/papers/2024/3/24020.pdf",
+      "original_word_count": 2952,
+      "cleaned_word_count": 2653,
+      "retention_percentage": 89.87,
+      "chunk_count": 19,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "astronomy_source_005",
+      "category": "astronomy",
+      "source_url": "https://edisla.in/blogs/guide/astronomy-in-ancient-india-aryabhata-varahamihira-brahmagupta-and-the-origins-of-indian-sky-observation",
+      "original_word_count": 4186,
+      "cleaned_word_count": 4186,
+      "retention_percentage": 100.0,
+      "chunk_count": 31,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "astronomy_source_006",
+      "category": "astronomy",
+      "source_url": "https://www.hamiltonrasc.ca/ancient-astronomy-india/",
+      "original_word_count": 754,
+      "cleaned_word_count": 754,
+      "retention_percentage": 100.0,
+      "chunk_count": 5,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "ayurveda_source_001",
+      "category": "ayurveda",
+      "source_url": "https://samhita.ayurvedbharati.org/",
+      "original_word_count": 267,
+      "cleaned_word_count": 267,
+      "retention_percentage": 100.0,
+      "chunk_count": 2,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "ayurveda_source_002",
+      "category": "ayurveda",
+      "source_url": "https://en.wikipedia.org/wiki/Charaka_Samhita",
+      "original_word_count": 5355,
+      "cleaned_word_count": 5355,
+      "retention_percentage": 100.0,
+      "chunk_count": 45,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "ayurveda_source_003",
+      "category": "ayurveda",
+      "source_url": "https://en.wikipedia.org/wiki/Sushruta_Samhita",
+      "original_word_count": 5071,
+      "cleaned_word_count": 5071,
+      "retention_percentage": 100.0,
+      "chunk_count": 36,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "ayurveda_source_004",
+      "category": "ayurveda",
+      "source_url": "https://en.wikipedia.org/wiki/Kashyapa_Samhita",
+      "original_word_count": 367,
+      "cleaned_word_count": 367,
+      "retention_percentage": 100.0,
+      "chunk_count": 3,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "ayurveda_source_005",
+      "category": "ayurveda",
+      "source_url": "https://artofvedas.com/pages/classical-ayurvedic-texts-introduction",
+      "original_word_count": 693,
+      "cleaned_word_count": 693,
+      "retention_percentage": 100.0,
+      "chunk_count": 5,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "ayurveda_source_006",
+      "category": "ayurveda",
+      "source_url": "https://ayurveda.com/blog/the-ancient-ayurvedic-writings/",
+      "original_word_count": 1349,
+      "cleaned_word_count": 1349,
+      "retention_percentage": 100.0,
+      "chunk_count": 10,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "ayurveda_source_007",
+      "category": "ayurveda",
+      "source_url": "https://sdlindia.com/ancient-ayurvedic-texts/",
+      "original_word_count": 4,
+      "cleaned_word_count": 4,
+      "retention_percentage": 100.0,
+      "chunk_count": 0,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "review_required",
+      "review_reasons": [
+        "document_below_minimum_word_count (less than 50 words)"
+      ]
+    },
+    {
+      "document_id": "ayurveda_source_008",
+      "category": "ayurveda",
+      "source_url": "https://ayurvedaassociationbc.ca/resources-classical-texts.html",
+      "original_word_count": 144,
+      "cleaned_word_count": 144,
+      "retention_percentage": 100.0,
+      "chunk_count": 1,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "ayurveda_source_009",
+      "category": "ayurveda",
+      "source_url": "https://www.iafaforallergy.com/dravya-herbs-part-a/lavanga-syzygium-aromaticum-caryophyllus-aromaticus/",
+      "original_word_count": 8531,
+      "cleaned_word_count": 8252,
+      "retention_percentage": 96.73,
+      "chunk_count": 61,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "ayurveda_source_010",
+      "category": "ayurveda",
+      "source_url": "https://www.sdach.ac.in/about-dravyaguna-vigyan/dravyaguna-vigyan-blogs/lavanga/",
+      "original_word_count": 687,
+      "cleaned_word_count": 687,
+      "retention_percentage": 100.0,
+      "chunk_count": 5,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "governance_source_001",
+      "category": "governance",
+      "source_url": "https://pubadmin.institute/administrative-thinkers/arthashastra-ancient-india-governance-economics",
+      "original_word_count": 2350,
+      "cleaned_word_count": 2350,
+      "retention_percentage": 100.0,
+      "chunk_count": 17,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "governance_source_003",
+      "category": "governance",
+      "source_url": "https://www.shodhpatra.org/kautilyas-contributions-to-political-philosophy-economics-and-governance-of-ancient-indian-knowledge-system/",
+      "original_word_count": 2539,
+      "cleaned_word_count": 2290,
+      "retention_percentage": 90.19,
+      "chunk_count": 16,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "governance_source_004",
+      "category": "governance",
+      "source_url": "https://www.ijcrt.org/papers/IJCRT2509704.pdf",
+      "original_word_count": 4961,
+      "cleaned_word_count": 4682,
+      "retention_percentage": 94.38,
+      "chunk_count": 34,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "governance_source_006",
+      "category": "governance",
+      "source_url": "https://itihaas.ai/en/creativeWorks/arthashastra",
+      "original_word_count": 3294,
+      "cleaned_word_count": 3294,
+      "retention_percentage": 100.0,
+      "chunk_count": 23,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "metallurgy_source_001",
+      "category": "metallurgy",
+      "source_url": "https://link.springer.com/article/10.1007/s12520-026-02446-0",
+      "original_word_count": 5538,
+      "cleaned_word_count": 513,
+      "retention_percentage": 9.26,
+      "chunk_count": 5,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [
+        "advertisement",
+        "subscribe"
+      ],
+      "bibliography_contamination": [],
+      "review_status": "review_required",
+      "review_reasons": [
+        "incomplete_source_abstract_only (publisher paywall on full text)"
+      ]
+    },
+    {
+      "document_id": "metallurgy_source_003",
+      "category": "metallurgy",
+      "source_url": "https://www.ispatguru.com/iron-and-steel-industry-in-ancient-india/",
+      "original_word_count": 2921,
+      "cleaned_word_count": 2921,
+      "retention_percentage": 100.0,
+      "chunk_count": 20,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "metallurgy_source_005",
+      "category": "metallurgy",
+      "source_url": "https://os.pennds.org/archaeobib_filestore/pdf_articles/bookchapters/2015_Balasubramaniametal.pdf",
+      "original_word_count": 5250,
+      "cleaned_word_count": 3240,
+      "retention_percentage": 61.71,
+      "chunk_count": 23,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "review_required",
+      "review_reasons": [
+        "significant_content_truncation (retention: 61.71%)"
+      ]
+    },
+    {
+      "document_id": "metallurgy_source_006",
+      "category": "metallurgy",
+      "source_url": "https://curriculture.in/blogs-metallurgy-in-ancient-india/",
+      "original_word_count": 815,
+      "cleaned_word_count": 815,
+      "retention_percentage": 100.0,
+      "chunk_count": 6,
+      "missing_metadata": [
+        "title",
+        "authors",
+        "publication"
+      ],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": [
+        "unverified_bibliographic_metadata: title, authors, publication"
+      ]
+    },
+    {
+      "document_id": "vedic_math_source_001",
+      "category": "vedic_math",
+      "source_url": "https://www.ias.ac.in/public/Volumes/reso/007/04/0004-0019.pdf",
+      "original_word_count": 5927,
+      "cleaned_word_count": 5927,
+      "retention_percentage": 100.0,
+      "chunk_count": 45,
+      "missing_metadata": [],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": []
+    },
+    {
+      "document_id": "vedic_math_source_003",
+      "category": "vedic_math",
+      "source_url": "https://www.jetir.org/papers/JETIR2405G60.pdf",
+      "original_word_count": 1980,
+      "cleaned_word_count": 1822,
+      "retention_percentage": 92.02,
+      "chunk_count": 13,
+      "missing_metadata": [],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": []
+    },
+    {
+      "document_id": "vedic_math_source_004",
+      "category": "vedic_math",
+      "source_url": "https://www.ijsr.net/getabstract.php?paperid=SR25711155339",
+      "original_word_count": 160,
+      "cleaned_word_count": 160,
+      "retention_percentage": 100.0,
+      "chunk_count": 1,
+      "missing_metadata": [],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": []
+    },
+    {
+      "document_id": "vedic_math_source_005",
+      "category": "vedic_math",
+      "source_url": "https://www.mathsjournal.com/pdf/2024/vol9issue2/PartB/9-2-9-505.pdf",
+      "original_word_count": 8232,
+      "cleaned_word_count": 7745,
+      "retention_percentage": 94.08,
+      "chunk_count": 54,
+      "missing_metadata": [],
+      "duplicate_chunks": 0,
+      "suspected_boilerplate": [],
+      "bibliography_contamination": [],
+      "review_status": "valid",
+      "review_reasons": []
+    }
+  ]
+}

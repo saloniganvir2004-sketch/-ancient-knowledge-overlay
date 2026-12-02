@@ -1,0 +1,325 @@
+{
+  "input_file": "/Users/saloniganvir/Desktop/ancient-knowledge-extension/dataset-pipeline/output/cleaned_dataset_v2.json",
+  "output_file": "/Users/saloniganvir/Desktop/ancient-knowledge-extension/dataset-pipeline/output/structured_dataset_v2.json",
+  "documents_processed": 32,
+  "unique_ids": 32,
+  "titles_present": 30,
+  "inferred_titles": 30,
+  "original_titles_preserved": 0,
+  "authors_detected": 22,
+  "publication_metadata_detected": 21,
+  "abstracts_found": 7,
+  "keywords_found": 2,
+  "conclusions_found": 6,
+  "references_found": 11,
+  "review_required": 32,
+  "review_items": [
+    {
+      "id": "architecture_source_001",
+      "title": "IJH 2025; 7(8): 28-34",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification"
+      ]
+    },
+    {
+      "id": "architecture_source_002",
+      "title": "International Conference on 2025",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "architecture_source_005",
+      "title": "are standing with an unmatched beauty and grandeur in the wake",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification"
+      ]
+    },
+    {
+      "id": "architecture_source_006",
+      "title": "Get to know Lily",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "architecture_source_008",
+      "title": "What Makes Ancient Indian Temple Construction So Unique?",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "authors_not_detected",
+        "publication_metadata_not_detected",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "astronomy_source_001",
+      "title": "| Āryabhaṭa | |",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "astronomy_source_002",
+      "title": "| Astronomical calculations: Estimated time per sidereal revolution[5]: 26–27 | | | |",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "astronomy_source_004",
+      "title": "Aryabhata’s Enduring Contributions to",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "authors_not_detected"
+      ]
+    },
+    {
+      "id": "astronomy_source_005",
+      "title": "Astronomy in ancient India — Aryabhata, Varahamihira, Brahmagupta and the origins of Indian sky observation",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "publication_metadata_not_detected",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "astronomy_source_006",
+      "title": "A Tradition of Celestial Observation",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "authors_not_detected",
+        "publication_metadata_not_detected",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "ayurveda_source_001",
+      "title": "eSamhita by Ayurved Bharati",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "authors_not_detected",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "ayurveda_source_002",
+      "title": "| Charaka Samhita | |",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "ayurveda_source_003",
+      "title": "| Part of a series on |",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "ayurveda_source_004",
+      "title": "Kashyap Samhitā (Devanagari कश्यप संहिता, also Kashyapa, Kasyap, Kasyapa), also known as Vriddha Jivakiya Tantra, is a treatise on Ayurveda attributed to the sage Kashyapa.",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "ayurveda_source_005",
+      "title": "This article is part of our Ayurvedic Herbs: A Guide to Classical Plants guide series.",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "publication_metadata_not_detected",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "ayurveda_source_006",
+      "title": "- Charaka Samhita — PV Sharma Translator, Chaukhamba Orientalia, Varanasi, India, 1981, pp. ix-xxxii (I) 4 Volumes",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "ayurveda_source_007",
+      "title": null,
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "authors_not_detected",
+        "publication_metadata_not_detected",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "ayurveda_source_008",
+      "title": "Explore the foundational texts of Ayurveda, including comprehensive commentaries on Sushruta Samhita, Charaka Samhita, and other ancient scriptures that form the bedrock of Ayurvedic medicine.",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "authors_not_detected",
+        "publication_metadata_not_detected",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "ayurveda_source_009",
+      "title": "On This Page",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "publication_metadata_not_detected"
+      ]
+    },
+    {
+      "id": "ayurveda_source_010",
+      "title": "- National Conference On Care And Ayurvedic Management Of Chronic Spine Disorders",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "authors_not_detected",
+        "publication_metadata_not_detected"
+      ]
+    },
+    {
+      "id": "governance_source_001",
+      "title": "The man behind the text: Who was Kautilya?",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "governance_source_003",
+      "title": "Kautilya's Contributions to Political Philosophy, Economics, and Governance of Ancient Indian Knowledge System",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "governance_source_004",
+      "title": "Kautilya's Enduring Economic Philosophy and Its",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification"
+      ]
+    },
+    {
+      "id": "governance_source_006",
+      "title": null,
+      "title_status": "manual_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "authors_not_detected",
+        "publication_metadata_not_detected"
+      ]
+    },
+    {
+      "id": "metallurgy_source_001",
+      "title": "Ancient Indian metallurgy: Scientific insights from classical texts and archaeological evidence | Archaeological and Anthropological Sciences | Springer Nature Link",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "metallurgy_source_003",
+      "title": "Iron and Steel Industry in Ancient India",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "metallurgy_source_005",
+      "title": "1 Ramamurthy Balasubramaniam was Professor of Materials and Metallurgical Engineering at IIT Kanpur and a scholar of eminence.",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification"
+      ]
+    },
+    {
+      "id": "metallurgy_source_006",
+      "title": "Secret of The Iron Pillar : A Monument That Defies Time",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "authors_not_detected",
+        "publication_metadata_not_detected",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "vedic_math_source_001",
+      "title": "SERIES I ARTICLE",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "authors_not_detected",
+        "publication_metadata_not_detected",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "vedic_math_source_003",
+      "title": "Algorithmic Analysis of Vedic Mathematics",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "vedic_math_source_004",
+      "title": "Exploring the Contributions of Ancient Indian Mathematicians and the Foundations of Modern Mathematics",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification",
+        "main_content_missing"
+      ]
+    },
+    {
+      "id": "vedic_math_source_005",
+      "title": "Maths 2024; 9(2): 116-123",
+      "title_status": "inferred_review_required",
+      "reasons": [
+        "title_requires_verification"
+      ]
+    }
+  ],
+  "notes": [
+    "Original source files were not modified.",
+    "This is heuristic extraction; inferred metadata requires verification.",
+    "References are excluded from retrieval content.",
+    "Front matter is excluded from retrieval content.",
+    "Existing datasets and Qdrant collections were not modified."
+  ]
+}

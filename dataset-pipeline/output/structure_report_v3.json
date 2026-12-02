@@ -1,0 +1,316 @@
+{
+  "documents_processed": 32,
+  "unique_ids": 32,
+  "source_type_counts": {
+    "academic_paper": 12,
+    "web_article": 15,
+    "wikipedia": 5
+  },
+  "titles_detected": 26,
+  "authors_detected": 6,
+  "abstracts_detected": 7,
+  "keywords_detected": 8,
+  "conclusions_detected": 5,
+  "references_detected": 9,
+  "review_required": 32,
+  "review_items": [
+    {
+      "id": "architecture_source_001",
+      "source_type": "academic_paper",
+      "title": "IJH 2025; 7(8): 28-34",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "architecture_source_002",
+      "source_type": "academic_paper",
+      "title": "Pemmaraju Venkata Bharadwaj",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "architecture_source_005",
+      "source_type": "academic_paper",
+      "title": null,
+      "title_status": "not_detected",
+      "reasons": [
+        "title_not_detected",
+        "authors_not_detected"
+      ]
+    },
+    {
+      "id": "architecture_source_006",
+      "source_type": "web_article",
+      "title": "Get to know Lily",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "architecture_source_008",
+      "source_type": "web_article",
+      "title": "What Makes Ancient Indian Temple Construction So Unique?",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "astronomy_source_001",
+      "source_type": "wikipedia",
+      "title": null,
+      "title_status": "not_detected",
+      "reasons": [
+        "title_not_detected"
+      ]
+    },
+    {
+      "id": "astronomy_source_002",
+      "source_type": "wikipedia",
+      "title": null,
+      "title_status": "not_detected",
+      "reasons": [
+        "title_not_detected"
+      ]
+    },
+    {
+      "id": "astronomy_source_004",
+      "source_type": "academic_paper",
+      "title": "Astronomy in Ancient India: Unveiling the",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification",
+        "authors_not_detected"
+      ]
+    },
+    {
+      "id": "astronomy_source_005",
+      "source_type": "web_article",
+      "title": "Astronomy in ancient India — Aryabhata, Varahamihira, Brahmagupta and the origins of Indian sky observation",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "astronomy_source_006",
+      "source_type": "web_article",
+      "title": "A Tradition of Celestial Observation",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "ayurveda_source_001",
+      "source_type": "web_article",
+      "title": "eSamhita by Ayurved Bharati",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "ayurveda_source_002",
+      "source_type": "wikipedia",
+      "title": null,
+      "title_status": "not_detected",
+      "reasons": [
+        "title_not_detected"
+      ]
+    },
+    {
+      "id": "ayurveda_source_003",
+      "source_type": "wikipedia",
+      "title": "Ancient qualifications of a Nurse",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "ayurveda_source_004",
+      "source_type": "wikipedia",
+      "title": "The Kashyap Samhita contains 200 chapters.",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "ayurveda_source_005",
+      "source_type": "web_article",
+      "title": "This article is part of our Ayurvedic Herbs: A Guide to Classical Plants guide series.",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "ayurveda_source_006",
+      "source_type": "web_article",
+      "title": null,
+      "title_status": "not_detected",
+      "reasons": [
+        "title_not_detected"
+      ]
+    },
+    {
+      "id": "ayurveda_source_007",
+      "source_type": "web_article",
+      "title": "SDL India",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "ayurveda_source_008",
+      "source_type": "web_article",
+      "title": "The surgical compendium focusing on anatomy, surgery, and therapeutic procedures",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "ayurveda_source_009",
+      "source_type": "web_article",
+      "title": "On This Page",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "ayurveda_source_010",
+      "source_type": "web_article",
+      "title": "- National Conference On Care And Ayurvedic Management Of Chronic Spine Disorders",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "governance_source_001",
+      "source_type": "web_article",
+      "title": "The man behind the text: Who was Kautilya?",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "governance_source_003",
+      "source_type": "academic_paper",
+      "title": "December 16, 2024",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "governance_source_004",
+      "source_type": "academic_paper",
+      "title": "Kautilya's Enduring Economic Philosophy and Its",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "governance_source_006",
+      "source_type": "web_article",
+      "title": "Introduction",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "metallurgy_source_001",
+      "source_type": "academic_paper",
+      "title": null,
+      "title_status": "not_detected",
+      "reasons": [
+        "title_not_detected",
+        "authors_not_detected"
+      ]
+    },
+    {
+      "id": "metallurgy_source_003",
+      "source_type": "web_article",
+      "title": "Iron and Steel Industry in Ancient India",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "metallurgy_source_005",
+      "source_type": "academic_paper",
+      "title": "loss for History of Science in India. This paper is dedicated to his memory.",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification",
+        "authors_not_detected"
+      ]
+    },
+    {
+      "id": "metallurgy_source_006",
+      "source_type": "web_article",
+      "title": "Secret of The Iron Pillar : A Monument That Defies Time",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    },
+    {
+      "id": "vedic_math_source_001",
+      "source_type": "academic_paper",
+      "title": "Indian Statistical",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification",
+        "authors_not_detected",
+        "retrieval_content_empty"
+      ]
+    },
+    {
+      "id": "vedic_math_source_003",
+      "source_type": "academic_paper",
+      "title": "Algorithmic Analysis of Vedic Mathematics",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification",
+        "retrieval_content_empty"
+      ]
+    },
+    {
+      "id": "vedic_math_source_004",
+      "source_type": "academic_paper",
+      "title": "Exploring the Contributions of Ancient Indian Mathematicians and the Foundations of Modern Mathematics",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification",
+        "authors_not_detected",
+        "retrieval_content_empty"
+      ]
+    },
+    {
+      "id": "vedic_math_source_005",
+      "source_type": "academic_paper",
+      "title": "https://www.mathsjournal.com",
+      "title_status": "candidate_requires_verification",
+      "reasons": [
+        "title_requires_manual_verification"
+      ]
+    }
+  ],
+  "warning": "Heuristic metadata candidates require manual verification."
+}

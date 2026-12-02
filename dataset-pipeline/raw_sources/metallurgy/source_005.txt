@@ -1,0 +1,871 @@
+SOURCE_URL: https://os.pennds.org/archaeobib_filestore/pdf_articles/bookchapters/2015_Balasubramaniametal.pdf
+
+112
+1 Ramamurthy Balasubramaniam was Professor of Materials and Metallurgical Engineering at IIT Kanpur and a scholar of eminence.
+He expired on 9th December, 2009. He produced excellent work in the area of metallurgical research and is widely known as an
+expert in the field of archaeometallurgy, metallurgical history and corrosion science. He had a deep interest in the field of history
+of science in general which is reflected in his contribution to Indian wootz steel, corrosion study of famous Delhi Iron Pillar, study
+of Taj Mahal, a catalogue of cannon in India for the last several years. Prof. Balasubramaniam, an INSA Young Scientist Awardee
+(1993), was associated with many research programmes of History of Science of the Academy. His untimely death is indeed a great
+loss for History of Science in India. This paper is dedicated to his memory.
+Ancient Indian iron and steel and
+modern scientific insights
+Ramamurthy Balasubramaniam† 1
+Department of Materials and Metallurgical Engineering, Indian Institute of Technology Kanpur India
+Sharada Srinivasan
+National Institute of Advanced Studies, Bangalore, India
+sharasri@gmail.com
+&
+Srinivasa Ranganathan
+Department of Materials Engineering, Indian Institute of Science, Bangalore, India
+rangu2001@yahoo.com
+ABSTRACT The metallurgical heritage of India celebrates two ferrous objects- the Delhi Iron Pillar and wootz
+steel. Modern scientific analysis, using sophisticated tools, has shed further light on the evolution of the materials
+used to create these. In this paper the materials tetrahedron for the Delhi iron pillar and wootz steel is presented.
+The composition-microstructure and corrosion resistance relations will be discussed with emphasis on the role of
+phosphorus in the case of the Delhi Iron pillar. The processing –composition – properties will be described with
+emphasis on the ultra-high carbon, the effect of vanadium and phosphorus, the thermomechanical treatment and
+superplasticity for wootz steel.
+Introduction
+The iron and steel heritage of India is well documented
+and is celebrated through historical periods (Ranganathan
+1997; Bag 2007; Tripathi 2008). This heritage stretches
+over three millennia, from the beginning of the second
+millennium BCE and continuing to the beginning of the
+second millennium CE.
+There appears to be no report of meteoritic iron in
+India – usually the first encounter of mankind with iron.
+Bloomery iron production is traceable to 1200 BCE.
+The Adivasi traditional knowledge of iron making is a
+living tradition. This method resulted in the Delhi Iron
+Pillar in 400 CE. This famous pillar has won recognition
+as an ASM Historical Landmark in 2012.
+Surely the most spectacular achievement is the
+crucible steel from the Deccan datable to 300 BCE.
+Smith (1963) has recognized this among the four
+outstanding metallurgical achievements in antiquity.
+TMS of USA ranked it seventh among the 50 greatest
+materials moments in history.
+The last few decades have seen the use of materials
+characterization to understand archaeological artefacts.
+As Cyril Stanley Smith (1965) showed a long time ago,
+the memory of an artifact resides in its microstructure. It
+is possible to piece together evidence that the iron was
+
+ANCIENT INDIAN IRON AND STEEL AND MODERN SCIENTIFIC INSIGHTS
+113
+made by smelting iron ore rich in phosphorus and even
+converse with the Agarias who made the iron and the
+tribal artisans, who forge welded the blooms. As was
+observed by Hadfield (1962), this mighty monument -
+probably made by the tribals of India for their emperor
+in the 5th century CE - was beyond the capabilities of
+European iron masters till the end of the eighteenth
+century. Some of the new knowledge insights gained
+on the iron pillar and wootz steel are described in the
+following sections with examples drawn from the
+researches of the authors.
+Archaeometallurgy, pioneered by Smith (1965), has
+grown beyond his original vision of the microstructure
+of metallic objects and treating it as a piece of frozen
+history. Nondestructive testing has been expanded
+further by three dimensional computer tomography.
+Extraordinary developments in experimental techniques
+have enhanced our capabilities in exploring composition,
+structure, microstructure and texture (Durand-Charre
+2004). A recent book by Durand-Charre (2014) deals
+with the process involved in the forging of the Damascus
+swords from ultra-high carbon steel.
+This
+paper
+brings
+together
+the
+scientific
+investigations by the authors on the Delhi Iron Pillar and
+wootz steel. It shows that even when historical accounts
+are not available, the examination of composition and
+microstructure can provide insights into historical
+developments. A comparison between the two categories
+of ferrous materials is also a theme of the paper.
+The Delhi Iron Pillar
+History: A Tale of Two Pillars
+Historical records about the Iron Pillar are generally
+meagre (Singh 2006). Often the Delhi iron pillar has
+been mistakenly called the Ashokan pillar. Figure 1
+shows one of the Ashokan pillars. It is interesting to trace
+the transitions in empires, materials, manufacturing,
+epigraphy, religion and locations. The Mauryan emperor
+Ashoka (third century BCE) erected sandstone pillars
+across India to propagate Buddhism. The solid shaft of
+polished sandstone rises 32 feet in the air. It weighs
+about 50 tons, making its erection a remarkable feat
+of engineering. The stones were quarried in Chunnar
+near Varanasi. The pillars drew their inspiration from
+Persian, Greek and Egyptian monumental objects, and
+the capital on top of the column had a lion motif. The
+Buddhist edicts were written in Mauryan Brahmi. Often
+the pillars were later moved around. The most famous
+among them is at Sarnath. For centuries, Ashoka was
+a shadowy king. James Princep (1837) deciphered an
+inscription in Brahmi script referring to a king called
+Devanama Piyadasi (beloved of the gods). In many
+ways the Mauryan pillar was the inspiration behind the
+Gupta pillar.
+Figure 1 Ashokan Stone Pillar
+Epigraphy
+Figure 2 Delhi Iron Pillar (Balasubramaniam 2002)
+Figure 2 shows the Delhi Iron Pillar. On its shaft there
+is a well preserved inscription in Sanskrit as a panegyric
+
+RAMAMURTHY BALASUBRAMANIAM, SHARADA SRINIVASAN AND SRINIVASA RANGANATHAN
+114
+(Figure 3). The text allows the identification of the origin
+of the pillar, as it states that the pillar had been erected as
+a flagpost by Chandra, now identified as Chandragupta
+II Vikramaditya (c. 400 CE). The pillar originally faced
+a temple dedicated to Lord Vishnu. Balasubramaniam
+(2000) used numismatic, archaeological and literary
+evidence to arrive at this conclusion.
+Figure 3 Well preserved Sanskrit inscription in Gupta Brahmi on
+the pillar (Balasubramaniam 2002)
+Manufacturing Technology
+The iron pillar weighs around 7000 kilograms. The iron
+was produced by solid state reduction in furnaces that
+may have been capable of producing 40 kg per heat.
+This would imply that at least 200 furnaces may have
+operated simultaneously. The iron thus produced was
+hot forged. The question of how such a massive pillar
+was actually forged needs to be addressed, as there
+are differing opinions on this. Anantharaman (1997)
+has argued that it was forged vertically by patiently
+piling up pancake after pancake of bloomery iron, and
+wrought by hammering them, while Balasubramaniam
+(2002) suggested that it was forged by propping it up in
+horizontal position.
+Composition and Microstructure
+Several analyses of the composition of the iron have
+been carried out (for example Hadfield 1912). They
+are in broad agreement, indicating very low carbon
+and almost pure iron. A notable feature was the high
+phosphorus content. Thus this artifact can be understood
+as wrought iron.
+A recent study by Raj et al. (2005) using in situ
+metallography on various parts of the Delhi iron
+pillar indicated a heterogeneous structure. This could
+be expected due to the forging of a ferrous cake
+showing microstruvtures more clearly associated with
+a forged structure. Curiously however, the top of the
+pillar’s ornamental capital and platform displayed
+characteristics approaching Widmanstätten structures,
+suggesting faster cooling rates and even some dendritic
+distribution akin to cast steel. Figure 4 shows the
+microstructure from the middle portion of the iron
+pillar undertaken by Raj et al. (2005).
+Figure 4 Microstructural analysis of the Pillar (Courtesy Baldev Raj)
+
+ANCIENT INDIAN IRON AND STEEL AND MODERN SCIENTIFIC INSIGHTS
+115
+Horizontal versus Vertical Mode of Inscribing
+For most ancient materials a study of the composition
+and microstructure allows the description of the process
+by which the artifact was made. Balasubramaniam
+(2002) investigated the methodology by which the
+Delhi pillar was erected, and he went further to explore
+how the inscriptions were inscribed (Balasubramaniam
+and
+Ranganathan
+2007,
+unpublished
+research;
+Balasubramaniam and Prabhakar 2007).
+There have been two views as to whether the
+inscription was put up on the pillar before the erection of
+the pillar or after its erection. Therefore it is important
+to find out whether the characters were incised on the
+surface with the pillar in horizontal or vertical position.
+The term “inscribe” has been used to describe the process
+by which the characters were engraved on the surface.
+This term also needs qualification. In the strict engineering
+sense, inscribing implies an operation of removing metal
+from the surface and producing the depression, thereby
+creating the characters of the inscription.
+Careful observation of the characters allowed the
+identification of several locations where the die strike
+has been struck on the bottom of the characters, so that
+more material was removed from the lower part of the
+character. This would provide the first clue that the
+characters were placed on the pillar with the pillar in
+vertical position. There are several chips seen on the
+pillar at the location of the inscription, and these chips
+are such that the material appears to have been removed
+from the top to the bottom, thereby indicating that the
+die was misplaced so that the material was removed
+from the surface. This seems to indicate that the die
+used for placing the die mark on the surface was held
+perpendicular to the surface when the pillar was in
+vertical position, and the chips were broken from the
+bottom of the characters. Therefore, this provides the
+first clue that the pillar must have been already erect
+when the inscription was die struck.
+Corrosion resistance
+Several investigators have attempted to explain the
+rustless nature of the iron employed for the pillar. Notable
+efforts were by Hadfield, the National Metallurgical
+Laboratory, Jamshedpur (Ghosh 1963), Indira Gandhi
+Centre for Atomic Research (Kamchi Mudali and Raj
+2009) and the Indian Institute of Technology, Kanpur
+(Balasubramaniam 2002).
+The resistance of the Delhi Iron Pillar to corrosion
+during the 1,600 years or so of its existence is ascribed
+to the combined influence of a number of normal,
+favourable factors. Among these the hot climate and
+the freedom from atmospheric pollution have been
+held responsible for its corrosion resistance. Secondly,
+its resistance to rust can be ascribed a progressively
+decreasing rate of attack due to the building up of a
+protective layer of oxide and scale during the early years
+of exposure.
+From his studies related to rust characterization,
+Balasubramaniam (2000) postulated that the corrosion
+resistance was partly due to the higher phosphorus
+content and the formation of a protective passive film on
+the surface (Figure 5) He also discussed the formation of
+an amorphous oxyhydroxide layer next to the metal-rust
+surface of the phosphoric iron. Whether the phosphoric
+nature of the composition of the pillar was an intentional
+or an intrinsic aspect, linked to the nature of the iron
+smelting technology practiced at the time, remains an area
+for further investigation.
+Figure 5 Schematic of the rust structure formed on the Delhi Iron pillar (Balasubramaniam 2002)
+
+RAMAMURTHY BALASUBRAMANIAM, SHARADA SRINIVASAN AND SRINIVASA RANGANATHAN
+116
+Indian Wootz Steel
+History
+The term wootz derives from the word for steel ukku,
+which harks back to Tamil Sangam classics of the
+Christian era (Srinivasan 1994). There have been
+numerous European travelers accounts on the making of
+steel by crucible processes in southern India from about
+the 17th century onwards (Bronson 1986, Srinivasan and
+Ranganathan 2014).
+One of the marked features from the study of both
+phosphoric iron and of crucibles used in the making of
+‘wootz’ is the remarkable uniformity in characteristics
+over different geographic and chronological contexts.
+For example, in Andhra Deccani wootz crucibles, XRD
+and scanning electron microscopy indicated similar
+features such as relics composed of silica, coked rice
+husks and elastic carbon fibers, originated from the rice
+husk fibres. and presence of crystalline mullite ( Lowe
+et al. 1990).
+Studies by scientists of the 19th century and later
+helped to establish that wootz was a steel of a high
+carbon content of up to 1 to 1.5%. Finds of higher
+carbon steels have been documented from various
+sites in Tamil Nadu, Karnataka and Kerala going back
+to the Iron age and early historic periods (Srinivasan
+2007, 2013). Jaikishan (2009) extensively documented
+surface sites in Northern Telangana in which wootz
+steel was produced. Subsequently, Srinivasan and
+Ranganathan have undertaken major surveys in the
+region, in collaboration under the NIAS –Exeter project
+(Juleff et al., 2011).
+Microstructure
+The composition of 1.5 per cent carbon in steel is
+classified as hypereutectoid steel. The microstructure
+consists of proeutectoid cementite and pearlite. Several
+investigators such as Verhoeven (2007) have noted
+the banded structure as an essential part leading to
+the Damask pattern. This is due to lines of carbides
+in spheroidal form, and must be arising from high
+temperature forging, leading to the dissolution of
+carbides and their appearance at lower temperature
+aging. Verhoeven (2007) pointed out the extraordinary
+role of an alloying element like vanadium. This results
+in microsegregation during solidification leading to the
+band. Replication of the making of wootz have been
+carried out by Verhoeven (2007) as well as Wadsworth
+(2007). The studies on superplasticity of the two phase
+microstructures have been particularly instructive.
+As the composition corresponds to hypereutectoid
+steel, the microstructure consists of grain boundary
+cementite
+enveloping
+pearlite
+colonies.
+Recent
+metallographic
+examinations
+involving
+three
+dimensional characterization have proved that each
+pearlite colony consists of a ferrite crystal and a
+cementite crystal wrapped around each other. Such
+a structure represents high surface energy, On
+thermomechanical treatment it will be broken into
+spheroids of cementite in a matrix of ferrite, conferring
+as high strength to the material (Bhattacharya et al.
+1992). While this is normal, the distinctive feature of
+the Damascus sword is the beautiful pattern, that has
+been attributed to micro-segregation of vanadium in
+the solidifying steel (Verhoeven 2007). Srinivasan and
+Ranganathan (2014) have termed vanadium as “magic
+dust”. The superplastic properties of ultra-high carbon
+steel established by Sherby and Wadsworth (1990)
+could have contributed to the forgability of wootz at
+high temperatures.
+Recent work (Barnett et al, 2009a) highlighted the
+role of phosphorus in wootz steel as well. The influence
+of bands rich in phosphorus on the microstructure
+of hypereutectoid phosphorus-rich bands are seen to
+correspond to regions of internal cracking, carbon
+depletion, and enhanced frequency of spheroidized
+cementite in place of pearlite.
+Figure 6 SEM analysis shows structure of eutectoid pearlite
+surrounded by a network of cementite (Dixit et al. 2014)
+To get an idea of the kind of locally found finished
+metal artifacts, a knife typically used by the community
+of toddy tappers in the Telengana region, in the tapping
+of toddy from the palmyra palm tree, was investigated
+using metallographic and microscopic study (Srinivasan
+et al, 2011). Scanning electron microscopy (SEM) was
+undertaken on a polished cross-section of the blunt edge
+of the knife as seen in Figure 6. This is a back-scattered
+electron image which gives an idea of the different phases
+or constituents in the metal, since the higher atomic weight
+constituents show up brighter on the micrograph. The
+
+ANCIENT INDIAN IRON AND STEEL AND MODERN SCIENTIFIC INSIGHTS
+117
+structure is clearly one of a high-carbon steel showing a
+network of cementite around hexagonal grains containing
+a matrix of lamellar pearlite.
+Analyses were also undertaken using Electron
+Probe Micro-analysis (EPMA-WDS) on some of the
+slags and crucibles collected from the Telengana region
+with the cooperation of Jens Andersen at the Camborne
+School of Mines, University of Exeter. It was possible
+to separately analyse the glassy constituents and
+metallic remnants by using a programme of separate
+standards and calibrations for each, one for oxides
+and the other for metals, and each measuring about 17
+constituents including major, minor and traces. From
+these preliminary investigations, one trend that is worth
+mentioning is the growing evidence for the fairly well
+entrenched pre-industrial use of more efficient high
+temperature processes, as seen from the finds of very
+‘efficient’ slags and crucibles with very little metallic
+content left behind in them, and the evidence of very
+tiny globular ‘prills’ of ferrous metal remnants with a
+diameter of less than 10 microns (Srinivasan et al. 2011).
+One of the specimens of an iron bloom from Telengana
+(TS-7) was found to contain about 1% phosphorus
+(Figure 7).
+Figure 7 EPMA-WDS elemental dot map on specimen of
+ferrous bloom from Telengana (TS-7) found to contain about
+1% phosphorus with elemental dot map indicating phosphorus
+enriched regions (Srinivasan et al., 2011)
+Texture studies
+Crystallographic texture, which is essentially the
+orientation distribution of crystallites in the polycrystalline
+materials, is known to be a good indicator of the
+processing history of the material. A specific arrangement
+of crystallites can differentiate between a cast and a
+forged product. The representation of crystallographic
+texture involves the description of crystal orientations
+in the bulk specimen frame of reference through pole
+figures. EBSD offers a more detailed investigation of
+the microstructure including the information on the
+orientation of individual grains, and it is accomplished
+through electron backscattered diffraction (EBSD).
+Barnett et al. (2009b) used EBSD to analyse the
+nature of carbides ptrsent in an ancient wootz steel
+blade. Bulky carbides, pro-eutectoid carbide along the
+prior austenite grain boundaries and fine spheroidized
+carbides were detected.
+Dixit et al. (2014) reported detailed texture studies
+on a wootz toddy tapper blade. The pole figures were
+determined by X-ray diffraction technique. The texture,
+as revealed by the (110) and (200) pole figures indicated
+that the as-cast texture was not destroyed completely
+due to forging. The volume fractions of the <100>,
+<110> and <111> fibers were determined to be 7.09,
+7.53 and 6.32 respectively. This generally indicates
+some retention of as-cast texture plus the development
+of deformation texture.
+Figure 8 EBSD micrograph for ferrite. The colour associated
+with each grain indicates its orientation according to the colour
+key shown with the unit triangle (Dixit et al.,2014).
+Materials Tetrahedron
+The investigations on wootz steel in 19th century Europe
+led to the foundation of the central paradigm of modern
+materials science. It is based on the recognition that the
+processing of a material leads to a microstructure with a
+definite combination of properties. This set of properties
+defines the performance of the material. Chaudhari and
+Flemings (1989) brilliantly captured this in the form of
+a tetrahedron. It applies equally well to metals ceramics,
+polymers and composites. Our work has shown that this
+can be extended to materials from antiquity.
+Figure 9 shows the materials tetrahedron for
+wrought iron. It draws attention to the method of
+production of wrought iron and the manufacturing
+methods. It points to the corrosion resistance and the
+special role of phosphorus.
+
+RAMAMURTHY BALASUBRAMANIAM, SHARADA SRINIVASAN AND SRINIVASA RANGANATHAN
+118
+Figure 9 Materials tetrahedron for wrought iron with Delhi Iron
+Pillar as the product
+Figure 10 shows the materials tetrahedron for
+wootz steel: individual vertices represent processing,
+structure, properties, performance and modeling. The
+facets of the Buchanan furnace, the iron-carbon diagram,
+the microstructure of the dendrites in the as –cast state
+and spheroidised cementite in the forged material, the
+superplastic elongation and the Damascene marks are
+displayed with emphasis on the interconnections among
+them (Srinivasan and Ranganathan (2014).
+Figure 10 Materials tetrahedron for ultra-high carbon steel with
+Damascus swords as the product
+Acknowledgements
+Sharada Srinivasan and Srinivasa Ranganathan thank
+Baldev Raj, S. Jaikishan, Satyam Suwas, Vibha Tripathi,
+O.N. Mohanty, R.V. Krishnan and Vinay Kunnathully
+for stimulating discussions in the preparation of the
+paper.
+References
+Anantharaman, T. R, 1997, The Rustless Wonder- A Study of
+the Iron Pillar at Delh, Vigyan Prasar; New Delhi.
+Bag, A. K, 2007, Thematic issue-history of characteristics of
+wootz steel in India and Abroad. Indian Journal of History
+of Science, volume 42, no. 3 and 4.
+Balasubramaniam, R., 2000, Identity of Chandra and
+Vishnupadagiri of the Delhi Iron pillar Inscriptions:
+Numismatic, archaeological and literary evidence,
+Bulletin of the Metals Museum, 32, 42-64.
+Balasubramaniam, R., 2000, On the corrosion resistance of
+the Delhi iron pillar, Corrosion Science, 42, 2103-2129.
+Balasubramaniam, R., 2002, Delhi Iron Pillar - New Insights,
+Indian Institute of Advanced Studies, Shimla and Aryan
+Books International, New Delhi.
+Balasubramaniam, R. and Prabhakar, V. N., 2007, On the
+technical analysis of characters of the oldest Delhi Iron
+Pillar inscription, Current Science, 92, 1709.
+Barnett, M. R., Balasubramaniam, R., Kumar, V, and MacRae,
+C., 2009a, Correlation between Microstructure and
+Phosphorus segregation in a Hypereutectoid Wootz Steel,
+Journal of Materials Science, 44,2192- 2197.
+Barnett, M. R., Sullivan, A. and Balasubramaniam R.,
+2009b, Electron backscattering diffraction analysis of an
+ancient wootz steel blade from central India. Materials
+Characterization, 60, 252-260.
+Bhattacharya, J., Ghosh, B. N., Chaudhuri, S.K., Chakraborty,
+S., De, P.K., Mohanty, O.N., 1992, Structure property
+correlation in thermomechanically processed Ultra High
+Carbon Steel, Scandinavian Journal of Metallurgy, 21,
+279-283.
+Bronson, B., 1986, The making and selling of wootz, a
+crucible steel of India, Archaeomaterials, 1, 13-51.
+Chaudhari P. and Flemings, M.C., 1989, Materials Science and
+Engineering in the l990’s: Maintaining Competitiveness in
+the Age of Materials, National Academy Press, National
+Academy of Sciences, Washington DC.
+Dixit, B., Suwas, S., Srinivasan, S., Jaikishan, S. and
+Ranganathan, S., 2014, Microstructural analysis of a
+wootz steel blade form southern India, Proceedings of the
+8th Conference of the Beginning of the Use of Metals and
+Alloys (BUMA VIII) Kazuhiro Nagata, Eiji Izawa and Eiji,
+Yamasue eds., 264-271.
+Durand-Charre, M., 2004, Microstructure of steels and cast
+irons, Springer.
+Durand-Charre, M., 2014, Damascus and Pattern-welded
+Steels - Forging blades since the iron age, EDP Sciences,
+France.
+Ghosh, M. K.,1963, The Delhi Iron Pillar and its iron, NML
+Technical Journal, 5 (1). pp. 31-45.
+Hadfield, R., 1912, Sinhalese iron and steel of ancient origin,
+Journal of the Iron and Steel Institute, 85,1 34-174.
+
+ANCIENT INDIAN IRON AND STEEL AND MODERN SCIENTIFIC INSIGHTS
+119
+Jaikishan, S., 2009, Iron and wootz steel industry in northern
+Telangana;A historical perspective, Telangana Jagriti.
+Juleff, G., Srinivasan, S. and Ranganathan, S., 2011,
+Telengana Field Survey: post-survey analysis of field data,
+Pioneering metallurgy: origins of iron and steel making in
+the southern Indian subcontinent. Telengana Field Survey,
+Interim Report 2011, National Institute of Advanced
+Studies and University of Exeter, pp. 24-29.
+Kamachi Mudali, U., and Baldev Raj, 2009, In-situ corrosion
+investigations on Delhi Iron Pillar, Transactions of the
+Indian Institute of Metals,62 (1),25-33
+Lowe, T., Nima M., and Thomas G., 1990, A Historical Mullite
+Fiber Reinforced Ceramic Composite: Characterization of
+the ‘Wootz’ Crucible Refractory. MRS Proceedings, 185,
+627.
+Princep, J., 1834, Inscriptions on the Delhi Iron Pillar, Journal of
+the Asiatic Society of Bengal, 3, 494-495.
+Raj, B., Kalyanasundaram, P., Jayakumar, T., Babu Rao, C.,
+Venkataraman, B., Kamachi Mudali, U., Joseph, A., Anish
+K., Rajkumar, K. V., 2005, Nondestructive evaluation of
+the Delhi iron pillar. Current Science, 88, 1948-1956.
+Ranganathan, S. (ed.), 1997, Iron and Steel Heritage of India,
+Tata Steel and Indian Institute of Metals, Kolkata.
+Sherby, O. and Wadsworth, J., 1990, Observations on historical
+and contemporary developments in superplasticity,’ In:
+M. J Mayo, M. Kobayashi and J. Wadsworth (eds.),
+Superplasticity in Metals, Ceramics and Intermetallics,
+Materials Research Society Symposium Proceedings, Vol.
+196, Pittsburgh: Materials Research Society, 1990, pp. 3-15.
+Singh, U.(ed.), 2006, Delhi Ancient History, Social Science
+Press, New Delhi.
+Smith, C. S., 1963, Four Outstanding researches in
+Metallurgical History, ASTM, Philadelphia, 17-23.
+Smith, C. S, 1965, A History of Metallography, the development
+of ideas on the structure of metals before 1890, University
+of Chicago Press, Chicago.
+Srinivasan, S., 1994, Wootz crucible steel: A newly
+discovered production site in South India, Papers from
+the Institute of Archaeology, 5, University College London,
+London, 49-61’
+Srinivasan, S. 2007, On higher carbon and crucible steels
+in southern India: further insights from Mel-siruvalur,
+megalithic Kodumanal and early historic Pattinam, Indian
+Journal of History of Science, 42.4, 673-695.
+Srinivasan, S. 2013, Indian iron and steel, with special
+reference to southern India, In World of Iron, ed Jane
+Humphris and T.H. Rehren, London, Archetype Press: pp.
+83-90.
+Srinivasan, S. and Ranganathan, S., 2014, ‘India’s legendary
+wootz steel’, Chennai, Universities Press.
+Srinivasan, S., Ranganathan, S., Andersen, J. and Suwas, S.,
+2011, From the macroscopic to the microscopic: some
+scientific insights’, Pioneering metallurgy: origins of iron
+and steel making in the southern Indian subcontinent,
+National Institute of Advanced Studies and University of
+Exeter, 29-32.
+Tripathi, V., 2008, History of Iron Technology in India, Rupa
+& Co, New Delhi.
+Verhoeven, J., 2007, Pattern formation in wootz Damascus
+Steel and Swords, Indian Journal of History of Science,
+42.4, 559-574.
+Wadsworth, J., 2007, Damascus Steels - History, Processing,
+Properties and Carbon dating, Indian Journal of History of
+Science, 42.4,533-558.
+
+METALS
+AND
+CIVILIZATIONS
+Editors:
+Sharada Srinivasan
+Srinivasa Ranganathan
+Alessandra Giumlia-Mair
+ National Institute of Advanced Studies
+
+Metals and Civilizations
+Proceedings of the Seventh International Conference on the
+Beginnings of the Use of Metals and Alloys (BUMA VII)
+Editors:
+
+Sharada Srinivasan
+
+Srinivasa Ranganathan
+
+and
+
+Alessandra Giumlia-Mair
+Published by
+National Institute of Advanced Studies, Bangalore
+
+© National Institute of Advanced Studies 2015
+Published by
+National Institute of Advanced Studies
+Indian Institute of Science Campus
+Bangalore 560 012
+Tel:080-22185000, Fax: 080-22185028
+Email: admin@nias.iisc.ernet.in
+NIAS Book: SP7-2015
+ISBN No. 978-93-83566-11-2
+All rights reserved. No part of this book may be reproduced or utilized in any form or by any electronic, mechanical
+or other means, now known or hereafter invented, including photocopying and recording, or in any information
+storage and retrieval system without permission in writing from the publishers.
+Typeset and Printed by
+Aditi Enterprises
+Bangalore 560 023
+Ph: 080-23107302
+Email: aditiprints@gmail.com
+
+NIAS EMBLEM
+The NIAS logo is derived from descriptions related to the building of Vedic fire altars in the remarkable Sanskrit
+work of the Sulva-sutras. Displaying a deep knowledge of geometry, the text is thought to date from pre-Euclidean
+times, circa 6th c. BCE predating Panini. The NIAS emblem relates to an arrangement of bricks comprising the
+first layer of an altar called `śyēna-cita’. The altar is shaped like of an eagle or falcon, following descriptions in the
+eleventh chapter of the Baudayana text. The śyēna-cita was thought to be an apt symbol for National Institute of
+Advanced Studies, evoking a keen mathematical and engineering sensibility and artistic imagination. It had been
+designed by the renowned sculptor Sri Balan Nambiar under the initiative of the former Director of NIAS, Prof
+Roddam Narasimha.
+DELHI IRON PILLAR
+The Iron Pillar in Delhi, one of the best known of Indian historic landmarks, towers at about 7 m. This earliest
+known massive wrought iron forgingt has resisted corrosion for over 1600 years. The inscription in Gupta Brahmi
+of about 400 CE suggests that it was a victory monument of the Hindu Gupta king Chandragupta Vikramaditya II.
+It seems to have been moved to its present location within the spectacular Qutb Minar complex under the Muslim
+Sultanate king of Delhi, Iltutmish in the 1300’s. Robert Hadfield made pioneering scientific observations in 1912
+on the iron pillar. Current understanding suggests that the higher traces of phosphorus in the iron contributed to its
+corrosion resistance, earning it the nickname the ‘Rustless Wonder’ Seminal contributions to several facets of the
+history and metallurgy of the pillar have been made by R Balasubramaniam. The pillar is among the 50 moments in
+materials compiled by TMS, USA. In 2013 ASM recognized it as a Historical Landmark.
+THE CERN NATARAJA
+The bronze image of the dancing Hindu God Siva as Nataraja, often described as ‘the Lord of the Cosmic
+Dance’, has been worshipped at the temple of Chidambaram since the medieval Chola times. In 2004, a two metre
+statue of the Nataraja was gifted to CERN the European Center for Research in Particle Physics in Geneva, by the
+Indian Government to celebrate the research center’s long association with India. This impressive casting was made
+by master craftsman Rajan from Tamil Nadu supported by IGCAR Kalpakkam then headed by Dr. Baldev Raj,
+currently Director NIAS. The statue has been installed with plaques with the evocative writings of celebrated art
+historian Ananda Coomaraswamy and quantum physicist Fritjof Capra. The weaving together of art and science is
+captured in Fritjof Capra’s poetic words that ‘the metaphor of the cosmic dance unifies ancient mythology, religious
+art and modern physics’.
+Cover Images
+
+v
+Foreword by Director NIAS
+ix
+Foreword by Robert Maddin (Founding Chairman, BUMA)
+xi
+Foreword by Thilo Rehren and Jianjun Mei (BUMA Chairpersons)
+xiii
+Preface by Sharada Srinivasan, Srinivasa Ranganathan and Alessandra Giumlia-Mair
+xvii
+Acknowledgements by Sharada Srinivasan and Srinivasa Ranganathan
+xix
+Organising Committees
+xx
+Supporting Organisations
+xxi
+I
+Metallurgy and Interactions across the Ancient World
+
+1.
+Ian Glover
+3
+
+
+The Bronze Age to Iron Age transition in Southeast Asia – a comparative perspective
+
+
+2.
+Katheryn M. Linduff
+14
+
+
+What’s mine is yours: the transmission of metallurgical technology in
+
+
+Eastern Eurasia and East Asia
+
+3.
+Alessandra Giumlia-Mair and Béla Kürti
+23
+
+
+Hunnic gold in Hungary and the Hunnic-Asian connections
+
+4.
+Thomas Oliver Pryce, Mercedes Murillo-Barroso, Berenice Bellina and Marcos Martinon-Torres
+33
+
+
+Khao Sam Kaeo – an archaeometallurgical crossroads for Trans-Asiatic technological traditions
+
+5.
+Constantin Canavas
+47
+
+
+Early use of iron in Aksum: trade and technology transfer across the Ethiopian highland
+II
+Iron Technology
+
+6.
+Eiji Izawa
+55
+
+
+Iron lumps formed from the ancient copper smelting: an example from Naganobori, Japan
+
+7.
+Kazuhiro Nagata
+62
+
+
+Mass and heat balance of pig iron making by Tatara
+Contents
+
+BUMA VII – METALS AND CIVILIZATIONS
+vi
+
+8.
+Anna Bennett
+68
+
+
+Manufacture, use and trade of late prehistoric iron billhooks from mainland Southeast Asia
+
+9.
+Gill Juleff
+78
+
+
+Crucible steel at Hattota Amune, Sri Lanka, in the first millennium AD:
+
+
+archaeology and contextualisation
+
+10. Quansheng Huang and Yanxiang Li
+87
+
+
+A new discovery: manganese as a flux agent at the Song Dynasty [960 -1279 A.D.]
+
+
+iron smelting sites in Xingye County, Guangxi, China
+
+
+11. Vibha Tripathi
+95
+
+
+Metallurgical innovations and pattern of adaptation of iron in early cultures of India
+
+12. Ashok Kumar Vaish and Shiwa Dhar Singh
+103
+
+
+Improvements in traditional Indian iron making technology
+
+
+13. Ramamurthy Balasubramaniam†, Sharada Srinivasan and Srinivasa Ranganathan
+112
+
+
+Ancient Indian iron and steel and modern scientific insights
+III Copper Technology
+
+14. Xiaocen Li, Yali Yun and Rubin Han
+123
+
+
+Scientific examination of metal objects from the third excavation of
+
+
+Haimenkou site, Western Yunnan
+
+15. Maria João Furtado, Rui J.C. Silva, M. Fátima Araújo and Francisco M. Braz Fernandes
+129
+
+
+Multiphase microstructures on late imperial Chinese brass coins
+
+16. Hai-ping Lian and Yi-tao Yang
+137
+
+
+Simulating investigation of the casting techniques for casting ancient
+
+
+Chinese bronze coins of Han Dynasty
+
+17. Shuyun Sun and Jianjun Mei
+142
+
+
+A preliminary study of solders and soldering methods of ancient
+
+
+Chinese bronzes (9th-3rd centuries BC)
+
+18. Rubin Han, Ning Liu and Bingkun Xu
+150
+
+
+Metallographic study of 27 metallic artefacts unearthed from two sarcophagus tombs at
+
+
+Beipiao, Liaoning Province
+IV
+Tin and Zinc
+
+19. Prabhakar Upadhyay
+165
+
+
+Resource areas of tin for ancient cultures of India (prior to 6th Century BCE)
+
+20. Paul Craddock, Joe Cribb, Noel Gale† and Lalit Gurjar
+174
+
+
+Sources of zinc in early India: the evidence of numismatics, trade and lead isotope analysis
+
+21. Susan La Niece
+185
+
+
+Bidri ware and its black patina
+
+BUMA VII – METALS AND CIVILIZATIONS
+vii
+V
+Crucible Steel and Weapons
+
+
+22. Brian Gilmour
+193
+
+
+New evidence for the early making and heat-treating of crucible steel: Kindi’s iron treatise
+
+23. Alan Williams
+198
+
+
+Crucible steel in medieval European and Indian swords
+
+24. David Edge
+205
+
+
+The analysis of Indian arms and armour at the Wallace Collection, London
+VI Ethnoarchaeology and Metals
+
+25. Sharada Srinivasan
+215
+
+
+Bronze image casting in Tanjavur District, Tamil Nadu: ethnoarchaeological and
+
+
+archaeometallurgical insights
+
+26. Nils Anfinset
+223
+
+
+Documenting copper mining and smelting technology
+
+27. Nanditha Krishna
+233
+
+
+Traditional jewellery of South India
+
+28. S. Jaikishan
+241
+
+
+Caste, community and rituals in wootz making centres of Telangana – a cultural
+
+
+continuity in the wootz making tradition
