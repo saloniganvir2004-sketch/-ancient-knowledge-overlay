@@ -133,14 +133,14 @@ The knowledge base indexes 32 curated documents across six foundational categori
 
 ## 9. RAG Pipeline & Grounding
 
-Unlike generative chatbots that produce unconstrained responses, this system uses an **extractive, citation-verified grounding pipeline**:
+Unlike generative chatbots that produce unconstrained responses, this system uses an **evidence-grounded retrieval pipeline**:
 
 1. **Query Ingestion**: The query is normalized and embedded once using `all-MiniLM-L6-v2`.
 2. **Candidate Retrieval**: Qdrant retrieves the top 50 points; hybrid ranking selects diverse document candidates.
 3. **Candidate Sentence Extraction**: Extracted sentences from top chunks are batch-encoded.
 4. **Calibrated Scoring**: Combines semantic similarity (75%) and query keyword overlap (25%).
 5. **Grounding Gate**:
-   * If top sentence score and calibrated average confidence meet the threshold (>= 0.50), the system outputs a synthesized answer with numbered citation markers `[1]`, `[2]`.
+   * If top sentence score and calibrated average confidence meet the threshold (>= 0.50), the system outputs a grounded answer with numbered source markers `[1]`, `[2]`.
    * If confidence is below threshold or evidence is missing, the system outputs:
      > *"The available knowledge sources do not provide sufficient evidence to answer this question."*
 
@@ -185,12 +185,12 @@ Launch the FastAPI backend server:
 
 ```bash
 source .venv/bin/activate
-uvicorn backend.app:app --host 127.0.0.1 --port 8000 --reload
+uvicorn backend.app:app --host 127.0.0.1 --port 8001
 ```
 
 Verify the service is active:
 ```bash
-curl -s http://127.0.0.1:8000/health
+curl -s http://127.0.0.1:8001/health
 ```
 
 Expected response:
@@ -219,7 +219,7 @@ For step-by-step guidance, see [docs/extension-setup.md](docs/extension-setup.md
 ### In-Page Contextual Lookup
 1. Highlight any text on a webpage discussing ancient Indian history, science, or philosophy.
 2. Click the floating **"✦ Explain Knowledge"** button (or right-click and select **"Explain with Ancient Knowledge Overlay"**).
-3. Review the grounded answer card, category tags, and verified source citations.
+3. Review the grounded answer card, category tags, and source references. Check each source's review status before treating it as verified evidence.
 
 ### Popup Explorer
 1. Click the extension icon in the toolbar.
@@ -227,6 +227,14 @@ For step-by-step guidance, see [docs/extension-setup.md](docs/extension-setup.md
 3. Enter your query and press **Enter** or click **Explore**.
 
 ---
+
+### Automatic Page Context Analysis
+
+The extension can analyse visible text on the current webpage and request related knowledge recommendations from the local backend. Page-load, scroll, and DOM changes can trigger analysis; the extracted text is bounded before topic matching. When matches are returned, the extension displays them in an in-page recommendation panel.
+
+For selected historical topics, the backend can expand the search query and discover additional reference material through the Wikipedia API. These results are labelled `external_unverified` and `not_reviewed`; they are discovery references, not independently verified historical evidence. This external discovery feature requires an internet connection. Local Qdrant retrieval remains available independently.
+
+Page analysis currently uses visible webpage text. Screenshot OCR is not documented as an implemented feature.
 
 ## 15. API Documentation
 
