@@ -31,6 +31,23 @@ VALID_CATEGORIES = {
     "vedic-math": "vedic_math",
 }
 
+
+HISTORICAL_QUERY_EXPANSIONS = {
+    "drain": ["mohenjo-daro", "harappa", "harappan", "indus valley", "sanitation", "wastewater", "urban planning", "covered drains"],
+    "drainage": ["mohenjo-daro", "harappa", "harappan", "indus valley", "sanitation", "wastewater", "covered drains"],
+    "sewer": ["mohenjo-daro", "harappa", "indus valley", "ancient drainage", "sanitation"],
+    "water management": ["indus valley", "harappa", "mohenjo-daro", "stepwells", "ancient reservoirs"],
+    "astronomy": ["aryabhata", "varahamihira", "ancient indian astronomy"],
+    "mathematics": ["aryabhata", "brahmagupta", "bhaskara", "ancient indian mathematics"],
+}
+
+HISTORICAL_CONTEXT_TERMS = {
+    "mohenjo-daro", "mohenjodaro", "harappa", "harappan", "indus valley",
+    "vedic", "ancient india", "ancient indian", "aryabhata", "brahmagupta",
+    "varahamihira", "bhaskara", "chanakya", "kautilya", "sushruta", "charaka",
+    "stepwell", "stepwells", "ancient", "civilisation", "civilization",
+}
+
 # Load embedding model once
 model = SentenceTransformer(
     MODEL_NAME,
@@ -77,8 +94,17 @@ def retrieve_knowledge(
                 "Automatic fallback to older collections is disabled."
             )
 
+        query_lower = query.strip().lower()
+        expansion_terms = []
+        for trigger, terms in HISTORICAL_QUERY_EXPANSIONS.items():
+            if trigger in query_lower:
+                expansion_terms.extend(terms)
+        expanded_query = query.strip()
+        if expansion_terms:
+            expanded_query += " " + " ".join(dict.fromkeys(expansion_terms))
+
         query_vector = model.encode(
-            query.strip(),
+            expanded_query,
             normalize_embeddings=True,
             show_progress_bar=False,
         ).tolist()
@@ -104,6 +130,10 @@ def retrieve_knowledge(
         ).points
 
         query_terms = tokenize(query)
+        expanded_terms = tokenize(" ".join(expansion_terms))
+        historical_query = bool(expansion_terms) or any(
+            term in query_lower for term in HISTORICAL_CONTEXT_TERMS
+        )
         ranked = []
         seen_chunks = set()
 
@@ -124,11 +154,33 @@ def retrieve_knowledge(
 
             overlap = query_terms.intersection(content_terms)
             coverage = len(overlap) / max(len(query_terms), 1)
+            expansion_coverage = (
+                len(expanded_terms.intersection(content_terms)) / max(len(expanded_terms), 1)
+                if expanded_terms else 0.0
+            )
 
             vector_score = float(point.score)
-            combined_score = (0.65 * vector_score) + (0.35 * coverage)
+            combined_score = (0.55 * vector_score) + (0.25 * coverage) + (0.20 * expansion_coverage)
 
-            if combined_score < score_threshold:
+            historical_hits = sum(
+                1 for term in HISTORICAL_CONTEXT_TERMS
+                if term in (title + " " + content).lower()
+            )
+            if historical_query and historical_hits:
+                combined_score += min(0.12, historical_hits * 0.025)
+
+            metadata_status = str(payload.get("metadata_status") or "unverified").lower()
+            review_status = str(payload.get("review_status") or "review_required").lower()
+            source_verified = (
+                metadata_status in {"verified", "source_verified", "metadata_verified"}
+                and review_status in {"approved", "verified", "reviewed"}
+            )
+            if not source_verified:
+                combined_score *= 0.88
+
+            combined_score = min(combined_score, 1.0)
+            minimum_score = max(score_threshold, 0.28 if historical_query else score_threshold)
+            if combined_score < minimum_score:
                 continue
 
             ranked.append({
@@ -143,8 +195,10 @@ def retrieve_knowledge(
                 "source_type": payload.get("source_type") or "web_article",
                 "authors": payload.get("authors"),
                 "publication": payload.get("publication"),
-                "metadata_status": payload.get("metadata_status") or "unverified",
-                "review_status": payload.get("review_status") or "review_required",
+                "metadata_status": metadata_status,
+                "review_status": review_status,
+                "source_verified": source_verified,
+                "historical_relevance_hits": historical_hits,
                 "chunk_index": payload.get("chunk_index", -1),
                 "score": round(combined_score, 4),
                 "vector_score": round(vector_score, 4),
