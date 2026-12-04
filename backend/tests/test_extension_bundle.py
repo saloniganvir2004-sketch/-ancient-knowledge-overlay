@@ -16,7 +16,7 @@ def test_manifest_structure():
     assert "background" in data
     assert "content_scripts" in data
     assert "action" in data
-    assert "http://127.0.0.1:8000/*" in data["host_permissions"]
+    assert "http://127.0.0.1:8001/*" in data["host_permissions"]
 
 
 def test_extension_files_exist_and_non_empty():
